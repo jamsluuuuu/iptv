@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/jamsluuuuu/iptv/main/epg.xml"
+# 2026-12-06 08:02 搜源替换（更快/更清）：Trace Sport Stars 更快 2302ms -> 1498ms，新源 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8（zilong7728，两时点核验通过）
+# 2026-12-06 08:01 搜源替换（更快/更清）：TVBS Asia 更清 1280x720 -> 1920x1080，新源 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8（zilong7728，两时点核验通过）
 # 2026-12-01 08:02 搜源替换（更快/更清）：台视新闻 更快 6543ms -> 591ms，新源 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8（zilong7728，两时点核验通过）
 # 2026-11-30 08:02 搜源替换（更快/更清）：Pet Club TV 更快 5299ms -> 3160ms，新源 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8（zilong7728，两时点核验通过）
 # 2026-11-29 08:05 搜源替换（更快/更清）：台视新闻 更快 6125ms -> 411ms，新源 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8（zilong7728，两时点核验通过）
@@ -457,7 +459,7 @@ http://50.7.233.114:8278/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&
 #EXTINF:-1 tvg-name="TVBS HD" group-title="台湾电视（SMT）" tvg-id="456557" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/TVBS.png",TVBS HD
 http://50.7.233.114:8278/tvbs/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBS Asia" group-title="台湾电视（SMT）" tvg-id="3509" tvg-logo="https://jrys.top/channellogo/%E7%84%A1%E7%B7%9A%E8%A1%9B%E6%98%9F%E4%BA%9E%E6%B4%B2%E5%8F%B0.png",TVBS Asia
-http://50.7.233.114:8278/Tvbasia/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=3155278951a318e55c09f7cd2d686077
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-name="東森財經HD" group-title="台湾电视（SMT）" tvg-id="456558" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%9D%B1%E6%A3%AE%E8%B2%A1%E7%B6%93HD.png",東森財經HD
 http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="非凡新聞HD" group-title="台湾电视（SMT）" tvg-id="456560" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB.png",非凡新聞HD
@@ -705,7 +707,7 @@ http://sg.jjg.ccwu.cc/stream/live1069.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="DAZN 2" group-title="台湾电视（BMH）" tvg-id="456577" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/DAZN%202.png",DAZN 2
 http://sg.jjg.ccwu.cc/stream/live1072.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="Trace Sport Stars" group-title="台湾电视（BMH）" tvg-id="492896" tvg-logo="https://jrys.top/channellogo/TRACE%20SPORTSTARS.png",Trace Sport Stars
-http://sg.jjg.ccwu.cc/stream/live1003.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-name="達文西頻道" group-title="台湾电视（BMH）" tvg-id="456822" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%81%94%E6%96%87%E8%A5%BF%E9%A0%BB%E9%81%93.jpg",達文西頻道
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1264.m3u8
 #EXTINF:-1 tvg-name="廈門衛視" group-title="台湾电视（BMH）" tvg-id="厦门卫视" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.4lz7jtNp0k_k0Ci6CmtZkgHaEq?r=0&pid=Api&h=220&P=0",廈門衛視

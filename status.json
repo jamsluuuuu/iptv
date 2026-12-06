@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 06:18:53",
+  "generated_at": "2026-12-06 08:05:59",
   "total": 415,
   "counts": {
     "ok": 190,
@@ -8,7 +8,7 @@
     "unverified": 224
   },
   "last_check": "2026-12-06 06:18:45",
-  "last_search": "2026-12-01 07:57:21",
+  "last_search": "2026-12-06 07:57:13",
   "channels": [
     {
       "name": "CCTV-1 综合",
@@ -3748,26 +3748,6 @@
   ],
   "replacements": [
     {
-      "name": "香港-凤凰资讯台",
-      "old_url": "http://r.jdshipin.com/0Rp07",
-      "new_url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx",
-      "at": "2026-11-18 07:57:19",
-      "reason": "search-new: 更快 9338ms -> 3843ms",
-      "source": "zilong7728",
-      "resolution": "1920x1080",
-      "open_ms": 3843
-    },
-    {
-      "name": "广州综合",
-      "old_url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
-      "new_url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
-      "at": "2026-11-18 07:57:19",
-      "reason": "search-new: 更快 5998ms -> 3486ms",
-      "source": "zilong7728",
-      "resolution": "1280x720",
-      "open_ms": 3486
-    },
-    {
       "name": "山西卫视",
       "old_url": "https://outlivecloud-cdn.ysp.cctv.cn/9E63857644BE130F486E6C4220CBFE0A05679CFC1F3F1769AFD93EC43C7716E18C5C2EC5984AA8696701567D2AB0539A9F8F019CD193375E7F2B4FE3CEF78E39F891CD8ADD1E073C62FF92D4C4E5D8ABEDA737B08ADCC68509847F1FE7BCBA364CDC9F2D14EF91AEB0641CEDAE02239B3ABC113926F5C0EC499D19FD7B567019E8346B829D504A29C418652B990A0B23E1A733F9252A96A80DA2B5B4BEA79CA4/2025560803.m3u8?from=player&svrtime=1795073614&pid=600190407&cdn=5401",
       "new_url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
@@ -3946,6 +3926,26 @@
       "source": "zilong7728",
       "resolution": "1920x1080",
       "open_ms": 591
+    },
+    {
+      "name": "TVBS Asia",
+      "old_url": "http://50.7.233.114:8278/Tvbasia/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=3155278951a318e55c09f7cd2d686077",
+      "new_url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+      "at": "2026-12-06 07:57:13",
+      "reason": "search-new: 更清 1280x720 -> 1920x1080",
+      "source": "zilong7728",
+      "resolution": "1920x1080",
+      "open_ms": 435
+    },
+    {
+      "name": "Trace Sport Stars",
+      "old_url": "http://sg.jjg.ccwu.cc/stream/live1003.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+      "new_url": "https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8",
+      "at": "2026-12-06 07:57:13",
+      "reason": "search-new: 更快 2302ms -> 1498ms",
+      "source": "zilong7728",
+      "resolution": "1920x1080",
+      "open_ms": 1498
     }
   ],
   "deletion_requests": [
