@@ -440,7 +440,7 @@ http://50.7.233.114:8278/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsu
 http://50.7.233.114:8278/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
 #EXTINF:-1 tvg-name="三立iNEWS" group-title="台湾电视（SMT）" tvg-id="370173" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000053.png",三立iNEWS
 http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
-#EXTINF:-1 tvg-name="壹新聞HD" group-title="台湾电视（SMT）" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A3%B9%E6%96%B0%E8%81%9EHD.png",壹新聞HD
+#EXTINF:-1 tvg-name="壹新聞HD" group-title="台湾电视（SMT）" tvg-id="457339" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A3%B9%E6%96%B0%E8%81%9EHD.png",壹新聞HD
 http://50.7.233.114:8278/yinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=d2d2e257143b797bdd87599c64a25df3
 #EXTINF:-1 tvg-name="年代新聞HD" group-title="台湾电视（SMT）" tvg-id="456551" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B9%B4%E4%BB%A3%E6%96%B0%E8%81%9EHD.png",年代新聞HD
 http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
@@ -544,27 +544,27 @@ https://cc.qquu.bid/nas2-hotel/stream/live1050.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 https://cc.qquu.bid/nas2-hotel/stream/live1201.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="人間衛視HD" group-title="台湾电视（BMH）" tvg-id="456509" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/95b402f2-18e7-4efc-a040-0dd5345fbbe5.png",人間衛視HD
 https://cc.qquu.bid/nas2-hotel/stream/live1198.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="大愛HD" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/77c60bde-0db4-4755-8b4f-109a7fed54dd.png",大愛HD
+#EXTINF:-1 tvg-name="大愛HD" group-title="台湾电视（BMH）" tvg-id="456507" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/77c60bde-0db4-4755-8b4f-109a7fed54dd.png",大愛HD
 https://cc.qquu.bid/nas2-hotel/stream/live1216.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="好消息HD" group-title="台湾电视（BMH）" tvg-id="457217" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/8cb0e6b2-78d6-4936-a1b8-7a3afdcc0ba3.png",好消息HD
 https://cc.qquu.bid/nas2-hotel/stream/live1231.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="DISCOVERY HD" group-title="台湾电视（BMH）" tvg-id="456519" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/DISCOVERY%20HD.png",DISCOVERY HD
 https://cc.qquu.bid/nas2-hotel/stream/live1002.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="旅遊生活HD" group-title="台湾电视（BMH）" tvg-logo="https://s.yimg.com/zb/imgv1/8d675069-0e8f-3bef-aae7-c0234d543221/t_500x300",旅遊生活HD
+#EXTINF:-1 tvg-name="旅遊生活HD" group-title="台湾电视（BMH）" tvg-id="410298" tvg-logo="https://s.yimg.com/zb/imgv1/8d675069-0e8f-3bef-aae7-c0234d543221/t_500x300",旅遊生活HD
 https://cc.qquu.bid/nas2-hotel/stream/live1005.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="動物星球HD" group-title="台湾电视（BMH）" tvg-id="456521" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8B%95%E7%89%A9%E6%98%9F%E7%90%83HD.png",動物星球HD
 https://cc.qquu.bid/nas2-hotel/stream/live1004.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="亞洲旅遊HD" group-title="台湾电视（BMH）" tvg-id="457283" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.hsVtw4xevWcmk24qxQH_6AAAAA?r=0&pid=Api&h=220&P=0",亞洲旅遊HD
 https://cc.qquu.bid/nas2-hotel/stream/live1219.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="公視兒少台" group-title="台湾电视（BMH）" tvg-logo="https://ptsxs.pts.org.tw/uploads/site/site_logo/6687c1fe3673764c1c8c8bcb/PTSlogoXS.png",公視兒少台
+#EXTINF:-1 tvg-name="公視兒少台" group-title="台湾电视（BMH）" tvg-id="457221" tvg-logo="https://ptsxs.pts.org.tw/uploads/site/site_logo/6687c1fe3673764c1c8c8bcb/PTSlogoXS.png",公視兒少台
 https://cc.qquu.bid/nas2-hotel/stream/custom29.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="ANIMAX動畫HD" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/39bc7bda-f2fe-4354-8606-1b94b33add68.png",ANIMAX動畫HD
+#EXTINF:-1 tvg-name="ANIMAX動畫HD" group-title="台湾电视（BMH）" tvg-id="456598" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/39bc7bda-f2fe-4354-8606-1b94b33add68.png",ANIMAX動畫HD
 https://cc.qquu.bid/nas2-wireless/animax-stream/animax900.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="尼克兒童頻道HD" group-title="台湾电视（BMH）" tvg-id="457226" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000021.png",尼克兒童頻道HD
 https://cc.qquu.bid/nas2-wireless/ovo-stream/live1255.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="nickjr.小尼克HD" group-title="台湾电视（BMH）" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000116.png",nickjr.小尼克HD
+#EXTINF:-1 tvg-name="nickjr.小尼克HD" group-title="台湾电视（BMH）" tvg-id="368367" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000116.png",nickjr.小尼克HD
 https://cc.qquu.bid/nas2-wireless/ovo-stream/live1266.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="DreamWorks夢工廠" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/fa3cad98-8f0a-4c15-8782-53abee0c2442.jpg",DreamWorks夢工廠
+#EXTINF:-1 tvg-name="DreamWorks夢工廠" group-title="台湾电视（BMH）" tvg-id="456651" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/fa3cad98-8f0a-4c15-8782-53abee0c2442.jpg",DreamWorks夢工廠
 https://cc.qquu.bid/nas2-wireless/ovo-stream/live1271.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="momo親子台HD" group-title="台湾电视（BMH）" tvg-id="456524" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/41987eb5-29b1-4979-8333-15f39a9b6204.png",momo親子台HD
 https://cc.qquu.bid/nas2-hotel/stream/live1007.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -580,7 +580,7 @@ https://cc.qquu.bid/nas2-hotel/stream/live1019.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 https://cc.qquu.bid/nas2-hotel/stream/live1021.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="三立都會HD" group-title="台湾电视（BMH）" tvg-id="456530" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.oDPnHUfBbJy6gFNxg0PNlwAAAA?r=0&pid=Api&h=220&P=0",三立都會HD
 https://cc.qquu.bid/nas2-hotel/stream/live1020.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="韓國娛樂台" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/1f65bfbf-7938-4dec-9016-55b5ae03158a.jpg",韓國娛樂台
+#EXTINF:-1 tvg-name="韓國娛樂台" group-title="台湾电视（BMH）" tvg-id="456664" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/1f65bfbf-7938-4dec-9016-55b5ae03158a.jpg",韓國娛樂台
 https://cc.qquu.bid/nas2-hotel/stream/live1024.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="東森綜合HD" group-title="台湾电视（BMH）" tvg-id="456532" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%9D%B1%E6%A3%AE%E7%B6%9C%E5%90%88HD.png",東森綜合HD
 https://cc.qquu.bid/nas2-hotel/stream/live1041.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -612,9 +612,9 @@ https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROc
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1105.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="公視台語" group-title="台湾电视（BMH）" tvg-id="456513" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%85%AC%E8%A6%96%E5%8F%B0%E8%AA%9E.png",公視台語
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1111.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="客家電視" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/d7398b97-8042-465a-a12f-b207adfcf833.png",客家電視
+#EXTINF:-1 tvg-name="客家電視" group-title="台湾电视（BMH）" tvg-id="457219" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/d7398b97-8042-465a-a12f-b207adfcf833.png",客家電視
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1121.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="原住民族電視" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/fd821a1c-1b51-43fd-92ba-9311c134142a.png",原住民族電視
+#EXTINF:-1 tvg-name="原住民族電視" group-title="台湾电视（BMH）" tvg-id="457218" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/fd821a1c-1b51-43fd-92ba-9311c134142a.png",原住民族電視
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1122.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="華視教育體育文化台" group-title="台湾电视（BMH）" tvg-id="456625" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.eXjENnzHsCTn2KFFPc3xZwHaHa?r=0&pid=Api&h=220&P=0",華視教育體育文化台
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1119.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -628,7 +628,7 @@ https://cc.qquu.bid/nas2-hotel/stream/live1009.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 https://cc.qquu.bid/nas2-hotel/stream/live1010.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="緯來日本HD" group-title="台湾电视（BMH）" tvg-id="456579" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E7%B7%AF%E4%BE%86%E6%97%A5%E6%9C%ACHD.png",緯來日本HD
 https://cc.qquu.bid/nas2-hotel/stream/live1026.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="壹新聞HD" group-title="台湾电视（BMH）" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A3%B9%E6%96%B0%E8%81%9EHD.png",壹新聞HD
+#EXTINF:-1 tvg-name="壹新聞HD" group-title="台湾电视（BMH）" tvg-id="457339" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A3%B9%E6%96%B0%E8%81%9EHD.png",壹新聞HD
 https://cc.qquu.bid/nas2-hotel/stream/live1242.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="年代新聞HD" group-title="台湾电视（BMH）" tvg-id="456551" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B9%B4%E4%BB%A3%E6%96%B0%E8%81%9EHD.png",年代新聞HD
 https://cc.qquu.bid/nas2-hotel/stream/live1192.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -648,7 +648,7 @@ https://cc.qquu.bid/nas2-hotel/stream/live1251.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 https://cc.qquu.bid/nas2-hotel/stream/live1017.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="非凡新聞HD" group-title="台湾电视（BMH）" tvg-id="456560" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB.png",非凡新聞HD
 https://cc.qquu.bid/nas2-hotel/stream/live1013.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="非凡商業HD" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/2e67a71b-7101-4ab2-8ecd-261ae92082c2.jpg",非凡商業HD
+#EXTINF:-1 tvg-name="非凡商業HD" group-title="台湾电视（BMH）" tvg-id="456590" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/2e67a71b-7101-4ab2-8ecd-261ae92082c2.jpg",非凡商業HD
 https://cc.qquu.bid/nas2-hotel/stream/live1012.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="台視財經HD" group-title="台湾电视（BMH）" tvg-id="456646" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/b3aa7b23-921f-4892-81db-a75933dcf02b.jpg",台視財經HD
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1108.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -660,19 +660,19 @@ https://cc.qquu.bid/nas2-wireless/alt-stream/live1120.m3u8?key=XqVGqY6w4-aUy3ROc
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1115.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="台視新聞HD" group-title="台湾电视（BMH）" tvg-id="456645" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9EHD.png",台視新聞HD
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1107.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="鏡電視新聞HD" group-title="台湾电视（BMH）",鏡電視新聞HD
+#EXTINF:-1 tvg-name="鏡電視新聞HD" group-title="台湾电视（BMH）" tvg-id="456587",鏡電視新聞HD
 https://cc.qquu.bid/nas2-hotel/stream/live1031.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="NHK PREMIUM" group-title="台湾电视（BMH）" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.lND6hO27OTosmrQPQQNecgHaEK?r=0&pid=Api&h=220&P=0",NHK PREMIUM
+#EXTINF:-1 tvg-name="NHK PREMIUM" group-title="台湾电视（BMH）" tvg-id="10770" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.lND6hO27OTosmrQPQQNecgHaEK?r=0&pid=Api&h=220&P=0",NHK PREMIUM
 https://cc.qquu.bid/nas2-hotel/stream/live1027.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="NHK WORLD" group-title="台湾电视（BMH）" tvg-id="368337" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/06e8b7e0-f928-4439-8b26-1d928c14ea9b.png",NHK WORLD
 https://cc.qquu.bid/nas2-hotel/stream/live1245.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="NHK BS" group-title="台湾电视（BMH）" tvg-logo="https://jrys.top/channellogo/NHKBS.png",NHK BS
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1155.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="NHK BSP" group-title="台湾电视（BMH）" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.GF1BNIW5A1bSLxpj5eJxbAAAAA?r=0&pid=Api&h=220&P=0",NHK BSP
+#EXTINF:-1 tvg-name="NHK BSP" group-title="台湾电视（BMH）" tvg-id="10770" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.GF1BNIW5A1bSLxpj5eJxbAAAAA?r=0&pid=Api&h=220&P=0",NHK BSP
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1154.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="法國時裝頻道" group-title="台湾电视（BMH）" tvg-id="579013" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000096.png",法國時裝頻道
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1138.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="Bloomberg News" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/28396fe3-f41d-4c84-997e-9fe302a158b8.jpg",Bloomberg News
+#EXTINF:-1 tvg-name="Bloomberg News" group-title="台湾电视（BMH）" tvg-id="457348" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/28396fe3-f41d-4c84-997e-9fe302a158b8.jpg",Bloomberg News
 https://cc.qquu.bid/nas2-hotel/stream/live1066.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="緯來電影HD" group-title="台湾电视（BMH）" tvg-id="456565" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E7%B7%AF%E4%BE%86%E9%9B%BB%E5%BD%B1HD.png",緯來電影HD
 https://cc.qquu.bid/nas2-hotel/stream/live1183.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -698,7 +698,7 @@ http://sg.jjg.ccwu.cc/alt-stream/live1117.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USx
 https://sg.jjg.ccwu.cc/ovo-stream/live1261.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="博斯運動二台HD" group-title="台湾电视（BMH）" tvg-id="457256" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/08055e0f-a3a4-4ff1-be63-9f1237e23c58.jpg",博斯運動二台HD
 http://sg.jjg.ccwu.cc/stream/live1225.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="momo綜合HD" group-title="台湾电视（BMH）" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/63841d34-9528-4e04-a4a7-35498d787ca9.jpg",momo綜合HD
+#EXTINF:-1 tvg-name="momo綜合HD" group-title="台湾电视（BMH）" tvg-id="457308" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/63841d34-9528-4e04-a4a7-35498d787ca9.jpg",momo綜合HD
 http://sg.jjg.ccwu.cc/stream/live1248.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="DAZN 1" group-title="台湾电视（BMH）" tvg-id="456576" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/DAZN%201.png",DAZN 1
 http://sg.jjg.ccwu.cc/stream/live1069.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -720,7 +720,7 @@ http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003
 http://5700.de5.net/mqlive/live.php?ip=61.220.72.26&url=http://61.220.72.26:5003/custom19.m3u8
 #EXTINF:-1 tvg-name="廈門衛視" group-title="台湾电视（BMH）" tvg-id="厦门卫视" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.4lz7jtNp0k_k0Ci6CmtZkgHaEq?r=0&pid=Api&h=220&P=0",廈門衛視
 http://sg.jjg.ccwu.cc/stream/live1033.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="CCTV4-央視" group-title="台湾电视（BMH）" tvg-logo="https://jrys.top/channellogo/CCTV4.png",CCTV4-央視
+#EXTINF:-1 tvg-name="CCTV4-央視" group-title="台湾电视（BMH）" tvg-id="492872" tvg-logo="https://jrys.top/channellogo/CCTV4.png",CCTV4-央視
 http://sg.jjg.ccwu.cc/stream/live1034.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="海峽衛視" group-title="台湾电视（BMH）" tvg-id="海峡卫视" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kOQMeIe_WmGRSbD4n-NHI5G10X6mj5u6erQZDl_IoLLl0=s160-c-k-c0x00ffffff-no-rj",海峽衛視
 http://sg.jjg.ccwu.cc/stream/live1035.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -730,9 +730,9 @@ http://sg.jjg.ccwu.cc/stream/live1036.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 http://sg.jjg.ccwu.cc/stream/live1037.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="湖南衛視" group-title="台湾电视（BMH）" tvg-id="湖南卫视" tvg-logo="https://jrys.top/channellogo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南衛視
 http://sg.jjg.ccwu.cc/stream/live1038.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="鳯凰衛視資訊" group-title="台湾电视（BMH）" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png",鳯凰衛視資訊
+#EXTINF:-1 tvg-name="鳯凰衛視資訊" group-title="台湾电视（BMH）" tvg-id="410355" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png",鳯凰衛視資訊
 http://sg.jjg.ccwu.cc/stream/live1210.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-name="鳯凰衛視中文" group-title="台湾电视（BMH）" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87%E5%8F%B0.png",鳯凰衛視中文
+#EXTINF:-1 tvg-name="鳯凰衛視中文" group-title="台湾电视（BMH）" tvg-id="410378" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87%E5%8F%B0.png",鳯凰衛視中文
 http://sg.jjg.ccwu.cc/stream/live1213.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="鳳凰資訊台" group-title="台湾电视（BMH）" tvg-id="369783" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png",鳳凰資訊台
 https://lihi.cc/R9JJ4
