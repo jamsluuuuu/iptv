@@ -144,12 +144,20 @@ http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 https://mursor.ottiptv.cc/mcp/cctv164k.m3u8?userid=625559087&sign=c6d892216debd6da8011b9c43f4d6eaaed4108a4179b74db2866b7e172783050b9c9d1f1b8b7d06f5d418ce73ea68e339ae7e0459bb21c85de66d1177054999aa70dd604a12514128da09e692284de&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-name="重温经典" group-title="央视频道" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png",重温经典
 http://8.138.7.223/tv/cwjd.php
+#EXTINF:-1 tvg-name="求索纪录" group-title="央视频道" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png",求索纪录
+http://192.187.124.34:81/live/qsjl.m3u8
+#EXTINF:-1 tvg-name="CHC影迷" group-title="央视频道" tvg-logo="https://jrys.top/channellogo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png",CHC影迷
+https://lihi3.cc/0ukYX
+#EXTINF:-1 tvg-name="CHC动作" group-title="央视频道" tvg-id="539759" tvg-logo="https://jrys.top/channellogo/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png",CHC动作
+https://lihi3.cc/EoBbm
+#EXTINF:-1 tvg-name="CHC家庭" group-title="央视频道" tvg-id="539900" tvg-logo="https://jrys.top/channellogo/CHC%E5%AE%B6%E5%BA%AD%E7%94%B5%E5%BD%B1.png",CHC家庭
+https://lihi3.cc/uLeTa
 #EXTINF:-1 tvg-name="湖南卫视" group-title="省级卫视" tvg-id="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
-https://mursor.ottiptv.cc/mcp/hunan.m3u8?userid=625559087&sign=bc7058a689abf69c0d509d23b74ef6cad2a44ba1999d9d3dd016a71c1dde139d36243c77af59eae3d4a8a6f784a1e92fdf8022953f92a7fe3f68deff6ff4d687cca922d280b0093098746f93&auth_token=b53cabde7cf057c80eee65d5c77f0978
+https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="省级卫视" tvg-id="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视
 https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="省级卫视" tvg-id="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
-https://mursor.ottiptv.cc/mcp/jiangsu.m3u8?userid=625559087&sign=e6f13c26218669533eb5eee6173684846484800cd6a3781dd14caf6c254afd657b9bd16e05e209d98b3c4e54208441f610058f0548b565af67502833af36463aec9bf34c40b9e0c7ad8fda36d336&auth_token=b53cabde7cf057c80eee65d5c77f0978
+http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-name="东方卫视" group-title="省级卫视" tvg-id="东方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",东方卫视
 https://mursor.ottiptv.cc/mcp/dongfang.m3u8?userid=625559087&sign=3ef8f3b71f5f844e51c344aa19d0ea1a26d67d8d6fea8a2993b792be8ede99412b46d04f7f404977593128fced8f5d695fee50faab93637dceee2bf0888aa68e7039984346a3073c2facd06c3a3353&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-name="北京卫视" group-title="省级卫视" tvg-id="北京卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",北京卫视
@@ -201,7 +209,7 @@ https://mursor.ottiptv.cc/mcp/xizang.m3u8?userid=625559087&sign=b352e8163387db4f
 #EXTINF:-1 tvg-name="兵团卫视" group-title="省级卫视" tvg-id="兵团卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",兵团卫视
 https://mursor.ottiptv.cc/mcp/bintuan.m3u8?userid=625559087&sign=3f6667a05ec4b1ad37f196c23c9e164c29e02b0325e9daeb8206ee631cff8c2fc89578fd40eb6733c9eb9e106e789a969781f5a33a393a97c2acb0bd41b610587a3aa64a6eab3118d3291e2dce67&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-name="深圳卫视" group-title="省级卫视" tvg-id="深圳卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
-https://mursor.ottiptv.cc/mcp/shenzheng.m3u8?userid=625559087&sign=da64e215adc0e4b60f4451dc523e698795642f1c45d8b57fed861e1f72fe66862a2696a18263b55eee90307640d278c093caa5e74e4e7723ac0a62efb085aa84da3a2ad41f9fce58411a108a51ca6a14&auth_token=b53cabde7cf057c80eee65d5c77f0978
+http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
 #EXTINF:-1 tvg-name="延边卫视" group-title="省级卫视" tvg-id="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-name="山东教育卫视" group-title="省级卫视" tvg-id="山东教育卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png",山东教育卫视
@@ -278,6 +286,10 @@ https://hami.gxdx.org/hami/1573.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://cdn.qd.je/163189/ccm2
 #EXTINF:-1 tvg-name="天映频道" group-title="台湾电视" tvg-id="1298" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png",天映频道
 https://cdn.qd.je/163189/typd2
+#EXTINF:-1 tvg-name="PopC" group-title="台湾电视" tvg-id="368322" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/PopC.png",PopC
+https://lihi.cc/Gp1Qg
+#EXTINF:-1 tvg-name="KIX" group-title="台湾电视" tvg-id="368350" tvg-logo="https://jrys.top/channellogo/KIX.png",KIX
+http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
 #EXTINF:-1 tvg-name="amc电影台" group-title="台湾电视" tvg-id="456571" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@33@1546_20240103152142.jpg",amc电影台
 https://hami.gxdx.org/hami/1546.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="CinemaWorld频道" group-title="台湾电视" tvg-id="456654" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@156@2097_20250327091250.jpg",CinemaWorld频道
