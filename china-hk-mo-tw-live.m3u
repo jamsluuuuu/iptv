@@ -512,20 +512,14 @@ http://50.7.233.114:8278/mtvhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=117226703
 http://50.7.233.114:8278/Celestial/playlist.m3u8
 #EXTINF:-1 tvg-name="astro QJ" group-title="台湾电视（SMT）" tvg-id="1781" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/158_144.png",astro QJ
 http://50.7.233.114:8278/Quanjia/playlist.m3u8
-#EXTINF:-1 tvg-name="其他直播455" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png",其他直播455
+#EXTINF:-1 tvg-name="鳳凰資訊台" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png",鳳凰資訊台
 https://lihi.cc/R9JJ4
-#EXTINF:-1 tvg-name="其他直播456" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/ASTRO%20AEC.png",其他直播456
+#EXTINF:-1 tvg-name="Astro AEC" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/ASTRO%20AEC.png",Astro AEC
 https://lihi.cc/jDIHU
-#EXTINF:-1 tvg-name="其他直播457" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/ASTRO%20HUA%20HEE%20DAI.png",其他直播457
+#EXTINF:-1 tvg-name="Astro 歡喜台" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/ASTRO%20HUA%20HEE%20DAI.png",Astro 歡喜台
 https://lihi.cc/mg1P5
-#EXTINF:-1 tvg-name="其他直播458" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/IQIYI.png",其他直播458
+#EXTINF:-1 tvg-name="愛奇藝" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/IQIYI.png",愛奇藝
 https://lihi.cc/Mqt7J
-#EXTINF:-1 tvg-name="其他直播459" group-title="台湾电视（SMT）" tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/logo_litv_litv-longturn03_pc.png",其他直播459
-https://lihi.cc/x1ovR
-#EXTINF:-1 tvg-name="其他直播460" group-title="台湾电视（SMT）" tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/logo_litv_litv-longturn02_pc.png",其他直播460
-https://lihi.cc/bDFgZ
-#EXTINF:-1 tvg-name="其他直播461" group-title="台湾电视（SMT）" tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/logo_litv_litv-longturn11_pc.png",其他直播461
-https://lihi.cc/2UlPc
 #EXTINF:-1 tvg-name="CNEX纪实频道" group-title="海外纪录" tvg-id="CNEX" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@7@1752.png",CNEX纪实频道
 https://hami.gxdx.org/hami/1752.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="影迷数位纪实台" group-title="海外纪录" tvg-id="410773" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@21@2113_20251124091211.jpg",影迷数位纪实台
