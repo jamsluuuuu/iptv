@@ -401,7 +401,7 @@ http://50.7.233.114:8278/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&ts
 #EXTINF:-1 tvg-name="三立綜合HD" group-title="台湾电视（SMT）" tvg-id="457289" tvg-logo="https://jrys.top/channellogo/%E4%B8%89%E7%AB%8B%E7%BB%BC%E5%90%88%E5%8F%B0.png",三立綜合HD
 http://50.7.233.114:8278/sanlizhonghe/playlist.m3u8?tid=m3362167a08a014596868&ct=17874&tsum=4472a7c943b67bf52fe5e836ca9f3b6b
 #EXTINF:-1 tvg-name="三立戲劇HD" group-title="台湾电视（SMT）" tvg-id="457311" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000040.png",三立戲劇HD
-https://lihi.cc/CoKCl
+http://23.237.228.134/stream/s_ccMq5w7F4sctjcxzT3d7laB4XW1X1z6SoBGJxISNAF0/index.m3u8
 #EXTINF:-1 tvg-name="三立台灣HD" group-title="台湾电视（SMT）" tvg-id="456529" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE.png",三立台灣HD
 http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
 #EXTINF:-1 tvg-name="三立都會HD" group-title="台湾电视（SMT）" tvg-id="456530" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.oDPnHUfBbJy6gFNxg0PNlwAAAA?r=0&pid=Api&h=220&P=0",三立都會HD
