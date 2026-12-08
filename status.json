@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 06:16:24",
+  "generated_at": "2026-12-08 08:03:54",
   "total": 414,
   "counts": {
     "ok": 166,
@@ -8,7 +8,7 @@
     "unverified": 247
   },
   "last_check": "2026-12-08 06:16:16",
-  "last_search": "2026-12-07 07:57:21",
+  "last_search": "2026-12-08 07:57:13",
   "channels": [
     {
       "name": "CCTV-1 综合",
@@ -3971,24 +3971,6 @@
       "name": "Drama Movies",
       "group": "海外影剧",
       "since": "2026-11-19",
-      "bad_days": 2,
-      "reason": "http-404",
-      "status": "pending",
-      "note": "连续两天看不了且无核验通过的替代源，请 Lu 决定是否删除"
-    },
-    {
-      "name": "日本-NHK综合",
-      "group": "海外综合",
-      "since": "2026-12-06",
-      "bad_days": 2,
-      "reason": "static-frame",
-      "status": "pending",
-      "note": "连续两天看不了且无核验通过的替代源，请 Lu 决定是否删除"
-    },
-    {
-      "name": "三立戲劇HD",
-      "group": "台湾电视（SMT）",
-      "since": "2026-12-07",
       "bad_days": 2,
       "reason": "http-404",
       "status": "pending",
