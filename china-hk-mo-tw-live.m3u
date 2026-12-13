@@ -503,8 +503,6 @@ http://50.7.38.210:8072/fyi_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&
 http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d
 #EXTINF:-1 tvg-name="緯來體育HD" group-title="台湾电视（SMT）" tvg-id="456575" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E7%B7%AF%E4%BE%86%E9%AB%94%E8%82%B2HD.png",緯來體育HD
 http://50.7.38.210:8072/videolandsport/playlist.m3u8
-#EXTINF:-1 tvg-name="愛爾達體育1HD" group-title="台湾电视（SMT）" tvg-id="457243" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000158.png",愛爾達體育1HD
-http://50.7.233.114:8278/eltasport1_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="愛爾達體育2" group-title="台湾电视（SMT）" tvg-id="457244" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000157.png",愛爾達體育2
 http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="愛爾達體育3" group-title="台湾电视（SMT）" tvg-id="457245" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000156.png",愛爾達體育3
@@ -513,8 +511,6 @@ http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
 http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8?tid=mc9d789e8a1bb12836354&ct=17877&tsum=82c5ce1596dc364c112c79b239c3f5e8
 #EXTINF:-1 tvg-name="博斯運動一台" group-title="台湾电视（SMT）" tvg-id="457255" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8D%9A%E6%96%AF%E8%BF%90%E5%8A%A8%E4%B8%80%E5%8F%B0.png",博斯運動一台
 http://50.7.233.114:8278/bosisport1_twn/playlist.m3u8
-#EXTINF:-1 tvg-name="博斯高球二台" group-title="台湾电视（SMT）" tvg-id="457248" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%BA%8C%E5%8F%B0.png",博斯高球二台
-http://50.7.233.114:8278/bosigolf2_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="博斯無限" group-title="台湾电视（SMT）" tvg-id="457251" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8D%9A%E6%96%AF%E7%84%A1%E9%99%90.png",博斯無限
 http://50.7.38.210:8072/bosiunlimited_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="博斯網球" group-title="台湾电视（SMT）" tvg-id="457249" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8D%9A%E6%96%AF%E7%BD%91%E7%90%83%E5%8F%B0.png",博斯網球
@@ -525,8 +521,6 @@ http://50.7.38.210:8072/dazn1_twn/playlist.m3u8
 http://50.7.38.210:8072/mtvhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=70664b52411a3cc82615d4b8f95f38da
 #EXTINF:-1 tvg-name="天映頻道電影" group-title="台湾电视（SMT）" tvg-id="1298" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png",天映頻道電影
 http://50.7.38.210:8072/Celestial/playlist.m3u8
-#EXTINF:-1 tvg-name="astro QJ" group-title="台湾电视（SMT）" tvg-id="1781" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/158_144.png",astro QJ
-http://50.7.233.114:8278/Quanjia/playlist.m3u8
 #EXTINF:-1 tvg-name="鳳凰資訊台" group-title="台湾电视（SMT）" tvg-id="369783" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png",鳳凰資訊台
 https://lihi.cc/R9JJ4
 #EXTINF:-1 tvg-name="Astro AEC" group-title="台湾电视（SMT）" tvg-id="2226" tvg-logo="https://jrys.top/channellogo/ASTRO%20AEC.png",Astro AEC
@@ -535,6 +529,8 @@ https://lihi.cc/jDIHU
 https://lihi.cc/mg1P5
 #EXTINF:-1 tvg-name="愛奇藝" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/IQIYI.png",愛奇藝
 https://lihi.cc/Mqt7J
+#EXTINF:-1 tvg-name="中天亞洲台" group-title="台湾电视（SMT）" tvg-id="410372" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/424_144.png",中天亞洲台
+http://live.yiwo.uk:50002/index.m3u8?pid=4gtv-4gtv109&sd=1080&proxy=false&token=yiwo
 #EXTINF:-1 tvg-name="台視HD" group-title="台湾电视（BMH）" tvg-id="456505" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A7%86.png",台視HD
 https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中視HD" group-title="台湾电视（BMH）" tvg-id="456508" tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/logo_litv_4gtv-4gtv040_tv.png",中視HD
