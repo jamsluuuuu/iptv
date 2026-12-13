@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13 06:16:47",
-  "total": 414,
+  "generated_at": "2026-12-13 08:05:17",
+  "total": 412,
   "counts": {
     "ok": 173,
     "replaced": 0,
     "dead": 1,
-    "unverified": 240
+    "unverified": 238
   },
   "last_check": "2026-12-13 06:16:39",
-  "last_search": "2026-12-12 07:57:11",
+  "last_search": "2026-12-13 07:57:10",
   "channels": [
     {
       "name": "CCTV-1 综合",
@@ -1856,15 +1856,6 @@
       "bad_days": 0
     },
     {
-      "name": "愛爾達體育1HD",
-      "group": "台湾电视（SMT）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 5993,
-      "note": "http-401",
-      "bad_days": 0
-    },
-    {
       "name": "愛爾達體育2",
       "group": "台湾电视（SMT）",
       "status": "unverified",
@@ -1897,15 +1888,6 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": 5859,
-      "note": "http-401",
-      "bad_days": 0
-    },
-    {
-      "name": "博斯高球二台",
-      "group": "台湾电视（SMT）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 5839,
       "note": "http-401",
       "bad_days": 0
     },
@@ -1955,15 +1937,6 @@
       "bad_days": 0
     },
     {
-      "name": "astro QJ",
-      "group": "台湾电视（SMT）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 7208,
-      "note": "http-401",
-      "bad_days": 1
-    },
-    {
       "name": "鳳凰資訊台",
       "group": "台湾电视（SMT）",
       "status": "unverified",
@@ -1997,6 +1970,15 @@
       "resolution": null,
       "open_ms": null,
       "note": "segment-http-error-page",
+      "bad_days": 0
+    },
+    {
+      "name": "中天亞洲台",
+      "group": "台湾电视（SMT）",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "",
       "bad_days": 0
     },
     {
