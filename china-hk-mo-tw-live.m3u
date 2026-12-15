@@ -1,4 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/jamsluuuuu/iptv/main/epg.xml"
+# 2026-12-15 07:59 搜源替换（更快/更清）：CCTV 8K 超 更快 1304ms -> 657ms，新源 http://gmxw.7766.org:808/hls/96/index.m3u8（zilong7728，两时点核验通过）
 # 2026-12-08 10:15 kf129378 每日检查：上游 SMT 中继换站 50.7.233.114:8278（401 已死）→ 50.7.38.210:8072，72 台换新站（9 台两时点抽帧核验通过：TVBS新聞/東森新聞/三立台灣/民視/台視/中視/HBO/緯來體育/天映；其余 63 台播单 200 在走）；8 台新站 404 暂留旧站（astro QJ/博斯高球二台/愛爾達體育1 無備用；博斯運動一台/罪案偵緝/愛爾達體育2/3/4 另有 Hami 條目）
 # 2026-12-06 08:02 搜源替换（更快/更清）：Trace Sport Stars 更快 2302ms -> 1498ms，新源 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8（zilong7728，两时点核验通过）
 # 2026-12-06 08:01 搜源替换（更快/更清）：TVBS Asia 更清 1280x720 -> 1920x1080，新源 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8（zilong7728，两时点核验通过）
@@ -142,7 +143,7 @@ https://mursor.ottiptv.cc/mcp/guoxue.m3u8?userid=625559087&sign=5473b1d6ac838053
 #EXTINF:-1 tvg-name="CCTV 4K 超" group-title="央视频道" tvg-id="539634" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_4K_%E8%B6%85.png",CCTV 4K 超
 http://107.150.52.50:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-name="CCTV 8K 超" group-title="央视频道" tvg-id="545950" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_8K_%E8%B6%85.png",CCTV 8K 超
-http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+http://gmxw.7766.org:808/hls/96/index.m3u8
 #EXTINF:-1 tvg-name="CCTV 16 4K 超" group-title="央视频道" tvg-id="583727" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_16_%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png",CCTV 16 4K 超
 https://mursor.ottiptv.cc/mcp/cctv164k.m3u8?userid=625559087&sign=c6d892216debd6da8011b9c43f4d6eaaed4108a4179b74db2866b7e172783050b9c9d1f1b8b7d06f5d418ce73ea68e339ae7e0459bb21c85de66d1177054999aa70dd604a12514128da09e692284de&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-name="重温经典" group-title="央视频道" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png",重温经典

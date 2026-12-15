@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 06:17:49",
+  "generated_at": "2026-12-15 08:07:21",
   "total": 412,
   "counts": {
     "ok": 173,
@@ -8,7 +8,7 @@
     "unverified": 236
   },
   "last_check": "2026-12-15 06:17:40",
-  "last_search": "2026-12-14 07:57:07",
+  "last_search": "2026-12-15 07:57:29",
   "channels": [
     {
       "name": "CCTV-1 综合",
@@ -3721,16 +3721,6 @@
   ],
   "replacements": [
     {
-      "name": "山西卫视",
-      "old_url": "https://outlivecloud-cdn.ysp.cctv.cn/9E63857644BE130F486E6C4220CBFE0A05679CFC1F3F1769AFD93EC43C7716E18C5C2EC5984AA8696701567D2AB0539A9F8F019CD193375E7F2B4FE3CEF78E39F891CD8ADD1E073C62FF92D4C4E5D8ABEDA737B08ADCC68509847F1FE7BCBA364CDC9F2D14EF91AEB0641CEDAE02239B3ABC113926F5C0EC499D19FD7B567019E8346B829D504A29C418652B990A0B23E1A733F9252A96A80DA2B5B4BEA79CA4/2025560803.m3u8?from=player&svrtime=1795073614&pid=600190407&cdn=5401",
-      "new_url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
-      "at": "2026-11-19 07:57:12",
-      "reason": "search-new: 更快 8089ms -> 1203ms",
-      "source": "zilong7728",
-      "resolution": "1920x1080",
-      "open_ms": 1203
-    },
-    {
       "name": "江西卫视",
       "old_url": "https://outlivecloud-cdn.ysp.cctv.cn/AB3CB97A32C533666941E91554D0D3A61361E75CCE8603A813FA2D61B2C17F8B1E0D92C1ABAAB745BEBDF794C31A8541469CBB2C71B1BF9B1B7049577D4D4D9CB47046FA82CFC4F58797943CB07B91CD984B686E5A1809CE1FFDED286F2FBC28EF37FB7EC9E63414E4A52259254E255B1C675E5A6A650314B7C93EB803C74A062ADEAC8E50562903D5EC2D2A2AD6A32E63C6BE12DCC4C8E3FF2CCB2F37CD6FE3/2024061703.m3u8?from=player&svrtime=1795073539&pid=600002503&cdn=5401",
       "new_url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -3919,6 +3909,16 @@
       "source": "zilong7728",
       "resolution": "1920x1080",
       "open_ms": 1498
+    },
+    {
+      "name": "CCTV 8K 超",
+      "old_url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "new_url": "http://gmxw.7766.org:808/hls/96/index.m3u8",
+      "at": "2026-12-15 07:57:29",
+      "reason": "search-new: 更快 1304ms -> 657ms",
+      "source": "zilong7728",
+      "resolution": "1920x1080",
+      "open_ms": 657
     }
   ],
   "deletion_requests": [
