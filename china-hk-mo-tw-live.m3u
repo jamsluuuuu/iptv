@@ -454,6 +454,8 @@ http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487
 https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 #EXTINF:-1 tvg-name="中天新聞" group-title="台湾电视（SMT）" tvg-logo="https://dl.memuplay.com/new_market/img/dev.ctinews.jbravo.userapp.icon.2024-12-17-00-24-30.png",中天新聞
 http://50.7.38.210:8072/ctinews/playlist.m3u8
+#EXTINF:-1 tvg-name="中天亞洲台" group-title="台湾电视（SMT）" tvg-id="410372" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/424_144.png",中天亞洲台
+http://live.yiwo.uk:50002/index.m3u8?pid=4gtv-4gtv109&sd=1080&proxy=false&token=yiwo
 #EXTINF:-1 tvg-name="民視新聞HD" group-title="台湾电视（SMT）" tvg-id="456553" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9EHD.png",民視新聞HD
 http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
 #EXTINF:-1 tvg-name="TVBS新聞HD" group-title="台湾电视（SMT）" tvg-id="456556" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/TVBS%E6%96%B0%E9%97%BB.png",TVBS新聞HD
@@ -530,8 +532,6 @@ https://lihi.cc/jDIHU
 https://lihi.cc/mg1P5
 #EXTINF:-1 tvg-name="愛奇藝" group-title="台湾电视（SMT）" tvg-logo="https://jrys.top/channellogo/IQIYI.png",愛奇藝
 https://lihi.cc/Mqt7J
-#EXTINF:-1 tvg-name="中天亞洲台" group-title="台湾电视（SMT）" tvg-id="410372" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/424_144.png",中天亞洲台
-http://live.yiwo.uk:50002/index.m3u8?pid=4gtv-4gtv109&sd=1080&proxy=false&token=yiwo
 #EXTINF:-1 tvg-name="台視HD" group-title="台湾电视（BMH）" tvg-id="456505" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A7%86.png",台視HD
 https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中視HD" group-title="台湾电视（BMH）" tvg-id="456508" tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/logo_litv_4gtv-4gtv040_tv.png",中視HD
