@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21 20:08:58",
-  "total": 414,
+  "generated_at": "2026-12-22 06:14:51",
+  "total": 402,
   "counts": {
-    "ok": 138,
+    "ok": 152,
     "replaced": 0,
     "dead": 1,
-    "unverified": 275
+    "unverified": 249
   },
-  "last_check": "2026-12-21 20:08:50",
+  "last_check": "2026-12-22 06:14:43",
   "last_search": "2026-12-21 07:57:24",
   "channels": [
     {
@@ -15,7 +15,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5806,
+      "open_ms": 4926,
       "note": "",
       "bad_days": 0
     },
@@ -24,7 +24,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4261,
+      "open_ms": 4396,
       "note": "",
       "bad_days": 0
     },
@@ -33,7 +33,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3823,
+      "open_ms": 3906,
       "note": "",
       "bad_days": 0
     },
@@ -42,7 +42,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4482,
+      "open_ms": 3566,
       "note": "",
       "bad_days": 0
     },
@@ -51,7 +51,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5975,
+      "open_ms": 2673,
       "note": "",
       "bad_days": 0
     },
@@ -60,7 +60,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 6203,
+      "open_ms": 5316,
       "note": "",
       "bad_days": 0
     },
@@ -69,7 +69,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3399,
+      "open_ms": 2450,
       "note": "",
       "bad_days": 0
     },
@@ -78,7 +78,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5290,
+      "open_ms": 3222,
       "note": "",
       "bad_days": 0
     },
@@ -87,7 +87,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3775,
+      "open_ms": 3540,
       "note": "",
       "bad_days": 0
     },
@@ -96,7 +96,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4761,
+      "open_ms": 2826,
       "note": "",
       "bad_days": 0
     },
@@ -105,7 +105,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5872,
+      "open_ms": 4650,
       "note": "",
       "bad_days": 0
     },
@@ -114,7 +114,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5121,
+      "open_ms": 3900,
       "note": "",
       "bad_days": 0
     },
@@ -123,7 +123,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3593,
+      "open_ms": 5317,
       "note": "",
       "bad_days": 0
     },
@@ -132,7 +132,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5675,
+      "open_ms": 2953,
       "note": "",
       "bad_days": 0
     },
@@ -141,7 +141,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3682,
+      "open_ms": 4059,
       "note": "",
       "bad_days": 0
     },
@@ -150,7 +150,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5636,
+      "open_ms": 4800,
       "note": "",
       "bad_days": 0
     },
@@ -159,7 +159,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3651,
+      "open_ms": 3611,
       "note": "",
       "bad_days": 0
     },
@@ -168,7 +168,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3347,
+      "open_ms": 2122,
       "note": "",
       "bad_days": 0
     },
@@ -177,7 +177,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 4184,
+      "open_ms": 3101,
       "note": "",
       "bad_days": 0
     },
@@ -186,7 +186,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 4336,
+      "open_ms": 3217,
       "note": "",
       "bad_days": 0
     },
@@ -195,7 +195,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 4595,
+      "open_ms": 2291,
       "note": "",
       "bad_days": 0
     },
@@ -204,16 +204,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5309,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "国学频道",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 5297,
+      "open_ms": 2865,
       "note": "",
       "bad_days": 0
     },
@@ -222,7 +213,7 @@
       "group": "央视频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 507,
+      "open_ms": 467,
       "note": "http-403",
       "bad_days": 0
     },
@@ -231,7 +222,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1267,
+      "open_ms": 2773,
       "note": "",
       "bad_days": 0
     },
@@ -240,7 +231,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2456,
+      "open_ms": 2654,
       "note": "",
       "bad_days": 0
     },
@@ -249,7 +240,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 4490,
+      "open_ms": 4977,
       "note": "",
       "bad_days": 0
     },
@@ -258,35 +249,35 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": null,
-      "open_ms": 2406,
+      "open_ms": 1625,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "CHC影迷",
       "group": "央视频道",
-      "status": "ok",
+      "status": "unverified",
       "resolution": null,
-      "open_ms": 4191,
-      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
+      "open_ms": 3329,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
       "name": "CHC动作",
       "group": "央视频道",
-      "status": "ok",
+      "status": "unverified",
       "resolution": null,
-      "open_ms": 4823,
-      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
+      "open_ms": 3742,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
       "name": "CHC家庭",
       "group": "央视频道",
-      "status": "ok",
+      "status": "unverified",
       "resolution": null,
-      "open_ms": 3707,
-      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
+      "open_ms": 4610,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -294,17 +285,17 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2268,
+      "open_ms": 2935,
       "note": "",
       "bad_days": 0
     },
     {
       "name": "浙江卫视",
       "group": "省级卫视",
-      "status": "ok",
-      "resolution": "3840x2160",
-      "open_ms": 3530,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(474)",
       "bad_days": 0
     },
     {
@@ -312,7 +303,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 3627,
+      "open_ms": 5133,
       "note": "",
       "bad_days": 0
     },
@@ -321,7 +312,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2029,
+      "open_ms": 1693,
       "note": "",
       "bad_days": 0
     },
@@ -330,7 +321,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2208,
+      "open_ms": 1896,
       "note": "",
       "bad_days": 0
     },
@@ -339,7 +330,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2980,
+      "open_ms": 2346,
       "note": "",
       "bad_days": 0
     },
@@ -348,7 +339,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2443,
+      "open_ms": 1717,
       "note": "",
       "bad_days": 0
     },
@@ -357,7 +348,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2883,
+      "open_ms": 2241,
       "note": "",
       "bad_days": 0
     },
@@ -366,7 +357,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2253,
+      "open_ms": 1918,
       "note": "",
       "bad_days": 0
     },
@@ -375,7 +366,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2579,
+      "open_ms": 2452,
       "note": "",
       "bad_days": 0
     },
@@ -384,7 +375,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2388,
+      "open_ms": 1995,
       "note": "",
       "bad_days": 0
     },
@@ -393,7 +384,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2071,
+      "open_ms": 2672,
       "note": "",
       "bad_days": 0
     },
@@ -402,7 +393,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1911,
+      "open_ms": 1688,
       "note": "",
       "bad_days": 0
     },
@@ -411,7 +402,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2473,
+      "open_ms": 2057,
       "note": "",
       "bad_days": 0
     },
@@ -420,7 +411,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2397,
+      "open_ms": 2436,
       "note": "",
       "bad_days": 0
     },
@@ -429,7 +420,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2613,
+      "open_ms": 2369,
       "note": "",
       "bad_days": 0
     },
@@ -438,7 +429,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2957,
+      "open_ms": 1841,
       "note": "",
       "bad_days": 0
     },
@@ -447,7 +438,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2093,
+      "open_ms": 2390,
       "note": "",
       "bad_days": 0
     },
@@ -456,7 +447,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2409,
+      "open_ms": 3009,
       "note": "",
       "bad_days": 0
     },
@@ -465,7 +456,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2196,
+      "open_ms": 2028,
       "note": "",
       "bad_days": 0
     },
@@ -474,7 +465,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2317,
+      "open_ms": 1803,
       "note": "",
       "bad_days": 0
     },
@@ -483,7 +474,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2098,
+      "open_ms": 2259,
       "note": "",
       "bad_days": 0
     },
@@ -492,7 +483,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 795,
+      "open_ms": 2576,
       "note": "",
       "bad_days": 0
     },
@@ -501,17 +492,17 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1924,
+      "open_ms": 2040,
       "note": "",
       "bad_days": 0
     },
     {
       "name": "青海卫视",
       "group": "省级卫视",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 2389,
-      "note": "http-503",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 2776,
+      "note": "",
       "bad_days": 0
     },
     {
@@ -519,7 +510,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2480,
+      "open_ms": 2324,
       "note": "http-503",
       "bad_days": 0
     },
@@ -528,7 +519,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2396,
+      "open_ms": 2755,
       "note": "http-503",
       "bad_days": 0
     },
@@ -537,7 +528,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2242,
+      "open_ms": 2368,
       "note": "http-503",
       "bad_days": 0
     },
@@ -546,7 +537,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "3840x2160",
-      "open_ms": 2238,
+      "open_ms": 7861,
       "note": "",
       "bad_days": 0
     },
@@ -555,7 +546,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2869,
+      "open_ms": 3347,
       "note": "",
       "bad_days": 0
     },
@@ -573,7 +564,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1280,
+      "open_ms": 1199,
       "note": "",
       "bad_days": 0
     },
@@ -582,26 +573,17 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 762,
+      "open_ms": 687,
       "note": "",
       "bad_days": 0
     },
     {
       "name": "河南卫视",
       "group": "省级卫视",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 1852,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "南国都市4K",
-      "group": "省级卫视",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 3008,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -609,7 +591,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 3721,
+      "open_ms": 3924,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -618,7 +600,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 3129,
+      "open_ms": 2603,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -627,7 +609,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 4540,
+      "open_ms": 2905,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -636,7 +618,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 3846,
+      "open_ms": 3682,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -645,7 +627,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3329,
+      "open_ms": 5851,
       "note": "",
       "bad_days": 0
     },
@@ -663,7 +645,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1707,
+      "open_ms": 1593,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -690,7 +672,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2266,
+      "open_ms": 1694,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -717,7 +699,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1824,
+      "open_ms": 2128,
       "note": "",
       "bad_days": 0
     },
@@ -726,7 +708,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2356,
+      "open_ms": 2588,
       "note": "",
       "bad_days": 0
     },
@@ -735,7 +717,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2162,
+      "open_ms": 1948,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -744,7 +726,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2093,
+      "open_ms": 2351,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -753,7 +735,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2748,
+      "open_ms": 2887,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -762,7 +744,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1790,
+      "open_ms": 2141,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -771,7 +753,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2097,
+      "open_ms": 2237,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -780,7 +762,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2475,
+      "open_ms": 2743,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -789,7 +771,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2781,
+      "open_ms": 2850,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -798,7 +780,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2669,
+      "open_ms": 2300,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -807,7 +789,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3086,
+      "open_ms": 2906,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -816,7 +798,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2354,
+      "open_ms": 2430,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -825,7 +807,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2103,
+      "open_ms": 2334,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -834,7 +816,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1865,
+      "open_ms": 2673,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -843,7 +825,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2725,
+      "open_ms": 3429,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -852,7 +834,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2767,
+      "open_ms": 2461,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -861,7 +843,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2678,
+      "open_ms": 2936,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -870,7 +852,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2481,
+      "open_ms": 2908,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -879,7 +861,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "720x540",
-      "open_ms": 3118,
+      "open_ms": 3277,
       "note": "",
       "bad_days": 0
     },
@@ -888,7 +870,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2312,
+      "open_ms": 3462,
       "note": "",
       "bad_days": 0
     },
@@ -897,8 +879,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2270,
-      "note": "http-403",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -906,7 +888,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 3197,
+      "open_ms": 3259,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -915,7 +897,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2900,
+      "open_ms": 3001,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -924,7 +906,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2340,
+      "open_ms": 3603,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -933,7 +915,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3060,
+      "open_ms": 2720,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -942,7 +924,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2099,
+      "open_ms": 3050,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -951,7 +933,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1964,
+      "open_ms": 2985,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -960,7 +942,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2047,
+      "open_ms": 2785,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -969,7 +951,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1710,
+      "open_ms": 3696,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -978,7 +960,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1655,
+      "open_ms": 3119,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -987,7 +969,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2703,
+      "open_ms": 3849,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -996,7 +978,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2387,
+      "open_ms": 3186,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1005,7 +987,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3046,
+      "open_ms": 3446,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1014,7 +996,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2047,
+      "open_ms": 3031,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1023,7 +1005,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2334,
+      "open_ms": 3360,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1032,7 +1014,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1862,
+      "open_ms": 2901,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1041,7 +1023,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2155,
+      "open_ms": 2141,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1050,7 +1032,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3219,
+      "open_ms": 3399,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1059,7 +1041,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1906,
+      "open_ms": 2757,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1068,7 +1050,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2653,
+      "open_ms": 2987,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1077,7 +1059,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2170,
+      "open_ms": 2941,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1086,25 +1068,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2335,
-      "note": "variant-fetch-failed",
-      "bad_days": 0
-    },
-    {
-      "name": "猪哥亮歌厅秀",
-      "group": "台湾电视",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 2166,
-      "note": "variant-fetch-failed",
-      "bad_days": 0
-    },
-    {
-      "name": "中央气象署影音频道",
-      "group": "台湾电视",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 2573,
+      "open_ms": 2753,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1113,7 +1077,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2089,
+      "open_ms": 2318,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1122,7 +1086,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2204,
+      "open_ms": 2943,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1131,7 +1095,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2052,
+      "open_ms": 2525,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1140,7 +1104,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2484,
+      "open_ms": 3355,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1149,7 +1113,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2123,
+      "open_ms": 2428,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1158,7 +1122,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3014,
+      "open_ms": 2389,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1167,7 +1131,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2506,
+      "open_ms": 3321,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1176,7 +1140,7 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2471,
+      "open_ms": 2247,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1185,53 +1149,53 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2283,
+      "open_ms": 1773,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
     {
       "name": "台視HD",
       "group": "台湾电视（SMT）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 8689,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "中視HD",
       "group": "台湾电视（SMT）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 5775,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "華視HD",
       "group": "台湾电视（SMT）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 6124,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "民視HD",
       "group": "台湾电视（SMT）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 5142,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "公視HD",
       "group": "台湾电视（SMT）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-http-error-page",
+      "open_ms": 4659,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
@@ -1239,7 +1203,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1468,
+      "open_ms": 1319,
       "note": "",
       "bad_days": 0
     },
@@ -1248,7 +1212,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1210,
+      "open_ms": 1147,
       "note": "",
       "bad_days": 0
     },
@@ -1257,7 +1221,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1701,
+      "open_ms": 2345,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1275,7 +1239,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1087,
+      "open_ms": 1336,
       "note": "",
       "bad_days": 0
     },
@@ -1283,8 +1247,8 @@
       "name": "DISCOVERY科學",
       "group": "台湾电视（SMT）",
       "status": "ok",
-      "resolution": "1280x720",
-      "open_ms": 1158,
+      "resolution": "1920x1080",
+      "open_ms": 1166,
       "note": "",
       "bad_days": 0
     },
@@ -1293,7 +1257,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1156,
+      "open_ms": 1559,
       "note": "",
       "bad_days": 0
     },
@@ -1302,7 +1266,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5652,
+      "open_ms": 5728,
       "note": "http-401",
       "bad_days": 0
     },
@@ -1312,7 +1276,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1308)",
+      "note": "segment-too-small(1309)",
       "bad_days": 0
     },
     {
@@ -1320,7 +1284,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1149,
+      "open_ms": 1352,
       "note": "",
       "bad_days": 0
     },
@@ -1329,7 +1293,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1603,
+      "open_ms": 1448,
       "note": "",
       "bad_days": 0
     },
@@ -1338,25 +1302,25 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1115,
+      "open_ms": 1179,
       "note": "",
       "bad_days": 0
     },
     {
       "name": "東森幼幼HD",
       "group": "台湾电视（SMT）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1308)",
+      "open_ms": 6953,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "愛爾達綜合",
       "group": "台湾电视（SMT）",
       "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 1405,
+      "resolution": "1280x720",
+      "open_ms": 1213,
       "note": "",
       "bad_days": 0
     },
@@ -1392,7 +1356,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1184,
+      "open_ms": 1179,
       "note": "",
       "bad_days": 0
     },
@@ -1401,9 +1365,9 @@
       "group": "台湾电视（SMT）",
       "status": "dead",
       "resolution": null,
-      "open_ms": 956,
+      "open_ms": 696,
       "note": "http-404",
-      "bad_days": 15
+      "bad_days": 16
     },
     {
       "name": "三立台灣HD",
@@ -1428,17 +1392,17 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1279,
+      "open_ms": 1189,
       "note": "",
       "bad_days": 0
     },
     {
       "name": "東森綜合HD",
       "group": "台湾电视（SMT）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 8656,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
@@ -1455,7 +1419,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5770,
+      "open_ms": 4818,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1464,7 +1428,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6547,
+      "open_ms": 4905,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1473,7 +1437,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1795,
+      "open_ms": 1134,
       "note": "",
       "bad_days": 0
     },
@@ -1482,7 +1446,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1234,
+      "open_ms": 1275,
       "note": "",
       "bad_days": 0
     },
@@ -1491,7 +1455,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6620,
+      "open_ms": 4551,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1500,7 +1464,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6859,
+      "open_ms": 4626,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1509,7 +1473,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3980,
+      "open_ms": 5340,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1518,7 +1482,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1381,
+      "open_ms": 1574,
       "note": "",
       "bad_days": 0
     },
@@ -1527,7 +1491,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3914,
+      "open_ms": 5302,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1536,8 +1500,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5733,
-      "note": "segment-fetch-failed(empty)",
+      "open_ms": null,
+      "note": "segment-too-small(1379)",
       "bad_days": 0
     },
     {
@@ -1555,7 +1519,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1379)",
+      "note": "segment-too-small(1376)",
       "bad_days": 0
     },
     {
@@ -1563,7 +1527,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7557,
+      "open_ms": 5844,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1572,8 +1536,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1308)",
+      "open_ms": 4666,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1581,7 +1545,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1986,
+      "open_ms": 2205,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -1590,8 +1554,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 3777,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1599,8 +1563,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 3521,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1608,8 +1572,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-http-error-page",
+      "open_ms": 3817,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1617,7 +1581,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1342,
+      "open_ms": 1144,
       "note": "http-403",
       "bad_days": 0
     },
@@ -1626,7 +1590,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1342,
+      "open_ms": 1144,
       "note": "http-403",
       "bad_days": 0
     },
@@ -1635,7 +1599,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": null,
-      "open_ms": 3222,
+      "open_ms": 3489,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -1644,7 +1608,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": null,
-      "open_ms": 2246,
+      "open_ms": 2397,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -1653,8 +1617,26 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 4241,
+      "open_ms": 1966,
       "note": "http-502",
+      "bad_days": 0
+    },
+    {
+      "name": "美亞電影台",
+      "group": "台湾电视（SMT）",
+      "status": "ok",
+      "resolution": "1280x720",
+      "open_ms": 3043,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "民視旅遊台",
+      "group": "台湾电视（SMT）",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 2526,
+      "note": "",
       "bad_days": 0
     },
     {
@@ -1662,8 +1644,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 4463,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1671,8 +1653,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 4522,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1680,8 +1662,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(38)",
+      "open_ms": 4819,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1689,7 +1671,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 442,
+      "open_ms": 800,
       "note": "",
       "bad_days": 0
     },
@@ -1698,8 +1680,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(38)",
+      "open_ms": 4934,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1707,8 +1689,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(38)",
+      "open_ms": 5830,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -1716,7 +1698,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5303,
+      "open_ms": 5269,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1725,8 +1707,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5990,
-      "note": "http-502",
+      "open_ms": 6639,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -1734,7 +1716,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7263,
+      "open_ms": 4469,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1743,7 +1725,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3518,
+      "open_ms": 4485,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1752,7 +1734,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1203,
+      "open_ms": 1208,
       "note": "",
       "bad_days": 0
     },
@@ -1761,7 +1743,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1143,
+      "open_ms": 1335,
       "note": "",
       "bad_days": 0
     },
@@ -1770,7 +1752,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5255,
+      "open_ms": 5101,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1779,7 +1761,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1074,
+      "open_ms": 1216,
       "note": "",
       "bad_days": 0
     },
@@ -1788,7 +1770,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2855,
+      "open_ms": 2373,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1797,7 +1779,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1377,
+      "open_ms": 1208,
       "note": "",
       "bad_days": 0
     },
@@ -1806,7 +1788,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2214,
+      "open_ms": 2153,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1815,7 +1797,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2451,
+      "open_ms": 2505,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1824,7 +1806,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1976,
+      "open_ms": 4942,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1833,7 +1815,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1264,
+      "open_ms": 1182,
       "note": "",
       "bad_days": 0
     },
@@ -1842,7 +1824,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1024x576",
-      "open_ms": 1365,
+      "open_ms": 1109,
       "note": "",
       "bad_days": 0
     },
@@ -1851,7 +1833,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1024x576",
-      "open_ms": 1240,
+      "open_ms": 1156,
       "note": "",
       "bad_days": 0
     },
@@ -1860,7 +1842,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1024x576",
-      "open_ms": 1114,
+      "open_ms": 1119,
       "note": "",
       "bad_days": 0
     },
@@ -1869,7 +1851,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3257,
+      "open_ms": 1757,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1878,7 +1860,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3436,
+      "open_ms": 1879,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1887,7 +1869,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5640,
+      "open_ms": 5654,
       "note": "http-401",
       "bad_days": 0
     },
@@ -1896,7 +1878,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5817,
+      "open_ms": 5735,
       "note": "http-401",
       "bad_days": 0
     },
@@ -1905,7 +1887,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6324,
+      "open_ms": 5679,
       "note": "http-401",
       "bad_days": 0
     },
@@ -1914,7 +1896,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5878,
+      "open_ms": 5791,
       "note": "http-401",
       "bad_days": 0
     },
@@ -1923,7 +1905,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1126,
+      "open_ms": 1270,
       "note": "",
       "bad_days": 0
     },
@@ -1931,8 +1913,8 @@
       "name": "博斯網球",
       "group": "台湾电视（SMT）",
       "status": "ok",
-      "resolution": "1280x720",
-      "open_ms": 1105,
+      "resolution": "1920x1080",
+      "open_ms": 1110,
       "note": "",
       "bad_days": 0
     },
@@ -1941,7 +1923,7 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3711,
+      "open_ms": 2987,
       "note": "http-502",
       "bad_days": 0
     },
@@ -1950,7 +1932,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1116,
+      "open_ms": 1077,
       "note": "",
       "bad_days": 0
     },
@@ -1959,7 +1941,7 @@
       "group": "台湾电视（SMT）",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 1340,
+      "open_ms": 1389,
       "note": "",
       "bad_days": 0
     },
@@ -1986,8 +1968,8 @@
       "group": "台湾电视（SMT）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1400,
-      "note": "http-403",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -2002,73 +1984,64 @@
     {
       "name": "台視HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 8689,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "中視HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 5775,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "華視HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 6124,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "民視HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 5142,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "公視HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-http-error-page",
+      "open_ms": 4659,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "人間衛視HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": 8039,
-      "note": "http-502",
-      "bad_days": 0
-    },
-    {
-      "name": "大愛HD",
-      "group": "台湾电视（BMH）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": null,
-      "note": "segment-http-error-page",
+      "open_ms": 6764,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "好消息HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": 7294,
-      "note": "http-502",
+      "open_ms": 6828,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
@@ -2095,7 +2068,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1308)",
+      "note": "segment-too-small(1309)",
       "bad_days": 0
     },
     {
@@ -2113,7 +2086,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1308)",
+      "note": "segment-too-small(1306)",
       "bad_days": 0
     },
     {
@@ -2139,8 +2112,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1398)",
+      "open_ms": 8778,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -2148,26 +2121,26 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1218)",
+      "open_ms": 9476,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
       "name": "momo親子台HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 6935,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "東森幼幼HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1308)",
+      "open_ms": 6953,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
@@ -2227,10 +2200,10 @@
     {
       "name": "東森綜合HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 8656,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
@@ -2256,7 +2229,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5770,
+      "open_ms": 4818,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2265,7 +2238,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6869,
+      "open_ms": 3854,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2274,7 +2247,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6547,
+      "open_ms": 4905,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2283,7 +2256,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6620,
+      "open_ms": 4551,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2292,7 +2265,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6859,
+      "open_ms": 4626,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2301,7 +2274,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3980,
+      "open_ms": 5340,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2310,7 +2283,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3914,
+      "open_ms": 5302,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2319,8 +2292,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 4219,
-      "note": "http-502",
+      "open_ms": null,
+      "note": "segment-too-small(1308)",
       "bad_days": 0
     },
     {
@@ -2328,8 +2301,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5733,
-      "note": "segment-fetch-failed(empty)",
+      "open_ms": null,
+      "note": "segment-too-small(1379)",
       "bad_days": 0
     },
     {
@@ -2356,7 +2329,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1379)",
+      "note": "segment-too-small(1376)",
       "bad_days": 0
     },
     {
@@ -2365,7 +2338,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1379)",
+      "note": "segment-too-small(1375)",
       "bad_days": 0
     },
     {
@@ -2374,7 +2347,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1379)",
+      "note": "segment-too-small(1374)",
       "bad_days": 0
     },
     {
@@ -2382,17 +2355,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1379)",
-      "bad_days": 0
-    },
-    {
-      "name": "國會頻道1",
-      "group": "台湾电视（BMH）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1379)",
+      "open_ms": 9936,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2400,8 +2364,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1379)",
+      "open_ms": 5027,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2409,7 +2373,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7557,
+      "open_ms": 5844,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2418,7 +2382,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7146,
+      "open_ms": 4924,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2427,8 +2391,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1308)",
+      "open_ms": 4666,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2436,8 +2400,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 3777,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2445,8 +2409,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 3521,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2454,8 +2418,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-http-error-page",
+      "open_ms": 3817,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2463,7 +2427,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1342,
+      "open_ms": 1144,
       "note": "http-403",
       "bad_days": 0
     },
@@ -2472,17 +2436,17 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 4463,
+      "note": "http-502",
       "bad_days": 0
     },
     {
       "name": "三立新聞HD",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 7720,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
@@ -2490,8 +2454,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1309)",
+      "open_ms": 4522,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2499,8 +2463,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(38)",
+      "open_ms": 4819,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2508,8 +2472,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(38)",
+      "open_ms": 4934,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2517,8 +2481,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(38)",
+      "open_ms": 5830,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2526,8 +2490,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(38)",
+      "open_ms": 5373,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2535,8 +2499,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1379)",
+      "open_ms": 5190,
+      "note": "http-502",
       "bad_days": 0
     },
     {
@@ -2544,7 +2508,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5303,
+      "open_ms": 5269,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2553,7 +2517,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5360,
+      "open_ms": 5442,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2562,8 +2526,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5990,
-      "note": "http-502",
+      "open_ms": 6639,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -2571,7 +2535,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7263,
+      "open_ms": 4469,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2580,7 +2544,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6312,
+      "open_ms": 4242,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2589,7 +2553,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5301,
+      "open_ms": 3623,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2598,7 +2562,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5174,
+      "open_ms": 3482,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2607,17 +2571,17 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 4665,
-      "note": "http-502",
+      "open_ms": 6757,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
       "name": "NHK BSP",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 4466,
-      "note": "http-502",
+      "status": "ok",
+      "resolution": "1280x720",
+      "open_ms": 9850,
+      "note": "",
       "bad_days": 0
     },
     {
@@ -2625,7 +2589,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3518,
+      "open_ms": 4485,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2634,7 +2598,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 4661,
+      "open_ms": 5085,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2643,7 +2607,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 5255,
+      "open_ms": 5101,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2652,7 +2616,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2855,
+      "open_ms": 2373,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2661,7 +2625,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2214,
+      "open_ms": 2153,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2670,7 +2634,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2451,
+      "open_ms": 2505,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2679,7 +2643,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1976,
+      "open_ms": 4942,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2688,7 +2652,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2587,
+      "open_ms": 2234,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2697,8 +2661,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2724,
-      "note": "http-502",
+      "open_ms": 5064,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -2706,7 +2670,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3257,
+      "open_ms": 1757,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2715,16 +2679,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3436,
-      "note": "http-502",
-      "bad_days": 0
-    },
-    {
-      "name": "博斯高球一台HD",
-      "group": "台湾电视（BMH）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 3986,
+      "open_ms": 1879,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2742,7 +2697,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3422,
+      "open_ms": 3897,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2751,8 +2706,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3346,
-      "note": "http-502",
+      "open_ms": null,
+      "note": "segment-too-small(1198)",
       "bad_days": 0
     },
     {
@@ -2760,7 +2715,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3711,
+      "open_ms": 2987,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2769,7 +2724,7 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3864,
+      "open_ms": 2274,
       "note": "http-502",
       "bad_days": 0
     },
@@ -2778,17 +2733,17 @@
       "group": "台湾电视（BMH）",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1182,
+      "open_ms": 1363,
       "note": "",
       "bad_days": 0
     },
     {
       "name": "達文西頻道",
       "group": "台湾电视（BMH）",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": 3846,
-      "note": "segment-too-small(45)",
+      "open_ms": 1778,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
@@ -2796,53 +2751,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 4054,
-      "note": "http-502",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV4-央視",
-      "group": "台湾电视（BMH）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 4893,
-      "note": "http-502",
-      "bad_days": 0
-    },
-    {
-      "name": "海峽衛視",
-      "group": "台湾电视（BMH）",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 886,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "浙江衛視",
-      "group": "台湾电视（BMH）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 3391,
-      "note": "http-502",
-      "bad_days": 0
-    },
-    {
-      "name": "東方衛視",
-      "group": "台湾电视（BMH）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 2619,
-      "note": "http-502",
-      "bad_days": 0
-    },
-    {
-      "name": "湖南衛視",
-      "group": "台湾电视（BMH）",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": 2851,
-      "note": "http-502",
+      "open_ms": null,
+      "note": "segment-too-small(1049)",
       "bad_days": 0
     },
     {
@@ -2850,8 +2760,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6508,
-      "note": "http-502",
+      "open_ms": null,
+      "note": "segment-too-small(1058)",
       "bad_days": 0
     },
     {
@@ -2859,8 +2769,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6508,
-      "note": "http-502",
+      "open_ms": null,
+      "note": "segment-too-small(1058)",
       "bad_days": 0
     },
     {
@@ -2886,8 +2796,8 @@
       "group": "台湾电视（BMH）",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1400,
-      "note": "http-403",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -2904,7 +2814,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2010,
+      "open_ms": 1717,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2913,7 +2823,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1750,
+      "open_ms": 2781,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2922,7 +2832,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1779,
+      "open_ms": 1916,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2931,7 +2841,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2557,
+      "open_ms": 2531,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2940,7 +2850,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1701,
+      "open_ms": 2345,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2949,7 +2859,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2103,
+      "open_ms": 1857,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2958,7 +2868,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2634,
+      "open_ms": 2421,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2967,7 +2877,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1986,
+      "open_ms": 2431,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2976,7 +2886,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2000,
+      "open_ms": 2598,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2985,7 +2895,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1886,
+      "open_ms": 2555,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -2994,7 +2904,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2469,
+      "open_ms": 1936,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3003,7 +2913,7 @@
       "group": "海外纪录",
       "status": "ok",
       "resolution": "3840x2160",
-      "open_ms": 1757,
+      "open_ms": 1677,
       "note": "",
       "bad_days": 0
     },
@@ -3012,7 +2922,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2352,
+      "open_ms": 1732,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3021,7 +2931,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2340,
+      "open_ms": 2855,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3030,7 +2940,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1934,
+      "open_ms": 2176,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3039,7 +2949,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1910,
+      "open_ms": 3636,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3048,7 +2958,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3006,
+      "open_ms": 4157,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3057,7 +2967,7 @@
       "group": "海外纪录",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2998,
+      "open_ms": 2871,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3066,16 +2976,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 3036,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "日本-Weathernews",
-      "group": "海外综合",
-      "status": "ok",
-      "resolution": "1280x720",
-      "open_ms": 2999,
+      "open_ms": 2020,
       "note": "",
       "bad_days": 0
     },
@@ -3084,7 +2985,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 2764,
+      "open_ms": 2496,
       "note": "",
       "bad_days": 0
     },
@@ -3093,7 +2994,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 2196,
+      "open_ms": 1532,
       "note": "",
       "bad_days": 0
     },
@@ -3102,7 +3003,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 3121,
+      "open_ms": 1922,
       "note": "",
       "bad_days": 0
     },
@@ -3111,7 +3012,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 2636,
+      "open_ms": 2081,
       "note": "",
       "bad_days": 0
     },
@@ -3120,16 +3021,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 2777,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "日本-购物频道",
-      "group": "海外综合",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 2770,
+      "open_ms": 1899,
       "note": "",
       "bad_days": 0
     },
@@ -3138,7 +3030,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2748,
+      "open_ms": 2913,
       "note": "",
       "bad_days": 0
     },
@@ -3147,7 +3039,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "640x360",
-      "open_ms": 2037,
+      "open_ms": 3007,
       "note": "",
       "bad_days": 0
     },
@@ -3156,7 +3048,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3948,
+      "open_ms": 4241,
       "note": "",
       "bad_days": 0
     },
@@ -3165,7 +3057,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3368,
+      "open_ms": 1608,
       "note": "",
       "bad_days": 0
     },
@@ -3174,7 +3066,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2241,
+      "open_ms": 2250,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3183,7 +3075,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 817,
+      "open_ms": 419,
       "note": "",
       "bad_days": 0
     },
@@ -3192,7 +3084,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2070,
+      "open_ms": 1816,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3201,7 +3093,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1554,
+      "open_ms": 1128,
       "note": "http-403",
       "bad_days": 0
     },
@@ -3219,7 +3111,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1590,
+      "open_ms": 1079,
       "note": "http-403",
       "bad_days": 0
     },
@@ -3228,7 +3120,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2538,
+      "open_ms": 2025,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3237,7 +3129,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1986,
+      "open_ms": 2205,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3246,7 +3138,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1415,
+      "open_ms": 1215,
       "note": "http-403",
       "bad_days": 0
     },
@@ -3255,7 +3147,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1043,
+      "open_ms": 1124,
       "note": "http-403",
       "bad_days": 0
     },
@@ -3273,7 +3165,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2480,
+      "open_ms": 2515,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3282,7 +3174,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1844,
+      "open_ms": 3193,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3291,7 +3183,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2303,
+      "open_ms": 2341,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3300,7 +3192,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2145,
+      "open_ms": 2114,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3309,7 +3201,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1856,
+      "open_ms": 2405,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3318,7 +3210,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5576,
+      "open_ms": 6015,
       "note": "",
       "bad_days": 0
     },
@@ -3327,7 +3219,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5485,
+      "open_ms": 6212,
       "note": "",
       "bad_days": 0
     },
@@ -3336,7 +3228,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2471,
+      "open_ms": 2757,
       "note": "",
       "bad_days": 0
     },
@@ -3345,7 +3237,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2064,
+      "open_ms": 2929,
       "note": "",
       "bad_days": 0
     },
@@ -3354,7 +3246,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2318,
+      "open_ms": 2031,
       "note": "",
       "bad_days": 0
     },
@@ -3363,7 +3255,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4622,
+      "open_ms": 4568,
       "note": "",
       "bad_days": 0
     },
@@ -3372,7 +3264,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3944,
+      "open_ms": 4484,
       "note": "",
       "bad_days": 0
     },
@@ -3381,7 +3273,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4119,
+      "open_ms": 5130,
       "note": "",
       "bad_days": 0
     },
@@ -3390,7 +3282,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2766,
+      "open_ms": 1804,
       "note": "",
       "bad_days": 0
     },
@@ -3399,7 +3291,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3351,
+      "open_ms": 3459,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3408,7 +3300,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1922,
+      "open_ms": 3676,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3417,7 +3309,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2768,
+      "open_ms": 1845,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3426,7 +3318,7 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2420,
+      "open_ms": 2232,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3444,7 +3336,7 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2479,
+      "open_ms": 3193,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3453,7 +3345,7 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2227,
+      "open_ms": 2664,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3462,7 +3354,7 @@
       "group": "体育频道",
       "status": "ok",
       "resolution": null,
-      "open_ms": 3311,
+      "open_ms": 2188,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -3471,7 +3363,7 @@
       "group": "体育频道",
       "status": "ok",
       "resolution": null,
-      "open_ms": 2654,
+      "open_ms": 3180,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -3480,7 +3372,7 @@
       "group": "体育频道",
       "status": "ok",
       "resolution": null,
-      "open_ms": 2567,
+      "open_ms": 7598,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -3489,7 +3381,7 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2310,
+      "open_ms": 4816,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3498,7 +3390,7 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1917,
+      "open_ms": 3508,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3507,7 +3399,7 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2349,
+      "open_ms": 4649,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3516,7 +3408,7 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1762,
+      "open_ms": 2313,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3525,21 +3417,12 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 3038,
+      "open_ms": 3253,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
     {
       "name": "HBLTV1台",
-      "group": "体育频道",
-      "status": "ok",
-      "resolution": null,
-      "open_ms": 1986,
-      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
-      "bad_days": 0
-    },
-    {
-      "name": "HBLTV2台",
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
@@ -3548,11 +3431,20 @@
       "bad_days": 0
     },
     {
+      "name": "HBLTV2台",
+      "group": "体育频道",
+      "status": "ok",
+      "resolution": null,
+      "open_ms": 3141,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
+      "bad_days": 0
+    },
+    {
       "name": "博斯无限二台",
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1297,
+      "open_ms": 9274,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
@@ -3561,17 +3453,17 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1909,
+      "open_ms": 2450,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
     {
       "name": "博斯运动二台",
       "group": "体育频道",
-      "status": "unverified",
+      "status": "ok",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1054)",
+      "open_ms": 2283,
+      "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
@@ -3579,8 +3471,8 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 2781,
-      "note": "variant-fetch-failed",
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -3588,8 +3480,8 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1807,
-      "note": "variant-fetch-failed",
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -3597,7 +3489,7 @@
       "group": "体育频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2077,
+      "open_ms": 2390,
       "note": "",
       "bad_days": 0
     },
@@ -3660,7 +3552,7 @@
       "group": "备用频道",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 2850,
+      "open_ms": 1072,
       "note": "",
       "bad_days": 0
     },
@@ -3669,7 +3561,7 @@
       "group": "备用频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 817,
+      "open_ms": 419,
       "note": "",
       "bad_days": 0
     },
@@ -3678,7 +3570,7 @@
       "group": "备用频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1415,
+      "open_ms": 1215,
       "note": "http-403",
       "bad_days": 0
     },
@@ -3687,7 +3579,7 @@
       "group": "备用频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1590,
+      "open_ms": 1079,
       "note": "http-403",
       "bad_days": 0
     },
@@ -3696,7 +3588,7 @@
       "group": "备用频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1554,
+      "open_ms": 1128,
       "note": "http-403",
       "bad_days": 0
     },
@@ -3705,7 +3597,7 @@
       "group": "备用频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 1043,
+      "open_ms": 1124,
       "note": "http-403",
       "bad_days": 0
     },
@@ -3980,7 +3872,7 @@
       "name": "三立戲劇HD",
       "group": "台湾电视（SMT）",
       "since": "2026-12-07",
-      "bad_days": 15,
+      "bad_days": 16,
       "reason": "http-404",
       "status": "pending",
       "note": "连续两天看不了且无核验通过的替代源，请 Lu 决定是否删除"
