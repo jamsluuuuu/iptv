@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="iptv-epg-merge" generator-info-url="https://github.com/jamsluuuuu/iptv" date="20261222085757 +0800">
+<tv generator-info-name="iptv-epg-merge" generator-info-url="https://github.com/jamsluuuuu/iptv" date="20261222090251 +0800">
   <channel id="545932">
     <display-name lang="zh">CCTV-1 综合</display-name>
   </channel>
@@ -492,6 +492,9 @@
   <channel id="457315">
     <display-name lang="zh">龙华影剧</display-name>
   </channel>
+  <channel id="583727">
+    <display-name lang="zh">CCTV 16 4K 超</display-name>
+  </channel>
   <channel id="457281">
     <display-name lang="zh">Asian Food Network亚洲美食频道</display-name>
   </channel>
@@ -648,6 +651,9 @@
   <channel id="456558">
     <display-name lang="zh">東森財經HD</display-name>
   </channel>
+  <channel id="579013">
+    <display-name lang="zh">法國時裝頻道</display-name>
+  </channel>
   <channel id="456563">
     <display-name lang="zh">CATCHPLAY電影</display-name>
   </channel>
@@ -773,6 +779,9 @@
   </channel>
   <channel id="457218">
     <display-name lang="zh">原住民族電視</display-name>
+  </channel>
+  <channel id="457339">
+    <display-name lang="zh">壹新聞HD</display-name>
   </channel>
   <channel id="10770">
     <display-name lang="zh">NHK PREMIUM</display-name>
@@ -129407,6 +129416,142 @@
     <title lang="zh">華視夜間新聞</title>
     <desc lang="zh">提供觀眾朋友重要的國內外大事。</desc>
   </programme>
+  <programme channel="457339" start="20261222000000 +0800" stop="20261222020000 +0800">
+    <title lang="zh">狠狠抖內幕(重播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222020000 +0800" stop="20261222040000 +0800">
+    <title lang="zh">年代向錢看(重播)(2078)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222040000 +0800" stop="20261222050000 +0800">
+    <title lang="zh">新聞夜PRO(重播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222050000 +0800" stop="20261222060000 +0800">
+    <title lang="zh">10點上新聞(重播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222060000 +0800" stop="20261222070000 +0800">
+    <title lang="zh">0600整點新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222070000 +0800" stop="20261222090000 +0800">
+    <title lang="zh">透早新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222090000 +0800" stop="20261222100000 +0800">
+    <title lang="zh">0900整點新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222100000 +0800" stop="20261222110000 +0800">
+    <title lang="zh">1000整點新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222110000 +0800" stop="20261222120000 +0800">
+    <title lang="zh">1100壹手報(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222120000 +0800" stop="20261222140000 +0800">
+    <title lang="zh">午間新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222140000 +0800" stop="20261222160000 +0800">
+    <title lang="zh">狠狠抖內幕(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222160000 +0800" stop="20261222170000 +0800">
+    <title lang="zh">1600整點新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222170000 +0800" stop="20261222183000 +0800">
+    <title lang="zh">前進壹晚報(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222183000 +0800" stop="20261222200000 +0800">
+    <title lang="zh">壹電視晚間新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222200000 +0800" stop="20261222220000 +0800">
+    <title lang="zh">年代向錢看(新播)(2079)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222220000 +0800" stop="20261222230000 +0800">
+    <title lang="zh">10點上新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261222230000 +0800" stop="20261223000000 +0800">
+    <title lang="zh">新聞夜PRO(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223000000 +0800" stop="20261223020000 +0800">
+    <title lang="zh">狠狠抖內幕(重播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223020000 +0800" stop="20261223040000 +0800">
+    <title lang="zh">年代向錢看(重播)(2079)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223040000 +0800" stop="20261223050000 +0800">
+    <title lang="zh">新聞夜PRO(重播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223050000 +0800" stop="20261223060000 +0800">
+    <title lang="zh">10點上新聞(重播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223060000 +0800" stop="20261223070000 +0800">
+    <title lang="zh">0600整點新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223070000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">透早新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223090000 +0800" stop="20261223100000 +0800">
+    <title lang="zh">0900整點新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223100000 +0800" stop="20261223110000 +0800">
+    <title lang="zh">1000整點新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223110000 +0800" stop="20261223120000 +0800">
+    <title lang="zh">1100壹手報(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223120000 +0800" stop="20261223140000 +0800">
+    <title lang="zh">午間新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223140000 +0800" stop="20261223160000 +0800">
+    <title lang="zh">狠狠抖內幕(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223160000 +0800" stop="20261223170000 +0800">
+    <title lang="zh">1600整點新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223170000 +0800" stop="20261223183000 +0800">
+    <title lang="zh">前進壹晚報(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223183000 +0800" stop="20261223200000 +0800">
+    <title lang="zh">壹電視晚間新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223200000 +0800" stop="20261223220000 +0800">
+    <title lang="zh">年代向錢看(新播)(2080)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223220000 +0800" stop="20261223230000 +0800">
+    <title lang="zh">10點上新聞(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="457339" start="20261223230000 +0800" stop="20261224000000 +0800">
+    <title lang="zh">新聞夜PRO(新播)</title>
+    <desc lang="zh"> </desc>
+  </programme>
   <programme channel="457348" start="20261221000000 +0800" stop="20261221010000 +0800">
     <title lang="zh">Bloomberg Wall Street Week(普)</title>
     <desc lang="zh"> </desc>
@@ -154232,6 +154377,390 @@
   <programme channel="572131" start="20261227235000 +0800" stop="20261228000000 +0800">
     <title lang="zh"> 百家说故事</title>
   </programme>
+  <programme channel="579013" start="20261222000000 +0800" stop="20261222003000 +0800">
+    <title lang="zh">時尚單品</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222003000 +0800" stop="20261222010000 +0800">
+    <title lang="zh">時尚單品</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222010000 +0800" stop="20261222013000 +0800">
+    <title lang="zh">泳裝</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222013000 +0800" stop="20261222020000 +0800">
+    <title lang="zh">泳裝</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222020000 +0800" stop="20261222023000 +0800">
+    <title lang="zh">頂尖名模</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222023000 +0800" stop="20261222030000 +0800">
+    <title lang="zh">頂尖名模</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222030000 +0800" stop="20261222033000 +0800">
+    <title lang="zh">時尚單品</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222033000 +0800" stop="20261222040000 +0800">
+    <title lang="zh">時尚單品</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222040000 +0800" stop="20261222043000 +0800">
+    <title lang="zh">泳裝</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222043000 +0800" stop="20261222050000 +0800">
+    <title lang="zh">泳裝</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222050000 +0800" stop="20261222053000 +0800">
+    <title lang="zh">時尚攝影特區</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222053000 +0800" stop="20261222060000 +0800">
+    <title lang="zh">時尚攝影特區</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222060000 +0800" stop="20261222063000 +0800">
+    <title lang="zh">時尚與運動</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222063000 +0800" stop="20261222070000 +0800">
+    <title lang="zh">時尚與運動</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222070000 +0800" stop="20261222073000 +0800">
+    <title lang="zh">時尚之美</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222073000 +0800" stop="20261222080000 +0800">
+    <title lang="zh">時尚之美</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222080000 +0800" stop="20261222083000 +0800">
+    <title lang="zh">時尚印度</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222083000 +0800" stop="20261222090000 +0800">
+    <title lang="zh">時尚印度</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222090000 +0800" stop="20261222093000 +0800">
+    <title lang="zh">ELLE MAGAZINE</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222093000 +0800" stop="20261222100000 +0800">
+    <title lang="zh">ELLE MAGAZINE</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222100000 +0800" stop="20261222103000 +0800">
+    <title lang="zh">時尚盛典</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222103000 +0800" stop="20261222110000 +0800">
+    <title lang="zh">時尚盛典</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222110000 +0800" stop="20261222113000 +0800">
+    <title lang="zh">時尚青年</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222113000 +0800" stop="20261222120000 +0800">
+    <title lang="zh">時尚青年</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222120000 +0800" stop="20261222123000 +0800">
+    <title lang="zh">倫敦時尚週報</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222123000 +0800" stop="20261222130000 +0800">
+    <title lang="zh">倫敦時尚週報</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222130000 +0800" stop="20261222133000 +0800">
+    <title lang="zh">時尚攝影特區</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222133000 +0800" stop="20261222140000 +0800">
+    <title lang="zh">時尚攝影特區</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222140000 +0800" stop="20261222143000 +0800">
+    <title lang="zh">時尚婚紗</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222143000 +0800" stop="20261222150000 +0800">
+    <title lang="zh">時尚婚紗</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222150000 +0800" stop="20261222153000 +0800">
+    <title lang="zh">時尚設計師</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222153000 +0800" stop="20261222160000 +0800">
+    <title lang="zh">時尚設計師</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222160000 +0800" stop="20261222163000 +0800">
+    <title lang="zh">時尚青春</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222163000 +0800" stop="20261222170000 +0800">
+    <title lang="zh">時尚青春</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222170000 +0800" stop="20261222173000 +0800">
+    <title lang="zh">頂尖名模</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222173000 +0800" stop="20261222180000 +0800">
+    <title lang="zh">頂尖名模</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222180000 +0800" stop="20261222183000 +0800">
+    <title lang="zh">時尚澳洲</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222183000 +0800" stop="20261222190000 +0800">
+    <title lang="zh">時尚澳洲</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222190000 +0800" stop="20261222193000 +0800">
+    <title lang="zh">時尚盛典</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222193000 +0800" stop="20261222200000 +0800">
+    <title lang="zh">時尚盛典</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222200000 +0800" stop="20261222203000 +0800">
+    <title lang="zh">時尚新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222203000 +0800" stop="20261222210000 +0800">
+    <title lang="zh">時尚新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222210000 +0800" stop="20261222213000 +0800">
+    <title lang="zh">ELLE MAGAZINE</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222213000 +0800" stop="20261222220000 +0800">
+    <title lang="zh">ELLE MAGAZINE</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222220000 +0800" stop="20261222223000 +0800">
+    <title lang="zh">時尚雜誌</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222223000 +0800" stop="20261222230000 +0800">
+    <title lang="zh">時尚雜誌</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222230000 +0800" stop="20261222233000 +0800">
+    <title lang="zh">時尚電影</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261222233000 +0800" stop="20261223000000 +0800">
+    <title lang="zh">時尚電影</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223000000 +0800" stop="20261223003000 +0800">
+    <title lang="zh">時尚單品</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223003000 +0800" stop="20261223010000 +0800">
+    <title lang="zh">時尚單品</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223010000 +0800" stop="20261223013000 +0800">
+    <title lang="zh">泳裝</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223013000 +0800" stop="20261223020000 +0800">
+    <title lang="zh">泳裝</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223020000 +0800" stop="20261223023000 +0800">
+    <title lang="zh">頂尖名模</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223023000 +0800" stop="20261223030000 +0800">
+    <title lang="zh">頂尖名模</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223030000 +0800" stop="20261223033000 +0800">
+    <title lang="zh">時尚單品</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223033000 +0800" stop="20261223040000 +0800">
+    <title lang="zh">時尚單品</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223040000 +0800" stop="20261223043000 +0800">
+    <title lang="zh">泳裝</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223043000 +0800" stop="20261223050000 +0800">
+    <title lang="zh">泳裝</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223050000 +0800" stop="20261223053000 +0800">
+    <title lang="zh">時尚攝影特區</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223053000 +0800" stop="20261223060000 +0800">
+    <title lang="zh">時尚攝影特區</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223060000 +0800" stop="20261223063000 +0800">
+    <title lang="zh">時尚與運動</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223063000 +0800" stop="20261223070000 +0800">
+    <title lang="zh">時尚與運動</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223070000 +0800" stop="20261223073000 +0800">
+    <title lang="zh">時尚之美</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223073000 +0800" stop="20261223080000 +0800">
+    <title lang="zh">時尚之美</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223080000 +0800" stop="20261223083000 +0800">
+    <title lang="zh">時尚英國</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">時尚英國</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223090000 +0800" stop="20261223093000 +0800">
+    <title lang="zh">迪奧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223093000 +0800" stop="20261223100000 +0800">
+    <title lang="zh">迪奧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223100000 +0800" stop="20261223103000 +0800">
+    <title lang="zh">時尚盛典</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223103000 +0800" stop="20261223110000 +0800">
+    <title lang="zh">時尚盛典</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223110000 +0800" stop="20261223113000 +0800">
+    <title lang="zh">時尚青年</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223113000 +0800" stop="20261223120000 +0800">
+    <title lang="zh">時尚青年</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223120000 +0800" stop="20261223123000 +0800">
+    <title lang="zh">米蘭時尚週報</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223123000 +0800" stop="20261223130000 +0800">
+    <title lang="zh">米蘭時尚週報</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223130000 +0800" stop="20261223133000 +0800">
+    <title lang="zh">時尚設計師</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223133000 +0800" stop="20261223140000 +0800">
+    <title lang="zh">時尚設計師</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223140000 +0800" stop="20261223143000 +0800">
+    <title lang="zh">時尚婚紗</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223143000 +0800" stop="20261223150000 +0800">
+    <title lang="zh">時尚婚紗</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223150000 +0800" stop="20261223153000 +0800">
+    <title lang="zh">頂尖名模</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223153000 +0800" stop="20261223160000 +0800">
+    <title lang="zh">頂尖名模</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223160000 +0800" stop="20261223163000 +0800">
+    <title lang="zh">時尚青春</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223163000 +0800" stop="20261223170000 +0800">
+    <title lang="zh">時尚青春</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223170000 +0800" stop="20261223173000 +0800">
+    <title lang="zh">時尚電影</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223173000 +0800" stop="20261223180000 +0800">
+    <title lang="zh">時尚電影</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223180000 +0800" stop="20261223183000 +0800">
+    <title lang="zh">時尚法國</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223183000 +0800" stop="20261223190000 +0800">
+    <title lang="zh">時尚法國</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223190000 +0800" stop="20261223193000 +0800">
+    <title lang="zh">時尚盛典</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223193000 +0800" stop="20261223200000 +0800">
+    <title lang="zh">時尚盛典</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223200000 +0800" stop="20261223203000 +0800">
+    <title lang="zh">時尚新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223203000 +0800" stop="20261223210000 +0800">
+    <title lang="zh">時尚新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223210000 +0800" stop="20261223213000 +0800">
+    <title lang="zh">迪奧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223213000 +0800" stop="20261223220000 +0800">
+    <title lang="zh">迪奧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223220000 +0800" stop="20261223223000 +0800">
+    <title lang="zh">時尚雜誌</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223223000 +0800" stop="20261223230000 +0800">
+    <title lang="zh">時尚雜誌</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223230000 +0800" stop="20261223233000 +0800">
+    <title lang="zh">時尚攝影特區</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="579013" start="20261223233000 +0800" stop="20261224000000 +0800">
+    <title lang="zh">時尚攝影特區</title>
+    <desc lang="zh"> </desc>
+  </programme>
   <programme channel="582225" start="20261221041200 +0800" stop="20261221044600 +0800">
     <title lang="zh">國學公開課</title>
     <desc lang="zh"> </desc>
@@ -154862,6 +155391,322 @@
   </programme>
   <programme channel="582225" start="20261223234400 +0800" stop="20261224000000 +0800">
     <title lang="zh">國學18分</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221010800 +0800" stop="20261221020000 +0800">
+    <title lang="zh">奧林匹克典藏-2022年北京冬奧會速度滑冰男子500米</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221020000 +0800" stop="20261221040000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年世界體操錦標賽男子團體決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221040000 +0800" stop="20261221053000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季中國男子籃球職業聯賽第13輪北京首鋼—福建晉江文旅</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221053000 +0800" stop="20261221060000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年米蘭科爾蒂納冬奧會高山滑雪男子滑降</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221060000 +0800" stop="20261221062000 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-74</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221062000 +0800" stop="20261221063500 +0800">
+    <title lang="zh">奧秘無窮-2026-39</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221063500 +0800" stop="20261221080000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季斯諾克英國錦標賽1</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221080000 +0800" stop="20261221090000 +0800">
+    <title lang="zh">米蘭榮耀-自由式滑雪女子空中技巧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221090000 +0800" stop="20261221102500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季花樣滑冰大獎賽總決賽女子單人滑</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221102500 +0800" stop="20261221110000 +0800">
+    <title lang="zh">奧林匹克典藏-亞運篇杭州亞運會張雨霏六枚金牌集錦</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221110000 +0800" stop="20261221120000 +0800">
+    <title lang="zh">2026/2027賽季自由式滑雪大跳台世界盃-北京站</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221120000 +0800" stop="20261221122000 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-75</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221122000 +0800" stop="20261221123500 +0800">
+    <title lang="zh">奧秘無窮-2026-39</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221123500 +0800" stop="20261221140500 +0800">
+    <title lang="zh">國際足球賽場-26-27賽季德甲聯賽第14輪勒沃庫森—法蘭克福</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221140500 +0800" stop="20261221150500 +0800">
+    <title lang="zh">奧林匹克典藏-巴黎奧運會乒乓球女單決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221150500 +0800" stop="20261221153500 +0800">
+    <title lang="zh">奧林匹克典藏-巴黎奧運會花樣游泳集體專案決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221153500 +0800" stop="20261221155500 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-76</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221155500 +0800" stop="20261221172400 +0800">
+    <title lang="zh">國際足球賽場-26-27賽季英超聯賽第16輪曼城—赫爾城</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221172400 +0800" stop="20261221182500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季速度滑冰世界盃挪威斯塔萬格站1</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221182500 +0800" stop="20261221185500 +0800">
+    <title lang="zh">2026/2027賽季短道速滑世界巡迴賽-中國北京站精彩</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221185500 +0800" stop="20261221195500 +0800">
+    <title lang="zh">奧林匹克典藏-2022年北京冬奧會單板滑雪男子大跳台</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221195500 +0800" stop="20261221201500 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-77</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221201500 +0800" stop="20261221214000 +0800">
+    <title lang="zh">奧林匹克典藏-亞運篇2026年亞運會女子排球決賽中國隊-日本隊</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221214000 +0800" stop="20261221224000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-WTT總決賽2026比賽1</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261221224000 +0800" stop="20261222000500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季中國男子籃球職業聯賽第15輪廣東東陽光—北京控股</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222000500 +0800" stop="20261222010500 +0800">
+    <title lang="zh">奧林匹克典藏-北京奧運會跳水女子3米跳板決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222010500 +0800" stop="20261222020500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季短道速滑世界巡迴賽韓國首爾站1</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222020500 +0800" stop="20261222033000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年世界體操錦標賽單項決賽1</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222033000 +0800" stop="20261222040000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年國際籃聯三人籃球世界巡迴賽中國澳門站</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222040000 +0800" stop="20261222052500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季中國男子籃球職業聯賽第15輪山西汾酒—長白山恩都裡</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222052500 +0800" stop="20261222055500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年米蘭科爾蒂納冬奧會高山滑雪女子滑降</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222055500 +0800" stop="20261222071500 +0800">
+    <title lang="zh">奧林匹克典藏-亞運篇杭州亞運會花樣游泳集體專案</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222071500 +0800" stop="20261222084000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季斯諾克英國錦標賽2</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222084000 +0800" stop="20261222093000 +0800">
+    <title lang="zh">巴黎奧運會-射擊男子50米步槍三姿決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222093000 +0800" stop="20261222110000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季花樣滑冰大獎賽總決賽雙人滑</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222110000 +0800" stop="20261222120000 +0800">
+    <title lang="zh">奧林匹克典藏-2022年北京冬奧會自由式滑雪男子空中技巧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222120000 +0800" stop="20261222121700 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-78</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222121700 +0800" stop="20261222131700 +0800">
+    <title lang="zh">奧林匹克典藏-巴黎奧運會乒乓球混雙決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222131700 +0800" stop="20261222144200 +0800">
+    <title lang="zh">國際足球賽場-26-27賽季英超聯賽第16輪桑德蘭—水晶宮</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222144200 +0800" stop="20261222154000 +0800">
+    <title lang="zh">米蘭榮耀-單板滑雪男子坡面障礙技巧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222154000 +0800" stop="20261222155500 +0800">
+    <title lang="zh">奧秘無窮-2026-39</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222155500 +0800" stop="20261222161500 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-79</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222161500 +0800" stop="20261222171500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季速度滑冰世界盃挪威斯塔萬格站2</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222171500 +0800" stop="20261222181500 +0800">
+    <title lang="zh">2026/2027賽季自由式滑雪大跳台世界盃-北京站</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222181500 +0800" stop="20261222194000 +0800">
+    <title lang="zh">2026/2027義大利足球甲級聯賽-第16輪(米蘭—科莫)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222194000 +0800" stop="20261222195500 +0800">
+    <title lang="zh">奧林匹克典藏-亞運篇2026年亞運會游泳男子4X100米混合泳接力決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222195500 +0800" stop="20261222201000 +0800">
+    <title lang="zh">場•面-2026-42</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222201000 +0800" stop="20261222203000 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-82</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222203000 +0800" stop="20261222212500 +0800">
+    <title lang="zh">奧林匹克典藏-亞運篇2026年亞運會擊劍女子重劍團體決賽中國隊-韓國隊</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222212500 +0800" stop="20261222222500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-WTT總決賽2026比賽2</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222222500 +0800" stop="20261222235500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季中國男子籃球職業聯賽第16輪北京首鋼—遼寧本鋼</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261222235500 +0800" stop="20261222235900 +0800">
+    <title lang="zh">奧林匹克典藏-2022年北京冬奧會自由式滑雪女子空中技巧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223003000 +0800" stop="20261223013000 +0800">
+    <title lang="zh">2026/2027賽季單板滑雪大跳台世界盃-北京站</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223013000 +0800" stop="20261223023000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季短道速滑世界巡迴賽韓國首爾站2</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223023000 +0800" stop="20261223040000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年世界體操錦標賽單項決賽2</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223040000 +0800" stop="20261223052500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季中國男子籃球職業聯賽第15輪廣東東陽光—北京控股</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223052500 +0800" stop="20261223055200 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年米蘭科爾蒂納冬奧會自由式滑雪女子雪上技巧決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223055200 +0800" stop="20261223060500 +0800">
+    <title lang="zh">場•面-2026-42</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223060500 +0800" stop="20261223073500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年ATP年終總決賽1</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223073500 +0800" stop="20261223090500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季斯諾克英國錦標賽3</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223090500 +0800" stop="20261223093500 +0800">
+    <title lang="zh">奧林匹克典藏-巴黎奧運會自由式小輪車女子公園賽決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223093500 +0800" stop="20261223110000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季花樣滑冰大獎賽總決賽冰舞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223110000 +0800" stop="20261223120000 +0800">
+    <title lang="zh">米蘭榮耀-單板滑雪男子坡面障礙技巧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223120000 +0800" stop="20261223122000 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-80</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223122000 +0800" stop="20261223123500 +0800">
+    <title lang="zh">場•面-2026-42</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223123500 +0800" stop="20261223140500 +0800">
+    <title lang="zh">國際足球賽場-26-27賽季英超聯賽第16輪曼城—赫爾城(4K)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223140500 +0800" stop="20261223150000 +0800">
+    <title lang="zh">奧林匹克典藏-巴黎奧運會乒乓球男單決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223150000 +0800" stop="20261223153500 +0800">
+    <title lang="zh">奧林匹克典藏-亞運篇杭州亞運會張雨霏六枚金牌集錦</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223153500 +0800" stop="20261223155500 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-81</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223155500 +0800" stop="20261223165500 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季速度滑冰世界盃荷蘭海倫芬站1</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223165500 +0800" stop="20261223175000 +0800">
+    <title lang="zh">奧林匹克典藏-東京奧運會舉重男子67公斤級決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223175000 +0800" stop="20261223185000 +0800">
+    <title lang="zh">米蘭榮耀-自由式滑雪男子空中技巧</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223185000 +0800" stop="20261223192000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026年國際籃聯三人籃球世界巡迴賽總決賽1</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223192000 +0800" stop="20261223195500 +0800">
+    <title lang="zh">奧林匹克典藏-亞運篇2026年亞運會體操男子單槓決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223195500 +0800" stop="20261223202500 +0800">
+    <title lang="zh">體壇零距離-2026-38</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223202500 +0800" stop="20261223204500 +0800">
+    <title lang="zh">藝術裡的奧林匹克2026-83</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223204500 +0800" stop="20261223214000 +0800">
+    <title lang="zh">奧林匹克典藏-亞運篇2026年亞運會羽毛球混合雙打決賽</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223214000 +0800" stop="20261223224000 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-WTT總決賽2026比賽3</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="583727" start="20261223224000 +0800" stop="20261223235900 +0800">
+    <title lang="zh">實況錄影(奧林匹克)-2026/2027賽季中國男子籃球職業聯賽第16輪浙江稠州金租—山西汾酒</title>
     <desc lang="zh"> </desc>
   </programme>
   <programme channel="CCTV怀旧剧场" start="20261222001900 +0800" stop="20261222010400 +0800">
