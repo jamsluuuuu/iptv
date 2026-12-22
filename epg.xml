@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="iptv-epg-merge" generator-info-url="https://github.com/jamsluuuuu/iptv" date="20261222093355 +0800">
+<tv generator-info-name="iptv-epg-merge" generator-info-url="https://github.com/jamsluuuuu/iptv" date="20261222100942 +0800">
   <channel id="545932">
     <display-name lang="zh">CCTV-1 综合</display-name>
   </channel>
@@ -848,6 +848,15 @@
   </channel>
   <channel id="愛奇藝">
     <display-name lang="zh">愛奇藝</display-name>
+  </channel>
+  <channel id="美亞電影台">
+    <display-name lang="zh">美亞電影台</display-name>
+  </channel>
+  <channel id="ViuTV">
+    <display-name lang="zh">ViuTV</display-name>
+  </channel>
+  <channel id="民視旅遊台">
+    <display-name lang="zh">民視旅遊台</display-name>
   </channel>
   <programme channel="10693" start="20261222005500 +0800" stop="20261222005800 +0800">
     <title lang="zh">全力アピール　アダムシアター★SWEET STEADY★</title>
@@ -15541,234 +15550,6 @@
     <title lang="zh">大刺客</title>
     <desc lang="zh">這部史詩式電影的故事背景發生在六國時代,聲名遠播的刺客聶政決定隱退江湖.但當客卿嚴遂一家被殺害後,嚴遂找來隱居的劍客聶政相助,並游說他一起參予終極的復仇行動.</desc>
   </programme>
-  <programme channel="369783" start="20261221000000 +0800" stop="20261221002700 +0800">
-    <title lang="zh">鳳凰洲際快車</title>
-    <desc lang="zh">《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目，為您帶來兩岸三地，以及國際社會的大小新聞、最新動態和局勢發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221002700 +0800" stop="20261221003000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221003000 +0800" stop="20261221010000 +0800">
-    <title lang="zh">新聞今日談</title>
-    <desc lang="zh">《新聞今日談》：節目針對當天最熱門時事問題，在觀眾最關注的時刻即時作出評論，讓觀眾更洞悉事件的真相。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221010000 +0800" stop="20261221012700 +0800">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221012700 +0800" stop="20261221013000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221013000 +0800" stop="20261221021500 +0800">
-    <title lang="zh">大新聞大歷史</title>
-    <desc lang="zh">《大新聞大歷史》是新聞式紀錄片，旨在透過正在發生的新聞，沿著歷史的脈絡，全方位探索事件的點、線、面、四維空間和三體世界。由表象勾勒事件輪廓，還原新聞背後的邏輯。新聞紀錄片去除盤根錯節，梳理由關鍵點構成的事實框架，穿越在歷史和現實之間，進行一場思想驗證。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221021500 +0800" stop="20261221030000 +0800">
-    <title lang="zh">中國深度財經</title>
-    <desc lang="zh">《中國深度財經》：節目以上海為據點，全面、深入探討中國內地經濟發展狀況，從而讓世界更準確地了解中國、了解上海。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221030000 +0800" stop="20261221032700 +0800">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221032700 +0800" stop="20261221033000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221033000 +0800" stop="20261221035700 +0800">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221035700 +0800" stop="20261221040000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221040000 +0800" stop="20261221042700 +0800">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221042700 +0800" stop="20261221043000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221043000 +0800" stop="20261221045700 +0800">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221045700 +0800" stop="20261221050000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221050000 +0800" stop="20261221052700 +0800">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221052700 +0800" stop="20261221053000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221053000 +0800" stop="20261221060000 +0800">
-    <title lang="zh">新聞今日談</title>
-    <desc lang="zh">《新聞今日談》：節目針對當天最熱門時事問題，在觀眾最關注的時刻即時作出評論，讓觀眾更洞悉事件的真相。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221060000 +0800" stop="20261221062700 +0800">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221062700 +0800" stop="20261221063000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221063000 +0800" stop="20261221070000 +0800">
-    <title lang="zh">香港新視點</title>
-    <desc lang="zh">《香港新視點》是一檔廣東話專題節目，以不同領域切入，透視香港社會、民生百態、經濟及科技創新，透過訪問社會各階層及焦點事件人物，讓觀眾透徹了解香港。節目貼近民情，瞄準熱點，從多角度拆解香港的社會時事與前景。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221070000 +0800" stop="20261221075700 +0800">
-    <title lang="zh">鳳凰早班車</title>
-    <desc lang="zh">《鳳凰早班車》：透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊，在早上率先向觀眾報導國際間最新發生的重大事情。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221075700 +0800" stop="20261221080000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221080000 +0800" stop="20261221085700 +0800">
-    <title lang="zh">鳳凰早班車</title>
-    <desc lang="zh">《鳳凰早班車》：透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊，在早上率先向觀眾報導國際間最新發生的重大事情。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221085700 +0800" stop="20261221090000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221090000 +0800" stop="20261221091500 +0800">
-    <title lang="zh">鳳凰正點播報 0900</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221091500 +0800" stop="20261221100000 +0800">
-    <title lang="zh">大新聞大歷史</title>
-    <desc lang="zh">《大新聞大歷史》是新聞式紀錄片，旨在透過正在發生的新聞，沿著歷史的脈絡，全方位探索事件的點、線、面、四維空間和三體世界。由表象勾勒事件輪廓，還原新聞背後的邏輯。新聞紀錄片去除盤根錯節，梳理由關鍵點構成的事實框架，穿越在歷史和現實之間，進行一場思想驗證。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221100000 +0800" stop="20261221105700 +0800">
-    <title lang="zh">鳳凰正點播報 1000</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221105700 +0800" stop="20261221110000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221110000 +0800" stop="20261221112700 +0800">
-    <title lang="zh">鳳凰正點播報 1100</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221112700 +0800" stop="20261221113000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221113000 +0800" stop="20261221120000 +0800">
-    <title lang="zh">問答神州</title>
-    <desc lang="zh">《問答神州》：致力採訪兩岸四地的關鍵人物，與政壇精英進行高端對話。觀眾將可第一時間掌握中國的最新變化和發展，將眼光投向快速增長的中國經濟、改革轉型中的大時代。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221120000 +0800" stop="20261221125500 +0800">
-    <title lang="zh">鳳凰午間專列</title>
-    <desc lang="zh">《鳳凰午間專列》：鳳凰中午的強檔新聞節目，採取泛中華的報道態度，關注中國內地的新聞，也關注香港、台灣以及國際的新聞，視野更廣闊，話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步，將新聞帶給正在享用午餐的您，讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221125500 +0800" stop="20261221130000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221130000 +0800" stop="20261221132700 +0800">
-    <title lang="zh">鳳凰正點播報 1300</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221132700 +0800" stop="20261221133000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221133000 +0800" stop="20261221140000 +0800">
-    <title lang="zh">香港新視點</title>
-    <desc lang="zh">《香港新視點》是一檔廣東話專題節目，以不同領域切入，透視香港社會、民生百態、經濟及科技創新，透過訪問社會各階層及焦點事件人物，讓觀眾透徹了解香港。節目貼近民情，瞄準熱點，從多角度拆解香港的社會時事與前景。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221140000 +0800" stop="20261221142700 +0800">
-    <title lang="zh">鳳凰正點播報 1400</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221142700 +0800" stop="20261221143000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221143000 +0800" stop="20261221145700 +0800">
-    <title lang="zh">鳳凰正點播報 1400</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221145700 +0800" stop="20261221150000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221150000 +0800" stop="20261221155700 +0800">
-    <title lang="zh">鳳凰正點播報 1500</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221155700 +0800" stop="20261221160000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221160000 +0800" stop="20261221165700 +0800">
-    <title lang="zh">鳳凰正點播報 1600</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221165700 +0800" stop="20261221170000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221170000 +0800" stop="20261221172700 +0800">
-    <title lang="zh">鳳凰正點播報 1700</title>
-    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221172700 +0800" stop="20261221173000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221173000 +0800" stop="20261221180000 +0800">
-    <title lang="zh">金石財經</title>
-    <desc lang="zh">《金石財經》精確對準匯股走勢，鎖定最新金融行情，結算每日熱門財經話題，即日即時評論各項消息。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221180000 +0800" stop="20261221182700 +0800">
-    <title lang="zh">鳳凰焦點新聞 1800</title>
-    <desc lang="zh">《鳳凰焦點新聞》：聚焦重大時政議題，重大社會事件和新聞熱點，原創性挖掘更多時事與背景，分析梳理新聞的前因後果，人物命運，呈現權威觀點。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221182700 +0800" stop="20261221183000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221183000 +0800" stop="20261221190000 +0800">
-    <title lang="zh">新聞今日談</title>
-    <desc lang="zh">《新聞今日談》：節目針對當天最熱門時事問題，在觀眾最關注的時刻即時作出評論，讓觀眾更洞悉事件的真相。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221190000 +0800" stop="20261221195700 +0800">
-    <title lang="zh">華聞大直播</title>
-    <desc lang="zh">《華聞大直播》：報導兩岸三地和大中華地區的重大事件，以及與您生活息息相關的最新資訊；第一時間直擊報導新聞時間，關注時事和社會民生。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221195700 +0800" stop="20261221200000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221200000 +0800" stop="20261221202700 +0800">
-    <title lang="zh">鳳凰焦點新聞 2000</title>
-    <desc lang="zh">《鳳凰焦點新聞》：聚焦重大時政議題，重大社會事件和新聞熱點，原創性挖掘更多時事與背景，分析梳理新聞的前因後果，人物命運，呈現權威觀點。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221202700 +0800" stop="20261221203000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221203000 +0800" stop="20261221210000 +0800">
-    <title lang="zh">鳳凰財經日報</title>
-    <desc lang="zh">《鳳凰財經日報》每日精選當天最矚目的經濟數據，世界各地的政經新聞，並廣邀各方專家進行連線點評，提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺，率先把握時局帶來的機遇。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221210000 +0800" stop="20261221215500 +0800">
-    <title lang="zh">時事直通車</title>
-    <desc lang="zh">《時事直通車》：節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221215500 +0800" stop="20261221220000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221220000 +0800" stop="20261221223000 +0800">
-    <title lang="zh">總編輯時間</title>
-    <desc lang="zh">《總編輯時間》：鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞，解構事情的來龍去脈，讓觀眾以評論員的眼光看世界，深度瞭解重點事項。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221223000 +0800" stop="20261221230000 +0800">
-    <title lang="zh">新聞今日談</title>
-    <desc lang="zh">《新聞今日談》：節目針對當天最熱門時事問題，在觀眾最關注的時刻即時作出評論，讓觀眾更洞悉事件的真相。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221230000 +0800" stop="20261221232700 +0800">
-    <title lang="zh">鳳凰焦點新聞 2300</title>
-    <desc lang="zh">《鳳凰焦點新聞》：聚焦重大時政議題，重大社會事件和新聞熱點，原創性挖掘更多時事與背景，分析梳理新聞的前因後果，人物命運，呈現權威觀點。.</desc>
-  </programme>
-  <programme channel="369783" start="20261221232700 +0800" stop="20261221233000 +0800">
-    <title lang="zh">鳳凰氣象站</title>
-  </programme>
-  <programme channel="369783" start="20261221233000 +0800" stop="20261222000000 +0800">
-    <title lang="zh">總編輯時間</title>
-    <desc lang="zh">《總編輯時間》：鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞，解構事情的來龍去脈，讓觀眾以評論員的眼光看世界，深度瞭解重點事項。.</desc>
-  </programme>
   <programme channel="369783" start="20261222000000 +0800" stop="20261222005700 +0800">
     <title lang="zh">鳳凰洲際快車</title>
     <desc lang="zh">《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目，為您帶來兩岸三地，以及國際社會的大小新聞、最新動態和局勢發展。.</desc>
@@ -16218,7 +15999,235 @@
     <title lang="zh">鳳凰焦點新聞 2300</title>
     <desc lang="zh">《鳳凰焦點新聞》：聚焦重大時政議題，重大社會事件和新聞熱點，原創性挖掘更多時事與背景，分析梳理新聞的前因後果，人物命運，呈現權威觀點。.</desc>
   </programme>
-  <programme channel="369783" start="20261223232700 +0800" stop="20261224000000 +0800">
+  <programme channel="369783" start="20261223232700 +0800" stop="20261223233000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261223233000 +0800" stop="20261224000000 +0800">
+    <title lang="zh">總編輯時間</title>
+    <desc lang="zh">《總編輯時間》：鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞，解構事情的來龍去脈，讓觀眾以評論員的眼光看世界，深度瞭解重點事項。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224000000 +0800" stop="20261224005700 +0800">
+    <title lang="zh">鳳凰洲際快車</title>
+    <desc lang="zh">《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目，為您帶來兩岸三地，以及國際社會的大小新聞、最新動態和局勢發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224005700 +0800" stop="20261224010000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224010000 +0800" stop="20261224012700 +0800">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224012700 +0800" stop="20261224013000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224013000 +0800" stop="20261224020000 +0800">
+    <title lang="zh">金石財經</title>
+    <desc lang="zh">《金石財經》精確對準匯股走勢，鎖定最新金融行情，結算每日熱門財經話題，即日即時評論各項消息。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224020000 +0800" stop="20261224022700 +0800">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224022700 +0800" stop="20261224023000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224023000 +0800" stop="20261224030000 +0800">
+    <title lang="zh">鳳凰財經日報</title>
+    <desc lang="zh">《鳳凰財經日報》每日精選當天最矚目的經濟數據，世界各地的政經新聞，並廣邀各方專家進行連線點評，提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺，率先把握時局帶來的機遇。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224030000 +0800" stop="20261224032700 +0800">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224032700 +0800" stop="20261224033000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224033000 +0800" stop="20261224040000 +0800">
+    <title lang="zh">總編輯時間</title>
+    <desc lang="zh">《總編輯時間》：鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞，解構事情的來龍去脈，讓觀眾以評論員的眼光看世界，深度瞭解重點事項。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224040000 +0800" stop="20261224042700 +0800">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224042700 +0800" stop="20261224043000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224043000 +0800" stop="20261224045700 +0800">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224045700 +0800" stop="20261224050000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224050000 +0800" stop="20261224052700 +0800">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224052700 +0800" stop="20261224053000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224053000 +0800" stop="20261224060000 +0800">
+    <title lang="zh">新聞今日談</title>
+    <desc lang="zh">《新聞今日談》：節目針對當天最熱門時事問題，在觀眾最關注的時刻即時作出評論，讓觀眾更洞悉事件的真相。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224060000 +0800" stop="20261224062700 +0800">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224062700 +0800" stop="20261224063000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224063000 +0800" stop="20261224070000 +0800">
+    <title lang="zh">鳳凰聚焦</title>
+    <desc lang="zh">《鳳凰聚焦》：關註重大時政選題，重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果，人物命運，呈現權威觀點。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224070000 +0800" stop="20261224075700 +0800">
+    <title lang="zh">鳳凰早班車</title>
+    <desc lang="zh">《鳳凰早班車》：透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊，在早上率先向觀眾報導國際間最新發生的重大事情。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224075700 +0800" stop="20261224080000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224080000 +0800" stop="20261224085700 +0800">
+    <title lang="zh">鳳凰早班車</title>
+    <desc lang="zh">《鳳凰早班車》：透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊，在早上率先向觀眾報導國際間最新發生的重大事情。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224085700 +0800" stop="20261224090000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224090000 +0800" stop="20261224092700 +0800">
+    <title lang="zh">鳳凰正點播報 0900</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224092700 +0800" stop="20261224093000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224093000 +0800" stop="20261224100000 +0800">
+    <title lang="zh">金石財經</title>
+    <desc lang="zh">《金石財經》精確對準匯股走勢，鎖定最新金融行情，結算每日熱門財經話題，即日即時評論各項消息。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224100000 +0800" stop="20261224105700 +0800">
+    <title lang="zh">鳳凰正點播報 1000</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224105700 +0800" stop="20261224110000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224110000 +0800" stop="20261224112700 +0800">
+    <title lang="zh">鳳凰正點播報 1100</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224112700 +0800" stop="20261224113000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224113000 +0800" stop="20261224120000 +0800">
+    <title lang="zh">總編輯時間</title>
+    <desc lang="zh">《總編輯時間》：鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞，解構事情的來龍去脈，讓觀眾以評論員的眼光看世界，深度瞭解重點事項。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224120000 +0800" stop="20261224125500 +0800">
+    <title lang="zh">鳳凰午間專列</title>
+    <desc lang="zh">《鳳凰午間專列》：鳳凰中午的強檔新聞節目，採取泛中華的報道態度，關注中國內地的新聞，也關注香港、台灣以及國際的新聞，視野更廣闊，話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步，將新聞帶給正在享用午餐的您，讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224125500 +0800" stop="20261224130000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224130000 +0800" stop="20261224132700 +0800">
+    <title lang="zh">鳳凰正點播報 1300</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224132700 +0800" stop="20261224133000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224133000 +0800" stop="20261224140000 +0800">
+    <title lang="zh">金石財經</title>
+    <desc lang="zh">《金石財經》精確對準匯股走勢，鎖定最新金融行情，結算每日熱門財經話題，即日即時評論各項消息。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224140000 +0800" stop="20261224142700 +0800">
+    <title lang="zh">鳳凰正點播報 1400</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224142700 +0800" stop="20261224143000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224143000 +0800" stop="20261224150000 +0800">
+    <title lang="zh">總編輯時間</title>
+    <desc lang="zh">《總編輯時間》：鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞，解構事情的來龍去脈，讓觀眾以評論員的眼光看世界，深度瞭解重點事項。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224150000 +0800" stop="20261224155700 +0800">
+    <title lang="zh">鳳凰正點播報 1500</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224155700 +0800" stop="20261224160000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224160000 +0800" stop="20261224165700 +0800">
+    <title lang="zh">鳳凰正點播報 1600</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224165700 +0800" stop="20261224170000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224170000 +0800" stop="20261224172700 +0800">
+    <title lang="zh">鳳凰正點播報 1700</title>
+    <desc lang="zh">《鳳凰正點播報》：每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事，《鳳凰正點播報》為你追蹤報導。第一時間為你送上，第一時間讓你知道最新發展。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224172700 +0800" stop="20261224173000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224173000 +0800" stop="20261224180000 +0800">
+    <title lang="zh">金石財經</title>
+    <desc lang="zh">《金石財經》精確對準匯股走勢，鎖定最新金融行情，結算每日熱門財經話題，即日即時評論各項消息。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224180000 +0800" stop="20261224182700 +0800">
+    <title lang="zh">鳳凰焦點新聞 1800</title>
+    <desc lang="zh">《鳳凰焦點新聞》：聚焦重大時政議題，重大社會事件和新聞熱點，原創性挖掘更多時事與背景，分析梳理新聞的前因後果，人物命運，呈現權威觀點。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224182700 +0800" stop="20261224183000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224183000 +0800" stop="20261224190000 +0800">
+    <title lang="zh">新聞今日談</title>
+    <desc lang="zh">《新聞今日談》：節目針對當天最熱門時事問題，在觀眾最關注的時刻即時作出評論，讓觀眾更洞悉事件的真相。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224190000 +0800" stop="20261224195700 +0800">
+    <title lang="zh">華聞大直播</title>
+    <desc lang="zh">《華聞大直播》：報導兩岸三地和大中華地區的重大事件，以及與您生活息息相關的最新資訊；第一時間直擊報導新聞時間，關注時事和社會民生。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224195700 +0800" stop="20261224200000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224200000 +0800" stop="20261224202700 +0800">
+    <title lang="zh">鳳凰焦點新聞 2000</title>
+    <desc lang="zh">《鳳凰焦點新聞》：聚焦重大時政議題，重大社會事件和新聞熱點，原創性挖掘更多時事與背景，分析梳理新聞的前因後果，人物命運，呈現權威觀點。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224202700 +0800" stop="20261224203000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224203000 +0800" stop="20261224210000 +0800">
+    <title lang="zh">鳳凰財經日報</title>
+    <desc lang="zh">《鳳凰財經日報》每日精選當天最矚目的經濟數據，世界各地的政經新聞，並廣邀各方專家進行連線點評，提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺，率先把握時局帶來的機遇。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224210000 +0800" stop="20261224215500 +0800">
+    <title lang="zh">時事直通車</title>
+    <desc lang="zh">《時事直通車》：節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224215500 +0800" stop="20261224220000 +0800">
+    <title lang="zh">鳳凰氣象站</title>
+  </programme>
+  <programme channel="369783" start="20261224220000 +0800" stop="20261224223000 +0800">
+    <title lang="zh">總編輯時間</title>
+    <desc lang="zh">《總編輯時間》：鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞，解構事情的來龍去脈，讓觀眾以評論員的眼光看世界，深度瞭解重點事項。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224223000 +0800" stop="20261224230000 +0800">
+    <title lang="zh">新聞今日談</title>
+    <desc lang="zh">《新聞今日談》：節目針對當天最熱門時事問題，在觀眾最關注的時刻即時作出評論，讓觀眾更洞悉事件的真相。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224230000 +0800" stop="20261224232700 +0800">
+    <title lang="zh">鳳凰焦點新聞 2300</title>
+    <desc lang="zh">《鳳凰焦點新聞》：聚焦重大時政議題，重大社會事件和新聞熱點，原創性挖掘更多時事與背景，分析梳理新聞的前因後果，人物命運，呈現權威觀點。.</desc>
+  </programme>
+  <programme channel="369783" start="20261224232700 +0800" stop="20261225000000 +0800">
     <title lang="zh">鳳凰氣象站</title>
   </programme>
   <programme channel="370146" start="20261222000000 +0800" stop="20261222010000 +0800">
@@ -128159,106 +128168,6 @@
     <title lang="zh">Forensic Files</title>
     <desc lang="zh">A quiet waitress who hasn't been to work in two days vanishes without a trace; police suspect a date gone wrong.</desc>
   </programme>
-  <programme channel="492874" start="20261221000000 +0800" stop="20261221000300 +0800">
-    <title lang="zh">Headline News</title>
-    <desc lang="zh">The latest top stories of the hour.</desc>
-  </programme>
-  <programme channel="492874" start="20261221000300 +0800" stop="20261221010000 +0800">
-    <title lang="zh">Undercover Asia S12 - EP 1</title>
-    <desc lang="zh">Fraught by debt, Thai women risk surrogacy in Georgia, never seeing the babies delivered. But not all clinics are legit. Undercover Asia reveals cross-border syndicates and the underworld of the trade.</desc>
-  </programme>
-  <programme channel="492874" start="20261221010000 +0800" stop="20261221020000 +0800">
-    <title lang="zh">Insight - EP 29</title>
-    <desc lang="zh">Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
-  </programme>
-  <programme channel="492874" start="20261221020000 +0800" stop="20261221023000 +0800">
-    <title lang="zh">Singapore Tonight</title>
-    <desc lang="zh">From business to politics, health to technology, the latest news from Singapore and analysis of the impact.</desc>
-  </programme>
-  <programme channel="492874" start="20261221023000 +0800" stop="20261221030000 +0800">
-    <title lang="zh">Talking Point - EP 30</title>
-    <desc lang="zh">With a fresh approach to tackling the issues of the day, Talking Point investigates a current issue or event, offering different perspectives to local stories and reveals how it all affects you.</desc>
-  </programme>
-  <programme channel="492874" start="20261221030000 +0800" stop="20261221040000 +0800">
-    <title lang="zh">Japan’s Bear Conquest</title>
-    <desc lang="zh">Japan’s booming bear population is turning a conservation triumph into a deadly human-wildlife conflict. As bears venture into towns, can Japan find a way for humans and bears to coexist?</desc>
-  </programme>
-  <programme channel="492874" start="20261221040000 +0800" stop="20261221043000 +0800">
-    <title lang="zh">Asia Tonight</title>
-    <desc lang="zh">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
-  </programme>
-  <programme channel="492874" start="20261221043000 +0800" stop="20261221050000 +0800">
-    <title lang="zh">The New Locals S2 - EP 4</title>
-    <desc lang="zh">From El Raval, Filipinos in Barcelona are shaping the city through culture, creativity and community.</desc>
-  </programme>
-  <programme channel="492874" start="20261221050000 +0800" stop="20261221060000 +0800">
-    <title lang="zh">Inside Out Asia: Village Super League - EP 2</title>
-    <desc lang="zh">In the remote, mist-shrouded mountains of Southwest China, a grassroots football league organised by bricklayers, farmers, and street vendors has exploded into a global phenomenon, attracting billions of views and the attention of the English Premier League. This is the story of "Cun Chao" (the Village Super League)—a celebration of community that survived war, poverty, and catastrophic floods to </desc>
-  </programme>
-  <programme channel="492874" start="20261221060000 +0800" stop="20261221063000 +0800">
-    <title lang="zh">Singapore Tonight</title>
-    <desc lang="zh">From business to politics, health to technology, the latest news from Singapore and analysis of the impact.</desc>
-  </programme>
-  <programme channel="492874" start="20261221063000 +0800" stop="20261221070000 +0800">
-    <title lang="zh">Talking Point - EP 30</title>
-    <desc lang="zh">With a fresh approach to tackling the issues of the day, Talking Point investigates a current issue or event, offering different perspectives to local stories and reveals how it all affects you.</desc>
-  </programme>
-  <programme channel="492874" start="20261221070000 +0800" stop="20261221100000 +0800">
-    <title lang="zh">(Live) Asia First</title>
-    <desc lang="zh">Top stories, business news and market updates from across the region as Asia gears up for the day ahead.</desc>
-  </programme>
-  <programme channel="492874" start="20261221100000 +0800" stop="20261221110000 +0800">
-    <title lang="zh">Inside Out Asia: Village Super League - EP 2</title>
-    <desc lang="zh">In the remote, mist-shrouded mountains of Southwest China, a grassroots football league organised by bricklayers, farmers, and street vendors has exploded into a global phenomenon, attracting billions of views and the attention of the English Premier League. This is the story of "Cun Chao" (the Village Super League)—a celebration of community that survived war, poverty, and catastrophic floods to </desc>
-  </programme>
-  <programme channel="492874" start="20261221110000 +0800" stop="20261221130000 +0800">
-    <title lang="zh">(Live) Asia Now</title>
-    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
-  </programme>
-  <programme channel="492874" start="20261221130000 +0800" stop="20261221140000 +0800">
-    <title lang="zh">Sea Change: The Future of Fishing</title>
-    <desc lang="zh">Blending historical perspective with today's artisanal and industrial fisheries, and ecological and animal concerns, we’ll decipher the workings of a global system that has never been so efficient as to be on the brink of collapse.</desc>
-  </programme>
-  <programme channel="492874" start="20261221140000 +0800" stop="20261221160000 +0800">
-    <title lang="zh">(Live) Asia Now</title>
-    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
-  </programme>
-  <programme channel="492874" start="20261221160000 +0800" stop="20261221170000 +0800">
-    <title lang="zh">Inside The Great ATM Heist - EP 1</title>
-    <desc lang="zh">ATMs across Taiwan spewed millions in cash with no ATM cards or PINs required — sparking the island’s most bizarre crime wave in history.</desc>
-  </programme>
-  <programme channel="492874" start="20261221170000 +0800" stop="20261221170200 +0800">
-    <title lang="zh">(Live) Headline News</title>
-    <desc lang="zh">The latest top stories of the hour.</desc>
-  </programme>
-  <programme channel="492874" start="20261221170200 +0800" stop="20261221180000 +0800">
-    <title lang="zh">Insight - EP 29</title>
-    <desc lang="zh">Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
-  </programme>
-  <programme channel="492874" start="20261221180000 +0800" stop="20261221190000 +0800">
-    <title lang="zh">(Live) East Asia Tonight</title>
-    <desc lang="zh">Spotlight on East Asia, a region steeped in history and now helping to write the future of our world. We'll break down the key stories and explain why they matter.</desc>
-  </programme>
-  <programme channel="492874" start="20261221190000 +0800" stop="20261221200000 +0800">
-    <title lang="zh">Japan’s Bear Conquest</title>
-    <desc lang="zh">Japan’s booming bear population is turning a conservation triumph into a deadly human-wildlife conflict. As bears venture into towns, can Japan find a way for humans and bears to coexist?</desc>
-  </programme>
-  <programme channel="492874" start="20261221200000 +0800" stop="20261221210000 +0800">
-    <title lang="zh">(Live) Asia Tonight</title>
-    <desc lang="zh">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
-  </programme>
-  <programme channel="492874" start="20261221210000 +0800" stop="20261221220000 +0800">
-    <title lang="zh">Limitless S2 - EP 3</title>
-    <desc lang="zh">Long, a deaf artist, finds his voice painting Hanoi’s Old Quarter. Supported by his single mother, his art sustains them as he seeks recognition for his talent while preparing for a solo exhibition.</desc>
-  </programme>
-  <programme channel="492874" start="20261221220000 +0800" stop="20261221230000 +0800">
-    <title lang="zh">(Live) Singapore Tonight</title>
-    <desc lang="zh">From business to politics, health to technology, the latest news from Singapore and analysis of the impact.</desc>
-  </programme>
-  <programme channel="492874" start="20261221230000 +0800" stop="20261222000000 +0800">
-    <title lang="zh">Inside Out Asia: Village Super League - EP 2</title>
-    <desc lang="zh">In the remote, mist-shrouded mountains of Southwest China, a grassroots football league organised by bricklayers, farmers, and street vendors has exploded into a global phenomenon, attracting billions of views and the attention of the English Premier League. This is the story of "Cun Chao" (the Village Super League)—a celebration of community that survived war, poverty, and catastrophic floods to </desc>
-  </programme>
   <programme channel="492874" start="20261222000000 +0800" stop="20261222000300 +0800">
     <title lang="zh">Headline News</title>
     <desc lang="zh">The latest top stories of the hour.</desc>
@@ -129055,201 +128964,197 @@
     <title lang="zh">Limitless S2 - EP 4</title>
     <desc lang="zh">19-year-old Cambodian circus trainee Heung Sovanndy will do whatever it takes to get his mother out of her dangerous job of clearing land mines.</desc>
   </programme>
-  <programme channel="492874" start="20261228000000 +0800" stop="20261229000000 +0800">
+  <programme channel="492874" start="20261228000000 +0800" stop="20261228000300 +0800">
     <title lang="zh">Headline News</title>
     <desc lang="zh">The latest top stories of the hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221000000 +0800" stop="20261221003000 +0800">
-    <title lang="zh">The Short List - Top 10 World Cup Players - EP16</title>
-    <desc lang="zh">Report on the 10 best players in the World Cup.</desc>
+  <programme channel="492874" start="20261228000300 +0800" stop="20261228010000 +0800">
+    <title lang="zh">Meet Me There - EP 3</title>
+    <desc lang="zh">Partners on stage, the first Hijabi twin pro-wrestlers, theatre actor-director and music bandmates race through landmark memories to prove their bonds still sync when the only clue is Meet me there.</desc>
   </programme>
-  <programme channel="492896" start="20261221003000 +0800" stop="20261221010000 +0800">
-    <title lang="zh">Football Stars - Messi Family Matters - EP25</title>
-    <desc lang="zh">Family matters in the Messi household.</desc>
+  <programme channel="492874" start="20261228010000 +0800" stop="20261228020000 +0800">
+    <title lang="zh">The Mark of Empire: Kingdoms of the Sea - EP 3</title>
+    <desc lang="zh">Six centuries ago, the Sultanate of Sulu rose from the Philippines’ southern islands. Curator Peter Lee uncovers the secrets of how the kingdom maintained its power in the face of colonial threats.</desc>
   </programme>
-  <programme channel="492896" start="20261221010000 +0800" stop="20261221013000 +0800">
-    <title lang="zh">Star Rated - Sports Movies – Part 4 - EP106</title>
-    <desc lang="zh">Your favourite sports stars witnessed away from the training ground in 'Star Rated'!</desc>
+  <programme channel="492874" start="20261228020000 +0800" stop="20261228023000 +0800">
+    <title lang="zh">Singapore Tonight</title>
+    <desc lang="zh">From business to politics, health to technology, the latest news from Singapore and analysis of the impact.</desc>
   </programme>
-  <programme channel="492896" start="20261221013000 +0800" stop="20261221020000 +0800">
-    <title lang="zh">Chill - Burton High Fives - EP22</title>
-    <desc lang="zh">Chill goes to the Cardrona Mountain station in New Zealand for the Burton High Fives, a unique event highlighting some of the best slopestyle and halfpipe riders in the world who face each other on and off the piste.</desc>
+  <programme channel="492874" start="20261228023000 +0800" stop="20261228030000 +0800">
+    <title lang="zh">Talking Point - EP 18</title>
+    <desc lang="zh">How far can your money really go in Singapore? Steven lives on 20 a day while Munah tests credit card miles to stretch every dollar.</desc>
   </programme>
-  <programme channel="492896" start="20261221020000 +0800" stop="20261221023000 +0800">
-    <title lang="zh">Only Live Once - FISE BMX - EP15</title>
-    <desc lang="zh">Two of the best female BMX riders in the world give us an insight into their sport and tell us about their Olympic memories. We go to the south of France to witness the arrival of the FISE world series in Montpellier.</desc>
+  <programme channel="492874" start="20261228030000 +0800" stop="20261228033000 +0800">
+    <title lang="zh">Sour, Salty &amp;amp; Alive - EP 5</title>
+    <desc lang="zh">Not raw. Not cooked. But crafted by time. The ancient art of fermentation unlocks a world of delicious possibilities. Discover Asia's most delectable, fermented foods.</desc>
   </programme>
-  <programme channel="492896" start="20261221023000 +0800" stop="20261221030000 +0800">
-    <title lang="zh">Only Live Once - Adidas Rockstars - EP16</title>
-    <desc lang="zh">Only Live Once takes a look at two events which are reaching their final phase. First, the indoor action takes place in Stuttgart's Porsche Arena, where the world's best bouldering climbers participate in the Annual Adidas Rock Stars.</desc>
+  <programme channel="492874" start="20261228033000 +0800" stop="20261228040000 +0800">
+    <title lang="zh">On The Red Dot - EP 30</title>
+    <desc lang="zh">On The Red Dot offers weekly in-depth analysis and discussion on key issues and events that matter to Singaporeans.</desc>
   </programme>
-  <programme channel="492896" start="20261221030000 +0800" stop="20261221033000 +0800">
-    <title lang="zh">Only Live Once - FISE Mountain Bike - EP17</title>
-    <desc lang="zh">We join more than 30,000 spectators in Zurich to watch some of the best Mountain Bike Dirt Jumpers in Europe square up. Andorra and the Pyrenees provide the background to the Slopestyle Pro of the FISE Games.</desc>
+  <programme channel="492874" start="20261228040000 +0800" stop="20261228043000 +0800">
+    <title lang="zh">Asia Tonight</title>
+    <desc lang="zh">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
   </programme>
-  <programme channel="492896" start="20261221033000 +0800" stop="20261221040000 +0800">
-    <title lang="zh">Only Live Once - FMX Elite - EP18</title>
-    <desc lang="zh">We go first to Andorra, at the heart of the Pyrenees, where the FISE Games offers some of the best free sports in the world. Meanwhile, in Mexico, the elite of FMX show off their talents before an immense crowd.</desc>
+  <programme channel="492874" start="20261228043000 +0800" stop="20261228050000 +0800">
+    <title lang="zh">The New Locals S2 - EP 6</title>
+    <desc lang="zh">Swedish families in Koh Lanta build new lives, blending cultures through schools, businesses, and community work - as they find a second home far from Sweden.</desc>
   </programme>
-  <programme channel="492896" start="20261221040000 +0800" stop="20261221043000 +0800">
-    <title lang="zh">Only Live Once - FISE China - EP19</title>
-    <desc lang="zh">This week the best BMX riders in the world meet in Cheng Du, in China. In Austria, the biggest European youth event in mountain biking offers three days of pure action.</desc>
+  <programme channel="492874" start="20261228050000 +0800" stop="20261228060000 +0800">
+    <title lang="zh">Limitless S2 - EP 5</title>
+    <desc lang="zh">A 14-year-old paralympic-swimmer born without a hand fights pressure, doubt and limits in her journey to make an international debut.</desc>
   </programme>
-  <programme channel="492896" start="20261221043000 +0800" stop="20261221050000 +0800">
-    <title lang="zh">Only Live Once - Kona Rookie Games - EP20</title>
-    <desc lang="zh">A foretaste of the indoor action in Stuttgart, where every year the Porsche Arena hosts the Adidas Rockstars, a world class climbing competitions before a big audience.</desc>
+  <programme channel="492874" start="20261228060000 +0800" stop="20261228063000 +0800">
+    <title lang="zh">Singapore Tonight</title>
+    <desc lang="zh">From business to politics, health to technology, the latest news from Singapore and analysis of the impact.</desc>
   </programme>
-  <programme channel="492896" start="20261221050000 +0800" stop="20261221053000 +0800">
-    <title lang="zh">Only Live Once - BMX In The Heat - EP26</title>
-    <desc lang="zh">Welcome again to Only Live Once, where we head for Malaysia for the final stages of the FISE World Series, with the action centring around the spectacular BMX finals in the bike park.</desc>
+  <programme channel="492874" start="20261228063000 +0800" stop="20261228070000 +0800">
+    <title lang="zh">Call Us Wunderkind - EP 1</title>
+    <desc lang="zh">What makes a child a prodigy, and who gets to decide? Three extraordinary children reveal how much depends on nature, nurture and the power of a label.</desc>
   </programme>
-  <programme channel="492896" start="20261221053000 +0800" stop="20261221060000 +0800">
-    <title lang="zh">The Short List - Top 10 Sportswomen Who Stood the Test Of Time - EP17</title>
-    <desc lang="zh">Here are the top 10 athletes who have stood the test of time.</desc>
+  <programme channel="492874" start="20261228070000 +0800" stop="20261228073000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221060000 +0800" stop="20261221063000 +0800">
-    <title lang="zh">Football Stars - Music to a Club's Ears - EP26</title>
-    <desc lang="zh">The offers which are music to the ears of a club.</desc>
+  <programme channel="492874" start="20261228073000 +0800" stop="20261228080000 +0800">
+    <title lang="zh">Talking Point - EP 18</title>
+    <desc lang="zh">How far can your money really go in Singapore? Steven lives on 20 a day while Munah tests credit card miles to stretch every dollar.</desc>
   </programme>
-  <programme channel="492896" start="20261221063000 +0800" stop="20261221070000 +0800">
-    <title lang="zh">Chill - Alpine Rockfest - EP23</title>
-    <desc lang="zh">Chill heads for the banks of the lake of Zurich for some freeski big air trials. Then, the Cardona Mountain Resort station will bring still stronger sensations with the teams who face each other during the Burton High Fives.</desc>
+  <programme channel="492874" start="20261228080000 +0800" stop="20261228083000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221070000 +0800" stop="20261221073000 +0800">
-    <title lang="zh">Only Live Once - Adidas Rockstars - EP2</title>
-    <desc lang="zh">Only Live Once takes you climbing with the Rockstars, then to Colorado and to Western Australia for the best of BMX.</desc>
+  <programme channel="492874" start="20261228083000 +0800" stop="20261228090000 +0800">
+    <title lang="zh">Byte The Habit - EP 1</title>
+    <desc lang="zh">Technology has infiltrated our lives. We set off with three families as they uncover their device habits – from bedtime to toilet time!</desc>
   </programme>
-  <programme channel="492896" start="20261221073000 +0800" stop="20261221080000 +0800">
-    <title lang="zh">The Short List - Top 10 Former Olympic Fighters To Go Mainstream - EP18</title>
-    <desc lang="zh">The top 20 of former Olympic fighters who have gone down in history.</desc>
+  <programme channel="492874" start="20261228090000 +0800" stop="20261228093000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221080000 +0800" stop="20261221083000 +0800">
-    <title lang="zh">Football Stars - Andriy Shevchenko - EP2</title>
-    <desc lang="zh">Marcus Rashford, Andriy Shevchenko, the speediest players of the 2020 European Championship.</desc>
+  <programme channel="492874" start="20261228093000 +0800" stop="20261228100000 +0800">
+    <title lang="zh">In Search of Heat S2 - EP 1</title>
+    <desc lang="zh">Kevin gets inspired by a MasterChef Singapore finalist, treks through a jungle in Selangor to cook with the Orang Asli, then meets a celebrity chef who lets him have a taste of Malaccan royalty.</desc>
   </programme>
-  <programme channel="492896" start="20261221083000 +0800" stop="20261221090000 +0800">
-    <title lang="zh">Only Live Once - FISE BMX - EP15</title>
-    <desc lang="zh">Two of the best female BMX riders in the world give us an insight into their sport and tell us about their Olympic memories. We go to the south of France to witness the arrival of the FISE world series in Montpellier.</desc>
+  <programme channel="492874" start="20261228100000 +0800" stop="20261228100200 +0800">
+    <title lang="zh">(Live) Headline News</title>
+    <desc lang="zh">The latest top stories of the hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221090000 +0800" stop="20261221093000 +0800">
-    <title lang="zh">Only Live Once - Adidas Rockstars - EP16</title>
-    <desc lang="zh">Only Live Once takes a look at two events which are reaching their final phase. First, the indoor action takes place in Stuttgart's Porsche Arena, where the world's best bouldering climbers participate in the Annual Adidas Rock Stars.</desc>
+  <programme channel="492874" start="20261228100200 +0800" stop="20261228110000 +0800">
+    <title lang="zh">Meet Me There S2 - EP 1</title>
+    <desc lang="zh">Taufik Batisah revisits a music career nearing its end, while Sharda Harrison retraces her childhood. Each destination unlocks their past and begins a journey forward.</desc>
   </programme>
-  <programme channel="492896" start="20261221093000 +0800" stop="20261221100000 +0800">
-    <title lang="zh">Only Live Once - FISE Mountain Bike - EP17</title>
-    <desc lang="zh">We join more than 30,000 spectators in Zurich to watch some of the best Mountain Bike Dirt Jumpers in Europe square up. Andorra and the Pyrenees provide the background to the Slopestyle Pro of the FISE Games.</desc>
+  <programme channel="492874" start="20261228110000 +0800" stop="20261228113000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221100000 +0800" stop="20261221103000 +0800">
-    <title lang="zh">Only Live Once - FMX Elite - EP18</title>
-    <desc lang="zh">We go first to Andorra, at the heart of the Pyrenees, where the FISE Games offers some of the best free sports in the world. Meanwhile, in Mexico, the elite of FMX show off their talents before an immense crowd.</desc>
+  <programme channel="492874" start="20261228113000 +0800" stop="20261228120000 +0800">
+    <title lang="zh">Call Us Wunderkind - EP 1</title>
+    <desc lang="zh">What makes a child a prodigy, and who gets to decide? Three extraordinary children reveal how much depends on nature, nurture and the power of a label.</desc>
   </programme>
-  <programme channel="492896" start="20261221103000 +0800" stop="20261221110000 +0800">
-    <title lang="zh">Only Live Once - FISE China - EP19</title>
-    <desc lang="zh">This week the best BMX riders in the world meet in Cheng Du, in China. In Austria, the biggest European youth event in mountain biking offers three days of pure action.</desc>
+  <programme channel="492874" start="20261228120000 +0800" stop="20261228123000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221110000 +0800" stop="20261221113000 +0800">
-    <title lang="zh">Only Live Once - Kona Rookie Games - EP20</title>
-    <desc lang="zh">A foretaste of the indoor action in Stuttgart, where every year the Porsche Arena hosts the Adidas Rockstars, a world class climbing competitions before a big audience.</desc>
+  <programme channel="492874" start="20261228123000 +0800" stop="20261228130000 +0800">
+    <title lang="zh">The New Locals S2 - EP 1</title>
+    <desc lang="zh">South Koreans in Chennai embrace local life: learning Tamil, building friendships, and blending cultures, while redefining what it means to feel at home abroad.</desc>
   </programme>
-  <programme channel="492896" start="20261221113000 +0800" stop="20261221120000 +0800">
-    <title lang="zh">Star Rated - Big Wave &amp;amp; Longboard - EP107</title>
-    <desc lang="zh">Your favourite sports stars observed away from the ground in 'Star Rated'!</desc>
+  <programme channel="492874" start="20261228130000 +0800" stop="20261228130200 +0800">
+    <title lang="zh">(Live) Headline News</title>
+    <desc lang="zh">The latest top stories of the hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221120000 +0800" stop="20261221123000 +0800">
-    <title lang="zh">Chill - Sam Smoothy &amp;amp; Christine Hargin - EP24</title>
-    <desc lang="zh">Welcome to Chill where we find ourselves first this week at the centre of the world of freeride, Verbier in Switzerland, where the legendary Bec Des Rosses puts the juniors of the Freeride World Tour to the test.</desc>
+  <programme channel="492874" start="20261228130200 +0800" stop="20261228140000 +0800">
+    <title lang="zh">The Science of Friendship</title>
+    <desc lang="zh">It shapes our identity, boosts our well-being, and could even extend our lifespan! Alongside neuroscientists and psychologists, let’s explore the extraordinary powers of friendship.</desc>
   </programme>
-  <programme channel="492896" start="20261221123000 +0800" stop="20261221130000 +0800">
-    <title lang="zh">Only Live Once - BMX Supercross - EP3</title>
-    <desc lang="zh">Only Live Once takes you to Holland, where the local BMX Supercross riders defend their turf against the best.</desc>
+  <programme channel="492874" start="20261228140000 +0800" stop="20261228143000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221130000 +0800" stop="20261221133000 +0800">
-    <title lang="zh">The Short List - Top 10 Risk Takers - EP19</title>
-    <desc lang="zh">Countdown of the 10 biggest risk takers.</desc>
+  <programme channel="492874" start="20261228143000 +0800" stop="20261228150000 +0800">
+    <title lang="zh">Talking Point - EP 18</title>
+    <desc lang="zh">How far can your money really go in Singapore? Steven lives on 20 a day while Munah tests credit card miles to stretch every dollar.</desc>
   </programme>
-  <programme channel="492896" start="20261221133000 +0800" stop="20261221140000 +0800">
-    <title lang="zh">Football Stars - Sancho &amp;amp; Gianluigi Donnarumma - EP3</title>
-    <desc lang="zh">The end of Euro 2020 brought contrasting emotions for Jordan Sancho and Gianluigi Donnaruma, but it marked the beginning of their international careers.</desc>
+  <programme channel="492874" start="20261228150000 +0800" stop="20261228153000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221140000 +0800" stop="20261221143000 +0800">
-    <title lang="zh">50+ Years of Sport - 1970 - EP1</title>
-    <desc lang="zh">We take you back to 1970, the year when Pelé carried off a new World Cup and Arthur Ashe won Wimbledon.</desc>
+  <programme channel="492874" start="20261228153000 +0800" stop="20261228160000 +0800">
+    <title lang="zh">Byte The Habit - EP 1</title>
+    <desc lang="zh">Technology has infiltrated our lives. We set off with three families as they uncover their device habits – from bedtime to toilet time!</desc>
   </programme>
-  <programme channel="492896" start="20261221143000 +0800" stop="20261221150000 +0800">
-    <title lang="zh">50+ Years of Sport - 1971 - EP2</title>
-    <desc lang="zh">We take you back to 1971, for the fight of the century between Muhammad Ali and Joe Frazier and the Grand Slam debuts of Chris Evert.</desc>
+  <programme channel="492874" start="20261228160000 +0800" stop="20261228160200 +0800">
+    <title lang="zh">(Live) Headline News</title>
+    <desc lang="zh">The latest top stories of the hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221150000 +0800" stop="20261221153000 +0800">
-    <title lang="zh">50+ Years of Sport - 1972 - EP3</title>
-    <desc lang="zh">We go back to 1972… when terrorism shook the Munich Olympic Games and Billie Jean King dominated women's tennis.</desc>
+  <programme channel="492874" start="20261228160200 +0800" stop="20261228170000 +0800">
+    <title lang="zh">Meet Me There S2 - EP 1</title>
+    <desc lang="zh">Taufik Batisah revisits a music career nearing its end, while Sharda Harrison retraces her childhood. Each destination unlocks their past and begins a journey forward.</desc>
   </programme>
-  <programme channel="492896" start="20261221153000 +0800" stop="20261221160000 +0800">
-    <title lang="zh">50+ Years of Sport - 1973 - EP4</title>
-    <desc lang="zh">In 1973, the "Battle of the Sexes" tennis match took place, Secretariat won the Triple Crown and Willie Mays retired.</desc>
+  <programme channel="492874" start="20261228170000 +0800" stop="20261228173000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221160000 +0800" stop="20261221163000 +0800">
-    <title lang="zh">50+ Years of Sport - 1974 - EP5</title>
-    <desc lang="zh">The sporting year of 1974 gave us the "Rumble in the Jungle", a FIFA World Cup and a historic baseball record.</desc>
+  <programme channel="492874" start="20261228173000 +0800" stop="20261228180000 +0800">
+    <title lang="zh">In Search of Heat S2 - EP 1</title>
+    <desc lang="zh">Kevin gets inspired by a MasterChef Singapore finalist, treks through a jungle in Selangor to cook with the Orang Asli, then meets a celebrity chef who lets him have a taste of Malaccan royalty.</desc>
   </programme>
-  <programme channel="492896" start="20261221163000 +0800" stop="20261221170000 +0800">
-    <title lang="zh">50+ Years of Sport - 1982 - EP3</title>
-    <desc lang="zh">Italy won the FIFA World Cup in 1982, while Keke Rosberg was a formidable Formula 1 champion and Martina became the world number 1 in tennis.</desc>
+  <programme channel="492874" start="20261228180000 +0800" stop="20261228183000 +0800">
+    <title lang="zh">(Live) Asia Now</title>
+    <desc lang="zh">Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221170000 +0800" stop="20261221173000 +0800">
-    <title lang="zh">Star Rated - Sporting Best Friend - EP108</title>
-    <desc lang="zh">Your favourite sports stars witnessed away from the training ground in 'Star Rated'!</desc>
+  <programme channel="492874" start="20261228183000 +0800" stop="20261228190000 +0800">
+    <title lang="zh">Call Us Wunderkind - EP 1</title>
+    <desc lang="zh">What makes a child a prodigy, and who gets to decide? Three extraordinary children reveal how much depends on nature, nurture and the power of a label.</desc>
   </programme>
-  <programme channel="492896" start="20261221173000 +0800" stop="20261221180000 +0800">
-    <title lang="zh">Chill - Burton Rail Days - EP25</title>
-    <desc lang="zh">Chill goes to Japan, where the Roppongi Hills Arena in Tokyo hosts the Burton Rail Days. A unique event in a unique environment bringing together the best snowboard rail riders in the world.</desc>
+  <programme channel="492874" start="20261228190000 +0800" stop="20261228190200 +0800">
+    <title lang="zh">(Live) Headline News</title>
+    <desc lang="zh">The latest top stories of the hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221180000 +0800" stop="20261221183000 +0800">
-    <title lang="zh">Only Live Once - FMX Freestyle - EP4</title>
-    <desc lang="zh">Only Live Once heads for Switzerland for the FMX freestyle, and to the mountains of Colorado for the Teva Mountain Games, followed by Hill Chasers.</desc>
+  <programme channel="492874" start="20261228190200 +0800" stop="20261228193000 +0800">
+    <title lang="zh">Sour, Salty &amp;amp; Alive - EP 5</title>
+    <desc lang="zh">Not raw. Not cooked. But crafted by time. The ancient art of fermentation unlocks a world of delicious possibilities. Discover Asia's most delectable, fermented foods.</desc>
   </programme>
-  <programme channel="492896" start="20261221183000 +0800" stop="20261221190000 +0800">
-    <title lang="zh">The Short List - Top 10 Unwritten Rules Of Sport - EP20</title>
-    <desc lang="zh">Countdown of the 10 unwritten rules of sport.</desc>
+  <programme channel="492874" start="20261228193000 +0800" stop="20261228200000 +0800">
+    <title lang="zh">On The Red Dot - EP 30</title>
+    <desc lang="zh">On The Red Dot offers weekly in-depth analysis and discussion on key issues and events that matter to Singaporeans.</desc>
   </programme>
-  <programme channel="492896" start="20261221190000 +0800" stop="20261221193000 +0800">
-    <title lang="zh">Football Stars - Captain Chiellini - EP4</title>
-    <desc lang="zh">Captain Chiellini, as tough as they come.</desc>
+  <programme channel="492874" start="20261228200000 +0800" stop="20261228203000 +0800">
+    <title lang="zh">(Live) Asia Tonight</title>
+    <desc lang="zh">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
   </programme>
-  <programme channel="492896" start="20261221193000 +0800" stop="20261221200000 +0800">
-    <title lang="zh">Football's Greatest Stage - Mbappe - EP3</title>
-    <desc lang="zh">Kylian Mbappé is the modern face of football's biggest stage.</desc>
+  <programme channel="492874" start="20261228203000 +0800" stop="20261228210000 +0800">
+    <title lang="zh">Resource Rebels - EP 1</title>
+    <desc lang="zh">In the Philippines' tuna capital, fishermen, brokers and inspectors race to get premium yellowfin tuna from the Celebes Sea to buyers in Tokyo and beyond.</desc>
   </programme>
-  <programme channel="492896" start="20261221200000 +0800" stop="20261221203000 +0800">
-    <title lang="zh">Football Stars - Kylian Mbappe - EP1</title>
-    <desc lang="zh">Kylian Mbappe, CR7, Messi and more on Football Stars.</desc>
+  <programme channel="492874" start="20261228210000 +0800" stop="20261228210200 +0800">
+    <title lang="zh">(Live) Headline News</title>
+    <desc lang="zh">The latest top stories of the hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221203000 +0800" stop="20261221210000 +0800">
-    <title lang="zh">Top 11 - France - EP1</title>
-    <desc lang="zh">TRACE Sport Stars takes over from the national selectors for the World Cup in Brazil. Top sporting celebrities pick the ideal team and choose the best 11 players of all time.</desc>
+  <programme channel="492874" start="20261228210200 +0800" stop="20261228220000 +0800">
+    <title lang="zh">The Year Ahead 2027: World</title>
+    <desc lang="zh">The Year Ahead explores how power, tech, unity and politics could shape 2027, as global rivalry, domestic pressure and fragile alliances set the stage for a volatile future.</desc>
   </programme>
-  <programme channel="492896" start="20261221210000 +0800" stop="20261221213000 +0800">
-    <title lang="zh">Football's Greatest Stage - Eusebio - EP5</title>
-    <desc lang="zh">Eusebio was the incarnation of Portuguese football in the days before Cristiano Ronaldo.</desc>
+  <programme channel="492874" start="20261228220000 +0800" stop="20261228223000 +0800">
+    <title lang="zh">(Live) Singapore Tonight</title>
+    <desc lang="zh">From business to politics, health to technology, the latest news from Singapore and analysis of the impact.</desc>
   </programme>
-  <programme channel="492896" start="20261221213000 +0800" stop="20261221220000 +0800">
-    <title lang="zh">Early Talents - Top 20 - EP28</title>
-    <desc lang="zh">The dispositions of athletes sometimes express themselves very early on. The sacrifices and constraints start when others are still playing with their toys. Discover the TOP 20 of precocious champions.</desc>
+  <programme channel="492874" start="20261228223000 +0800" stop="20261228230000 +0800">
+    <title lang="zh">In Search of Heat S2 - EP 1</title>
+    <desc lang="zh">Kevin gets inspired by a MasterChef Singapore finalist, treks through a jungle in Selangor to cook with the Orang Asli, then meets a celebrity chef who lets him have a taste of Malaccan royalty.</desc>
   </programme>
-  <programme channel="492896" start="20261221220000 +0800" stop="20261221223000 +0800">
-    <title lang="zh">The Iconic - Football - Robert Lewandowski - EP22</title>
-    <desc lang="zh">Robert Lewandowski has rewritten the Bayern records book, Arsenal's Invincibles remained unbeaten through an EPL season, and Lionel Messi finally won his most elusive trophy in 2022: the World Cup.</desc>
+  <programme channel="492874" start="20261228230000 +0800" stop="20261228230300 +0800">
+    <title lang="zh">(Live) Headline News</title>
+    <desc lang="zh">The latest top stories of the hour.</desc>
   </programme>
-  <programme channel="492896" start="20261221223000 +0800" stop="20261221230000 +0800">
-    <title lang="zh">Star Rated - Female Racers - EP109</title>
-    <desc lang="zh">Your favourite sports stars witnessed away from the training ground in 'Star Rated'!</desc>
+  <programme channel="492874" start="20261228230300 +0800" stop="20261229000000 +0800">
+    <title lang="zh">Limitless S2 - EP 5</title>
+    <desc lang="zh">A 14-year-old paralympic-swimmer born without a hand fights pressure, doubt and limits in her journey to make an international debut.</desc>
   </programme>
-  <programme channel="492896" start="20261221230000 +0800" stop="20261221233000 +0800">
-    <title lang="zh">Chill - Flo Orley, Tokyo And Verbier - EP26</title>
-    <desc lang="zh">In the company of some the best snowboard rail riders, Chill heads for Japan, where Tokyo hosts the Burton Rail Days event.</desc>
-  </programme>
-  <programme channel="492896" start="20261221233000 +0800" stop="20261222000000 +0800">
-    <title lang="zh">Only Live Once - FISE - EP5</title>
-    <desc lang="zh">Only Live Once goes to the Bowl-a-rama in Bondi, Australia, to meet some of the greatest sporting veterans. The FISE is becoming one of the best extreme events on the calendar and we head to Montpellier for BMX.</desc>
+  <programme channel="492874" start="20261229000000 +0800" stop="20261230000000 +0800">
+    <title lang="zh">Headline News</title>
+    <desc lang="zh">The latest top stories of the hour.</desc>
   </programme>
   <programme channel="492896" start="20261222000000 +0800" stop="20261222003000 +0800">
     <title lang="zh">The Short List - Top 10 Social Media Darlings - EP21</title>
@@ -130403,201 +130308,201 @@
     <title lang="zh">Only Live Once - World Cup BMX - EP10</title>
     <desc lang="zh">Only Live Once talks with the pros of the BMX Supercross World Cup. Levi Sherwood is an FMX rider to follow and teams of skaters face off in personalised obstacles during the Vans Downtown Showdown in Paris.</desc>
   </programme>
-  <programme channel="492896" start="20261228000000 +0800" stop="20261229000000 +0800">
+  <programme channel="492896" start="20261228000000 +0800" stop="20261228003000 +0800">
     <title lang="zh">The Short List - Top 10 Athletes Who Are Entertainers - EP8</title>
     <desc lang="zh">Report on the top 10 athletes who are born jokers.</desc>
   </programme>
-  <programme channel="501126" start="20261221000000 +0800" stop="20261221003000 +0800">
-    <title lang="zh">WORLD AT WAR (RPT)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228003000 +0800" stop="20261228010000 +0800">
+    <title lang="zh">Football Stars - Rapinoe Movies Varane - EP10</title>
+    <desc lang="zh">Megan Rapinoe fought against Donald Trump. Vinnie Jones attempted to break through in Hollywood. And after having tried their luck elsewhere, Cristiano Ronaldo and Antoine Griezmann have gone back where they belong.</desc>
   </programme>
-  <programme channel="501126" start="20261221003000 +0800" stop="20261221010000 +0800">
-    <title lang="zh">WION PULSE</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228010000 +0800" stop="20261228013000 +0800">
+    <title lang="zh">Star Rated - Toughest Sports - EP17</title>
+    <desc lang="zh">Your favourite sports stars observed away from the ground in 'Star Rated'!</desc>
   </programme>
-  <programme channel="501126" start="20261221010000 +0800" stop="20261221013000 +0800">
-    <title lang="zh">THE WEST ASIA POST (RPT)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228013000 +0800" stop="20261228020000 +0800">
+    <title lang="zh">Chill - Junior Kiteboarding Championships - EP5</title>
+    <desc lang="zh">Tomorrow's kitesurfing champions head to Spain for the PKRA Juniors and we hang out with female longboarder Darcy Liu who is promoting the sport in her native China.</desc>
   </programme>
-  <programme channel="501126" start="20261221013000 +0800" stop="20261221020000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228020000 +0800" stop="20261228023000 +0800">
+    <title lang="zh">Only Live Once - Kona Rookie Games - EP20</title>
+    <desc lang="zh">A foretaste of the indoor action in Stuttgart, where every year the Porsche Arena hosts the Adidas Rockstars, a world class climbing competitions before a big audience.</desc>
   </programme>
-  <programme channel="501126" start="20261221020000 +0800" stop="20261221023000 +0800">
-    <title lang="zh">SATURDAY PRIMETIME SPECIAL NEWS (RPT)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228023000 +0800" stop="20261228030000 +0800">
+    <title lang="zh">Only Live Once - FISE Malaysia - EP21</title>
+    <desc lang="zh">Only Live Once presents action from the FISE World Series from two different sites: Malaysia will cover the skate park while in CHENG DU, in China, we will concentrate on the best of the BMX fleet.</desc>
   </programme>
-  <programme channel="501126" start="20261221023000 +0800" stop="20261221030000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228030000 +0800" stop="20261228033000 +0800">
+    <title lang="zh">Only Live Once - FISE BMX - EP22</title>
+    <desc lang="zh">Only Live Once spends some time with two superstars of BMX. Daniel Dhers and Alex Colbourn talk about what it's like being a professional rider in the FISE World Series.</desc>
   </programme>
-  <programme channel="501126" start="20261221030000 +0800" stop="20261221033000 +0800">
-    <title lang="zh">WION PULSE</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228033000 +0800" stop="20261228040000 +0800">
+    <title lang="zh">Only Live Once - FISE Roller - EP23</title>
+    <desc lang="zh">Only Live Once is going to the FISE World Series for its combination of skills and strong sensations. First, it's the final of the Roller Park Pro of Cheng Du in China, where the world's best face off up until the last minute.</desc>
   </programme>
-  <programme channel="501126" start="20261221033000 +0800" stop="20261221040000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228040000 +0800" stop="20261228043000 +0800">
+    <title lang="zh">Only Live Once - BMX Supercross - EP24</title>
+    <desc lang="zh">This episode starts with the BMX supercross. The series heads to Holland where the immense track of Papendal hosts some furious action.</desc>
   </programme>
-  <programme channel="501126" start="20261221040000 +0800" stop="20261221043000 +0800">
-    <title lang="zh">WORLD AT WAR (RPT)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228043000 +0800" stop="20261228050000 +0800">
+    <title lang="zh">Only Live Once - Air and Style - EP25</title>
+    <desc lang="zh">Welcome once again to Only Live Once, in which we visit Beijing, the capital of China, and its historic Birds Nest stadium, where the biggest ramp in Asia has been built for the big air pilots of Air &amp;amp; Style.</desc>
   </programme>
-  <programme channel="501126" start="20261221043000 +0800" stop="20261221050000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228050000 +0800" stop="20261228053000 +0800">
+    <title lang="zh">Only Live Once - Bowl-A-Rama - EP11</title>
+    <desc lang="zh">The Bowl-a-rama in Wellington, New Zealand, is our destination, while we watch the professionals display their skills. Alex Luger tries to conquer all before him, and the BMX Supercross arrives in Argentina.</desc>
   </programme>
-  <programme channel="501126" start="20261221050000 +0800" stop="20261221053000 +0800">
-    <title lang="zh">WION WINGS (RPT)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228053000 +0800" stop="20261228060000 +0800">
+    <title lang="zh">The Short List - Top 10 Players Turned Coach - EP9</title>
+    <desc lang="zh">Countdown of the 10 best players who became coaches.</desc>
   </programme>
-  <programme channel="501126" start="20261221053000 +0800" stop="20261221060000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228060000 +0800" stop="20261228063000 +0800">
+    <title lang="zh">Football Stars - Tammy Abraham - EP11</title>
+    <desc lang="zh">Tammy Abraham has taken off to Roma, but in Spain, shares in Barcelona have reached a new low.</desc>
   </programme>
-  <programme channel="501126" start="20261221060000 +0800" stop="20261221063000 +0800">
-    <title lang="zh">WION PULSE (Rpt)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228063000 +0800" stop="20261228070000 +0800">
+    <title lang="zh">Chill - Cold Water Classic - EP6</title>
+    <desc lang="zh">Jarrad Howse takes Chill to the hidden surf destination of Tofino in Canada. Cold, humid and windy, but better still, a sublime surf! We meet the Pro's of the Cold Water Classic.</desc>
   </programme>
-  <programme channel="501126" start="20261221063000 +0800" stop="20261221070000 +0800">
-    <title lang="zh">WION DRIVE</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228070000 +0800" stop="20261228073000 +0800">
+    <title lang="zh">Only Live Once - BMX Supercross - EP12</title>
+    <desc lang="zh">Only Live Once heads for Santiago del Estero in Argentina for the BMX Supercross. The young pros astonish the crowd while fighting for the Wellington Bowl-a-rama title, and FMX rider Brayden Davies tells us about his passion for the sport.</desc>
   </programme>
-  <programme channel="501126" start="20261221070000 +0800" stop="20261221073000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228073000 +0800" stop="20261228080000 +0800">
+    <title lang="zh">The Short List - Top 10 NBA Characters - EP10</title>
+    <desc lang="zh">The countdown of the 10 best personalities of the NBA.</desc>
   </programme>
-  <programme channel="501126" start="20261221073000 +0800" stop="20261221080000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228080000 +0800" stop="20261228083000 +0800">
+    <title lang="zh">Football Stars - Erling Haaland - EP12</title>
+    <desc lang="zh">Erling Haaland is ready to become the next star of football.</desc>
   </programme>
-  <programme channel="501126" start="20261221080000 +0800" stop="20261221083000 +0800">
-    <title lang="zh">WION WINGS (RPT)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228083000 +0800" stop="20261228090000 +0800">
+    <title lang="zh">Only Live Once - Kona Rookie Games - EP20</title>
+    <desc lang="zh">A foretaste of the indoor action in Stuttgart, where every year the Porsche Arena hosts the Adidas Rockstars, a world class climbing competitions before a big audience.</desc>
   </programme>
-  <programme channel="501126" start="20261221083000 +0800" stop="20261221090000 +0800">
-    <title lang="zh">WION PULSE (Rpt)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228090000 +0800" stop="20261228093000 +0800">
+    <title lang="zh">Only Live Once - FISE Malaysia - EP21</title>
+    <desc lang="zh">Only Live Once presents action from the FISE World Series from two different sites: Malaysia will cover the skate park while in CHENG DU, in China, we will concentrate on the best of the BMX fleet.</desc>
   </programme>
-  <programme channel="501126" start="20261221090000 +0800" stop="20261221093000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228093000 +0800" stop="20261228100000 +0800">
+    <title lang="zh">Only Live Once - FISE BMX - EP22</title>
+    <desc lang="zh">Only Live Once spends some time with two superstars of BMX. Daniel Dhers and Alex Colbourn talk about what it's like being a professional rider in the FISE World Series.</desc>
   </programme>
-  <programme channel="501126" start="20261221093000 +0800" stop="20261221100000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228100000 +0800" stop="20261228103000 +0800">
+    <title lang="zh">Only Live Once - FISE Roller - EP23</title>
+    <desc lang="zh">Only Live Once is going to the FISE World Series for its combination of skills and strong sensations. First, it's the final of the Roller Park Pro of Cheng Du in China, where the world's best face off up until the last minute.</desc>
   </programme>
-  <programme channel="501126" start="20261221100000 +0800" stop="20261221103000 +0800">
-    <title lang="zh">WORLD DNA</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228103000 +0800" stop="20261228110000 +0800">
+    <title lang="zh">Only Live Once - BMX Supercross - EP24</title>
+    <desc lang="zh">This episode starts with the BMX supercross. The series heads to Holland where the immense track of Papendal hosts some furious action.</desc>
   </programme>
-  <programme channel="501126" start="20261221103000 +0800" stop="20261221110000 +0800">
-    <title lang="zh">WORLD DNA</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228110000 +0800" stop="20261228113000 +0800">
+    <title lang="zh">Only Live Once - Air and Style - EP25</title>
+    <desc lang="zh">Welcome once again to Only Live Once, in which we visit Beijing, the capital of China, and its historic Birds Nest stadium, where the biggest ramp in Asia has been built for the big air pilots of Air &amp;amp; Style.</desc>
   </programme>
-  <programme channel="501126" start="20261221110000 +0800" stop="20261221113000 +0800">
-    <title lang="zh">SPEED NEWS</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228113000 +0800" stop="20261228120000 +0800">
+    <title lang="zh">Star Rated - Hot Men of Tennis - EP17</title>
+    <desc lang="zh">Your favourite sports stars observed away from the ground in 'Star Rated'!</desc>
   </programme>
-  <programme channel="501126" start="20261221113000 +0800" stop="20261221120000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228120000 +0800" stop="20261228123000 +0800">
+    <title lang="zh">Chill - Ski Jumping - EP7</title>
+    <desc lang="zh">Chill heads to the antipodes to do some water skiing with the men's Action Tricks Comp and the women's Ski Jump. We examine in detail the women's longboard championships in the South China sea.</desc>
   </programme>
-  <programme channel="501126" start="20261221120000 +0800" stop="20261221123000 +0800">
-    <title lang="zh">WORLD BUSINESS WATCH</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228123000 +0800" stop="20261228130000 +0800">
+    <title lang="zh">Only Live Once - Rock Stars Bouldering - EP13</title>
+    <desc lang="zh">The Porsche Arena in Stuttgart, Germany, organises the Rock Stars climbing competition, while the battle unfurls in the streets of South Africa, where the Kimberley Diamond Cup organises the Street Skate world championships.</desc>
   </programme>
-  <programme channel="501126" start="20261221123000 +0800" stop="20261221130000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228130000 +0800" stop="20261228133000 +0800">
+    <title lang="zh">The Short List - Top 10 Tennis Players - EP11</title>
+    <desc lang="zh">Report on the greatest tennis players of all time.</desc>
   </programme>
-  <programme channel="501126" start="20261221130000 +0800" stop="20261221133000 +0800">
-    <title lang="zh">THE WEST ASIA POST (RPT)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228133000 +0800" stop="20261228140000 +0800">
+    <title lang="zh">Football Stars - Pedri - EP13</title>
+    <desc lang="zh">The heir to Andres Iniesta, Pedri is the future of Barcelona.</desc>
   </programme>
-  <programme channel="501126" start="20261221133000 +0800" stop="20261221140000 +0800">
-    <title lang="zh">NEWSPOINT</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228140000 +0800" stop="20261228143000 +0800">
+    <title lang="zh">50+ Years of Sport - 1970 - EP1</title>
+    <desc lang="zh">We take you back to 1970, the year when Pelé carried off a new World Cup and Arthur Ashe won Wimbledon.</desc>
   </programme>
-  <programme channel="501126" start="20261221140000 +0800" stop="20261221143000 +0800">
-    <title lang="zh">WION SPEED NEWS</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228143000 +0800" stop="20261228150000 +0800">
+    <title lang="zh">50+ Years of Sport - 1971 - EP2</title>
+    <desc lang="zh">We take you back to 1971, for the fight of the century between Muhammad Ali and Joe Frazier and the Grand Slam debuts of Chris Evert.</desc>
   </programme>
-  <programme channel="501126" start="20261221143000 +0800" stop="20261221150000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228150000 +0800" stop="20261228153000 +0800">
+    <title lang="zh">50+ Years of Sport - 1972 - EP3</title>
+    <desc lang="zh">We go back to 1972… when terrorism shook the Munich Olympic Games and Billie Jean King dominated women's tennis.</desc>
   </programme>
-  <programme channel="501126" start="20261221150000 +0800" stop="20261221153000 +0800">
-    <title lang="zh">WION CLIMATE TRACKER</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228153000 +0800" stop="20261228160000 +0800">
+    <title lang="zh">50+ Years of Sport - 1973 - EP4</title>
+    <desc lang="zh">In 1973, the "Battle of the Sexes" tennis match took place, Secretariat won the Triple Crown and Willie Mays retired.</desc>
   </programme>
-  <programme channel="501126" start="20261221153000 +0800" stop="20261221160000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228160000 +0800" stop="20261228163000 +0800">
+    <title lang="zh">50+ Years of Sport - 1974 - EP5</title>
+    <desc lang="zh">The sporting year of 1974 gave us the "Rumble in the Jungle", a FIFA World Cup and a historic baseball record.</desc>
   </programme>
-  <programme channel="501126" start="20261221160000 +0800" stop="20261221163000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228163000 +0800" stop="20261228170000 +0800">
+    <title lang="zh">50+ Years of Sport - 1970 - EP1</title>
+    <desc lang="zh">We take you back to 1970, the year when Pelé carried off a new World Cup and Arthur Ashe won Wimbledon.</desc>
   </programme>
-  <programme channel="501126" start="20261221163000 +0800" stop="20261221170000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228170000 +0800" stop="20261228173000 +0800">
+    <title lang="zh">Star Rated - Hot Ladies of Tennis - EP19</title>
+    <desc lang="zh">Your favourite sports stars observed away from the ground in 'Star Rated'!</desc>
   </programme>
-  <programme channel="501126" start="20261221170000 +0800" stop="20261221173000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228173000 +0800" stop="20261228180000 +0800">
+    <title lang="zh">Chill - Women's Waterskiing - EP8</title>
+    <desc lang="zh">This week on Chill, it's water skiing around the world, we're at the jumping in Australia and the slalom in Palembang. We go to the PKRA Mexico, then we meet surf sensations Courtney Cologue and Sage Erickson.</desc>
   </programme>
-  <programme channel="501126" start="20261221173000 +0800" stop="20261221180000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228180000 +0800" stop="20261228183000 +0800">
+    <title lang="zh">Only Live Once - Vans Downtown Showdown - EP14</title>
+    <desc lang="zh">In Austria, we meet some of the world's greatest climbers and take a look at bouldering. And the annual Vans Downtown Showdown is a team event which gives some of the best representatives of this sport a chance to shine.</desc>
   </programme>
-  <programme channel="501126" start="20261221180000 +0800" stop="20261221183000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228183000 +0800" stop="20261228190000 +0800">
+    <title lang="zh">The Short List - Top 10 Trilogies in Fight Sports - EP12</title>
+    <desc lang="zh">Countdown of the 10 best trilogies in the field of combat sports.</desc>
   </programme>
-  <programme channel="501126" start="20261221183000 +0800" stop="20261221190000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228190000 +0800" stop="20261228193000 +0800">
+    <title lang="zh">Football Stars - Oktoberfest - EP14</title>
+    <desc lang="zh">Autumn in Bavaria only means one thing: Oktoberfest.</desc>
   </programme>
-  <programme channel="501126" start="20261221190000 +0800" stop="20261221193000 +0800">
-    <title lang="zh">SOUTH INDIA</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228193000 +0800" stop="20261228200000 +0800">
+    <title lang="zh">The Iconic - Football - Harry Kane - EP19</title>
+    <desc lang="zh">Amazing as it may seem, Harry Kane is still seeking his first trophy, Ibrahimovic has won 34 of them, Liverpool recorded a record series in 2020, while Wembley Stadium is the home of football.</desc>
   </programme>
-  <programme channel="501126" start="20261221193000 +0800" stop="20261221200000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228200000 +0800" stop="20261228203000 +0800">
+    <title lang="zh">Flashpoint - Manchester United's 1999 Treble - EP8</title>
+    <desc lang="zh">Manchester United came back from the dead to win the Champions League in 1999. Here's how.</desc>
   </programme>
-  <programme channel="501126" start="20261221200000 +0800" stop="20261221203000 +0800">
-    <title lang="zh">TOP STORIES</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228203000 +0800" stop="20261228210000 +0800">
+    <title lang="zh">The Iconic - Klassik Ikons - EP54</title>
+    <desc lang="zh">In this emblematic episode, the greatest German rivalry, "Der Klassiker", manager Sir Alex Ferguson, Atletico Madrid in Spain and Rome's magnificent Stadio Olimpico.</desc>
   </programme>
-  <programme channel="501126" start="20261221203000 +0800" stop="20261221210000 +0800">
-    <title lang="zh">WION DISPATCH</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228210000 +0800" stop="20261228213000 +0800">
+    <title lang="zh">Football Stars - Kylian Mbappe - EP1</title>
+    <desc lang="zh">Kylian Mbappe, CR7, Messi and more on Football Stars.</desc>
   </programme>
-  <programme channel="501126" start="20261221210000 +0800" stop="20261221213000 +0800">
-    <title lang="zh">WION WORLD OF SPORT</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228213000 +0800" stop="20261228220000 +0800">
+    <title lang="zh">Football's Greatest Stage - Mbappe - EP3</title>
+    <desc lang="zh">Kylian Mbappé is the modern face of football's biggest stage.</desc>
   </programme>
-  <programme channel="501126" start="20261221213000 +0800" stop="20261221220000 +0800">
-    <title lang="zh">WION DEFENCE PULSE</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228220000 +0800" stop="20261228223000 +0800">
+    <title lang="zh">Top 11 - France - EP1</title>
+    <desc lang="zh">TRACE Sport Stars takes over from the national selectors for the World Cup in Brazil. Top sporting celebrities pick the ideal team and choose the best 11 players of all time.</desc>
   </programme>
-  <programme channel="501126" start="20261221220000 +0800" stop="20261221223000 +0800">
-    <title lang="zh">WORLD AT WAR (RPT)</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228223000 +0800" stop="20261228230000 +0800">
+    <title lang="zh">Star Rated - Hot Male Olympians - EP20</title>
+    <desc lang="zh">Your favourite sports stars observed away from the ground in 'Star Rated'!</desc>
   </programme>
-  <programme channel="501126" start="20261221223000 +0800" stop="20261221230000 +0800">
-    <title lang="zh">RACE TO POWER</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228230000 +0800" stop="20261228233000 +0800">
+    <title lang="zh">Chill - The Barrel - EP9</title>
+    <desc lang="zh">We look at the skills required and the chills provided by the wave queen of all waves, the powerful Barrel. The Longboard Pro Circuit in China is our next destination, where we meet Kassia Meador and Darcy Liu.</desc>
   </programme>
-  <programme channel="501126" start="20261221230000 +0800" stop="20261221233000 +0800">
-    <title lang="zh">RACE TO POWER</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261228233000 +0800" stop="20261229000000 +0800">
+    <title lang="zh">Only Live Once - FISE BMX - EP15</title>
+    <desc lang="zh">Two of the best female BMX riders in the world give us an insight into their sport and tell us about their Olympic memories. We go to the south of France to witness the arrival of the FISE world series in Montpellier.</desc>
   </programme>
-  <programme channel="501126" start="20261221233000 +0800" stop="20261222000000 +0800">
-    <title lang="zh">GRAVITAS</title>
-    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  <programme channel="492896" start="20261229000000 +0800" stop="20261230000000 +0800">
+    <title lang="zh">The Short List - Top 10 Money Makers - EP13</title>
+    <desc lang="zh">Report on the 10 best moneymakers.</desc>
   </programme>
   <programme channel="501126" start="20261222000000 +0800" stop="20261222003000 +0800">
     <title lang="zh">GRAVITAS</title>
@@ -130975,7 +130880,199 @@
     <title lang="zh">RACE TO POWER</title>
     <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
   </programme>
-  <programme channel="501126" start="20261223230000 +0800" stop="20261224000000 +0800">
+  <programme channel="501126" start="20261223230000 +0800" stop="20261223233000 +0800">
+    <title lang="zh">RACE TO POWER</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261223233000 +0800" stop="20261224000000 +0800">
+    <title lang="zh">GRAVITAS</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224000000 +0800" stop="20261224003000 +0800">
+    <title lang="zh">GRAVITAS</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224003000 +0800" stop="20261224010000 +0800">
+    <title lang="zh">WION PULSE</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224010000 +0800" stop="20261224013000 +0800">
+    <title lang="zh">WION FINEPRINT</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224013000 +0800" stop="20261224020000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224020000 +0800" stop="20261224023000 +0800">
+    <title lang="zh">WION PULSE</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224023000 +0800" stop="20261224030000 +0800">
+    <title lang="zh">GRAVITAS (RPT)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224030000 +0800" stop="20261224033000 +0800">
+    <title lang="zh">GRAVITAS (RPT)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224033000 +0800" stop="20261224040000 +0800">
+    <title lang="zh">TOP STORIES (Rpt)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224040000 +0800" stop="20261224043000 +0800">
+    <title lang="zh">WION PULSE</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224043000 +0800" stop="20261224050000 +0800">
+    <title lang="zh">WION WIDEANGLE</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224050000 +0800" stop="20261224053000 +0800">
+    <title lang="zh">WION DISPATCH (Rpt)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224053000 +0800" stop="20261224060000 +0800">
+    <title lang="zh">TOP STORIES (Rpt)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224060000 +0800" stop="20261224063000 +0800">
+    <title lang="zh">GRAVITAS (RPT)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224063000 +0800" stop="20261224070000 +0800">
+    <title lang="zh">GRAVITAS (RPT)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224070000 +0800" stop="20261224073000 +0800">
+    <title lang="zh">WION DEFENCE PULSE</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224073000 +0800" stop="20261224080000 +0800">
+    <title lang="zh">WION FINEPRINT</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224080000 +0800" stop="20261224083000 +0800">
+    <title lang="zh">TOP STORIES (Rpt)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224083000 +0800" stop="20261224090000 +0800">
+    <title lang="zh">RACE TO POWER</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224090000 +0800" stop="20261224093000 +0800">
+    <title lang="zh">RACE TO POWER</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224093000 +0800" stop="20261224100000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224100000 +0800" stop="20261224103000 +0800">
+    <title lang="zh">WORLD DNA</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224103000 +0800" stop="20261224110000 +0800">
+    <title lang="zh">WOLRD DNA</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224110000 +0800" stop="20261224113000 +0800">
+    <title lang="zh">SPEED NEWS</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224113000 +0800" stop="20261224120000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224120000 +0800" stop="20261224123000 +0800">
+    <title lang="zh">WORLD BUSINESS WATCH</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224123000 +0800" stop="20261224130000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224130000 +0800" stop="20261224133000 +0800">
+    <title lang="zh">WION WIDEANGLE (RPT)</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224133000 +0800" stop="20261224140000 +0800">
+    <title lang="zh">NEWSPOINT</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224140000 +0800" stop="20261224143000 +0800">
+    <title lang="zh">WION SPEED NEWS</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224143000 +0800" stop="20261224150000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224150000 +0800" stop="20261224153000 +0800">
+    <title lang="zh">WION CLIMATE TRACKER</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224153000 +0800" stop="20261224160000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224160000 +0800" stop="20261224163000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224163000 +0800" stop="20261224170000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224170000 +0800" stop="20261224173000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224173000 +0800" stop="20261224180000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224180000 +0800" stop="20261224183000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224183000 +0800" stop="20261224190000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224190000 +0800" stop="20261224193000 +0800">
+    <title lang="zh">SOUTH INDIA</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224193000 +0800" stop="20261224200000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224200000 +0800" stop="20261224203000 +0800">
+    <title lang="zh">TOP STORIES</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224203000 +0800" stop="20261224210000 +0800">
+    <title lang="zh">WION DISPATCH</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224210000 +0800" stop="20261224213000 +0800">
+    <title lang="zh">WION WORLD OF SPORT</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224213000 +0800" stop="20261224220000 +0800">
+    <title lang="zh">WION DEFENCE PULSE</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224220000 +0800" stop="20261224223000 +0800">
+    <title lang="zh">INSIDE SOUTH ASIA</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224223000 +0800" stop="20261224230000 +0800">
+    <title lang="zh">RACE TO POWER</title>
+    <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+  </programme>
+  <programme channel="501126" start="20261224230000 +0800" stop="20261225000000 +0800">
     <title lang="zh">RACE TO POWER</title>
     <desc lang="zh">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
   </programme>
@@ -152878,6 +152975,278 @@
     <title lang="zh">HBL高中籃球 男子複賽重播</title>
     <desc lang="zh"> </desc>
   </programme>
+  <programme channel="ViuTV" start="20261222030000 +0800" stop="20261222040000 +0800">
+    <title lang="zh">離婚解決組第10集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222040000 +0800" stop="20261222042500 +0800">
+    <title lang="zh">晚吹-怨女俱樂部第85集-死神來了但我冇跟佢走</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222042500 +0800" stop="20261222043000 +0800">
+    <title lang="zh">3分鐘熱度第1520集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222043000 +0800" stop="20261222050000 +0800">
+    <title lang="zh">FWD富衛保險呈獻:CHILLCLUB推介第1704集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222050000 +0800" stop="20261222060000 +0800">
+    <title lang="zh">臨江仙第5集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222060000 +0800" stop="20261222090000 +0800">
+    <title lang="zh">早晨新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222090000 +0800" stop="20261222093000 +0800">
+    <title lang="zh">設計新態度第77集-皮革(II)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222093000 +0800" stop="20261222110000 +0800">
+    <title lang="zh">交易時段</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222110000 +0800" stop="20261222113000 +0800">
+    <title lang="zh">中國海油呈獻:智富通第650集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222113000 +0800" stop="20261222120000 +0800">
+    <title lang="zh">Amanda遊日取食經第14集-古著購物勝地</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222120000 +0800" stop="20261222123000 +0800">
+    <title lang="zh">午間新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222123000 +0800" stop="20261222125500 +0800">
+    <title lang="zh">FWD富衛保險呈獻:CHILLCLUB推介第1705集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222125500 +0800" stop="20261222130000 +0800">
+    <title lang="zh">3分鐘熱度第1520集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222130000 +0800" stop="20261222133000 +0800">
+    <title lang="zh">文藝誌第90集-藝術家(II)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222133000 +0800" stop="20261222140000 +0800">
+    <title lang="zh">1010呈獻:730玩返轉第368集-熱田區最古老神社與人氣燒肉店｜東京另類蛋料理</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222140000 +0800" stop="20261222150000 +0800">
+    <title lang="zh">重組家庭第13集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222150000 +0800" stop="20261222160000 +0800">
+    <title lang="zh">交易時段</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222160000 +0800" stop="20261222163000 +0800">
+    <title lang="zh">捉捉迷你寶第24集-圖書館亂象/冷卻的友情</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222163000 +0800" stop="20261222170000 +0800">
+    <title lang="zh">城市小英雄第2集-由可憐蟲變成英雄/退後一步</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222170000 +0800" stop="20261222173000 +0800">
+    <title lang="zh">熊熊幫幫團4第7集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222173000 +0800" stop="20261222180000 +0800">
+    <title lang="zh">一週睇樓團第310集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222180000 +0800" stop="20261222183000 +0800">
+    <title lang="zh">6點新聞報道(手語新聞)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222183000 +0800" stop="20261222190000 +0800">
+    <title lang="zh">拜託老鷹5兄弟!第28集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222190000 +0800" stop="20261222193000 +0800">
+    <title lang="zh">7點新聞報道</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222193000 +0800" stop="20261222200000 +0800">
+    <title lang="zh">1010呈獻:730玩返轉第369集-首爾知名大廚美味佳餚｜日本飲奶都要講究</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222200000 +0800" stop="20261222203000 +0800">
+    <title lang="zh">煮題研習社第58集-30分鐘快煮模式－冬菇鮑魚桑拿雞、蟹黃瑤柱釀花菇</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222203000 +0800" stop="20261222213000 +0800">
+    <title lang="zh">離婚解決組第11集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222213000 +0800" stop="20261222223000 +0800">
+    <title lang="zh">UA亞洲聯合財務呈獻:悠長假期第6集-病假</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222223000 +0800" stop="20261222230000 +0800">
+    <title lang="zh">高質旅行再包膠第7集-菲律賓：海陸空奇趣冒險</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222230000 +0800" stop="20261222233000 +0800">
+    <title lang="zh">晚吹-男人亂講嘢第62集-父如長兄</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222233000 +0800" stop="20261222233500 +0800">
+    <title lang="zh">3分鐘熱度第1521集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261222233500 +0800" stop="20261223003000 +0800">
+    <title lang="zh">許我耀眼第25集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223003000 +0800" stop="20261223010000 +0800">
+    <title lang="zh">Auntie妳好東南亞玩番轉第3集-向老虎乸挑機</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223010000 +0800" stop="20261223013000 +0800">
+    <title lang="zh">FWD富衛保險呈獻:CHILLCLUB推介第1705集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223013000 +0800" stop="20261223023000 +0800">
+    <title lang="zh">閃亮的西瓜第14集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223023000 +0800" stop="20261223030000 +0800">
+    <title lang="zh">深宵新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223030000 +0800" stop="20261223040000 +0800">
+    <title lang="zh">離婚解決組第11集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223040000 +0800" stop="20261223042500 +0800">
+    <title lang="zh">晚吹-男人亂講嘢第62集-父如長兄</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223042500 +0800" stop="20261223043000 +0800">
+    <title lang="zh">3分鐘熱度第1521集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223043000 +0800" stop="20261223050000 +0800">
+    <title lang="zh">FWD富衛保險呈獻:CHILLCLUB推介第1705集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223050000 +0800" stop="20261223060000 +0800">
+    <title lang="zh">臨江仙第6集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223060000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">早晨新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223090000 +0800" stop="20261223093000 +0800">
+    <title lang="zh">環保發現號第87集-學校(IV)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223093000 +0800" stop="20261223110000 +0800">
+    <title lang="zh">交易時段</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223110000 +0800" stop="20261223113000 +0800">
+    <title lang="zh">中國海油呈獻:智富通第651集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223113000 +0800" stop="20261223120000 +0800">
+    <title lang="zh">Amanda遊日取食經第15集-治癒盛宴</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223120000 +0800" stop="20261223123000 +0800">
+    <title lang="zh">午間新聞</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223123000 +0800" stop="20261223125500 +0800">
+    <title lang="zh">FWD富衛保險呈獻:CHILLCLUB推介第1706集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223125500 +0800" stop="20261223130000 +0800">
+    <title lang="zh">3分鐘熱度第1521集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223130000 +0800" stop="20261223133000 +0800">
+    <title lang="zh">給香港的情書貳第23集-二胡演奏師-陸朗文Longman</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223133000 +0800" stop="20261223140000 +0800">
+    <title lang="zh">1010呈獻:730玩返轉第369集-首爾知名大廚美味佳餚｜日本飲奶都要講究</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223140000 +0800" stop="20261223150000 +0800">
+    <title lang="zh">重組家庭第14集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223150000 +0800" stop="20261223160000 +0800">
+    <title lang="zh">交易時段</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223160000 +0800" stop="20261223163000 +0800">
+    <title lang="zh">捉捉迷你寶第25集-一觸即電/大海來的迷你寶</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223163000 +0800" stop="20261223170000 +0800">
+    <title lang="zh">城市小英雄第3集-奇雅的百家宴/音樂大混音</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223170000 +0800" stop="20261223173000 +0800">
+    <title lang="zh">熊熊幫幫團4第8集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223173000 +0800" stop="20261223180000 +0800">
+    <title lang="zh">雙線運動人生第72集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223180000 +0800" stop="20261223183000 +0800">
+    <title lang="zh">6點新聞報道(手語新聞)</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223183000 +0800" stop="20261223190000 +0800">
+    <title lang="zh">拜託老鷹5兄弟!第29集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223190000 +0800" stop="20261223193000 +0800">
+    <title lang="zh">7點新聞報道</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223193000 +0800" stop="20261223200000 +0800">
+    <title lang="zh">1010呈獻:730玩返轉第370集-百年老街文藝漫步｜全日本最正明太子料理</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223200000 +0800" stop="20261223203000 +0800">
+    <title lang="zh">煮題研習社第59集-30分鐘快煮模式－日式薯仔沙律、煎牛扒配黑椒忌廉汁</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223203000 +0800" stop="20261223213000 +0800">
+    <title lang="zh">離婚解決組第12集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223213000 +0800" stop="20261223223000 +0800">
+    <title lang="zh">UA亞洲聯合財務呈獻:悠長假期第7集-暑假</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223223000 +0800" stop="20261223230000 +0800">
+    <title lang="zh">高質旅行再包膠第8集-菲律賓：在鬧市找回鬆弛感</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223230000 +0800" stop="20261223233000 +0800">
+    <title lang="zh">晚吹-空肚講宵夜第354集-豬</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223233000 +0800" stop="20261223233500 +0800">
+    <title lang="zh">3分鐘熱度第1522集</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="ViuTV" start="20261223233500 +0800" stop="20261223235900 +0800">
+    <title lang="zh">許我耀眼第26集</title>
+    <desc lang="zh"> </desc>
+  </programme>
   <programme channel="东南卫视" start="20261222005700 +0800" stop="20261222014200 +0800">
     <title lang="zh">中国正在说</title>
   </programme>
@@ -157455,6 +157824,498 @@
   <programme channel="日本-MBS新闻" start="20261228231500 +0800" stop="20261229004500 +0800">
     <title lang="zh">かまいたちの知らんけどお正月SP🈞🈑仲良し同期で倉敷旅行◆2027新春1/2(土)深夜放送</title>
   </programme>
+  <programme channel="民視旅遊台" start="20261221001200 +0800" stop="20261221003400 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221003400 +0800" stop="20261221005600 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221005600 +0800" stop="20261221014200 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221014200 +0800" stop="20261221022900 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221022900 +0800" stop="20261221031500 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221031500 +0800" stop="20261221033700 +0800">
+    <title lang="zh">美鳳有約-第5369集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221033700 +0800" stop="20261221035900 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221035900 +0800" stop="20261221042000 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221042000 +0800" stop="20261221050700 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221050700 +0800" stop="20261221055400 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221055400 +0800" stop="20261221064000 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221064000 +0800" stop="20261221070200 +0800">
+    <title lang="zh">美鳳有約-第5369集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221070200 +0800" stop="20261221072300 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221072300 +0800" stop="20261221074500 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221074500 +0800" stop="20261221083100 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221083100 +0800" stop="20261221091900 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221091900 +0800" stop="20261221100400 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221100400 +0800" stop="20261221102600 +0800">
+    <title lang="zh">美鳳有約-第5369集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221102600 +0800" stop="20261221104800 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221104800 +0800" stop="20261221111000 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221111000 +0800" stop="20261221115600 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221115600 +0800" stop="20261221124300 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221124300 +0800" stop="20261221132900 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221132900 +0800" stop="20261221135100 +0800">
+    <title lang="zh">美鳳有約-第5369集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221135100 +0800" stop="20261221141300 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221141300 +0800" stop="20261221143400 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221143400 +0800" stop="20261221152100 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221152100 +0800" stop="20261221160800 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221160800 +0800" stop="20261221165400 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221165400 +0800" stop="20261221171600 +0800">
+    <title lang="zh">美鳳有約-第5369集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221171600 +0800" stop="20261221173700 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221173700 +0800" stop="20261221175900 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221175900 +0800" stop="20261221184500 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221184500 +0800" stop="20261221193300 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221193300 +0800" stop="20261221201800 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221201800 +0800" stop="20261221204000 +0800">
+    <title lang="zh">美鳳有約-第5369集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221204000 +0800" stop="20261221210200 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221210200 +0800" stop="20261221212400 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221212400 +0800" stop="20261221221000 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221221000 +0800" stop="20261221225700 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221225700 +0800" stop="20261221234300 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261221234300 +0800" stop="20261222000500 +0800">
+    <title lang="zh">美鳳有約-第5369集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222000500 +0800" stop="20261222005200 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222005200 +0800" stop="20261222013800 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222013800 +0800" stop="20261222022200 +0800">
+    <title lang="zh">GOGOTaiwan-第666集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222022200 +0800" stop="20261222024400 +0800">
+    <title lang="zh">美鳳有約-第5366集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222024400 +0800" stop="20261222030600 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222030600 +0800" stop="20261222035100 +0800">
+    <title lang="zh">GOGOTaiwan-第667集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222035100 +0800" stop="20261222043900 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222043900 +0800" stop="20261222052400 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222052400 +0800" stop="20261222060800 +0800">
+    <title lang="zh">GOGOTaiwan-第666集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222060800 +0800" stop="20261222063000 +0800">
+    <title lang="zh">美鳳有約-第5366集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222063000 +0800" stop="20261222065200 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222065200 +0800" stop="20261222073800 +0800">
+    <title lang="zh">GOGOTaiwan-第667集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222073800 +0800" stop="20261222082500 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222082500 +0800" stop="20261222091100 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222091100 +0800" stop="20261222095500 +0800">
+    <title lang="zh">GOGOTaiwan-第666集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222095500 +0800" stop="20261222101700 +0800">
+    <title lang="zh">美鳳有約-第5366集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222101700 +0800" stop="20261222103900 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222103900 +0800" stop="20261222112400 +0800">
+    <title lang="zh">GOGOTaiwan-第667集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222112400 +0800" stop="20261222121200 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222121200 +0800" stop="20261222125700 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222125700 +0800" stop="20261222134100 +0800">
+    <title lang="zh">GOGOTaiwan-第666集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222134100 +0800" stop="20261222140300 +0800">
+    <title lang="zh">美鳳有約-第5366集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222140300 +0800" stop="20261222142500 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222142500 +0800" stop="20261222151100 +0800">
+    <title lang="zh">GOGOTaiwan-第667集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222151100 +0800" stop="20261222155800 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222155800 +0800" stop="20261222164400 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222164400 +0800" stop="20261222172800 +0800">
+    <title lang="zh">GOGOTaiwan-第666集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222172800 +0800" stop="20261222175000 +0800">
+    <title lang="zh">美鳳有約-第5366集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222175000 +0800" stop="20261222181200 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222181200 +0800" stop="20261222185700 +0800">
+    <title lang="zh">GOGOTaiwan-第667集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222185700 +0800" stop="20261222194500 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222194500 +0800" stop="20261222203000 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222203000 +0800" stop="20261222211400 +0800">
+    <title lang="zh">GOGOTaiwan-第666集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222211400 +0800" stop="20261222213600 +0800">
+    <title lang="zh">美鳳有約-第5366集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222213600 +0800" stop="20261222215800 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222215800 +0800" stop="20261222224400 +0800">
+    <title lang="zh">GOGOTaiwan-第667集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222224400 +0800" stop="20261222233100 +0800">
+    <title lang="zh">哈旅遊-第43集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261222233100 +0800" stop="20261223001700 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223001700 +0800" stop="20261223010300 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223010300 +0800" stop="20261223012500 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223012500 +0800" stop="20261223021000 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223021000 +0800" stop="20261223023200 +0800">
+    <title lang="zh">美鳳有約-第5372集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223023200 +0800" stop="20261223031800 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223031800 +0800" stop="20261223033900 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223033900 +0800" stop="20261223042600 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223042600 +0800" stop="20261223044700 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223044700 +0800" stop="20261223053300 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223053300 +0800" stop="20261223055500 +0800">
+    <title lang="zh">美鳳有約-第5372集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223055500 +0800" stop="20261223064000 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223064000 +0800" stop="20261223070200 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223070200 +0800" stop="20261223074800 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223074800 +0800" stop="20261223081000 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223081000 +0800" stop="20261223085600 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223085600 +0800" stop="20261223091800 +0800">
+    <title lang="zh">美鳳有約-第5372集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223091800 +0800" stop="20261223100300 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223100300 +0800" stop="20261223102500 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223102500 +0800" stop="20261223111100 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223111100 +0800" stop="20261223113300 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223113300 +0800" stop="20261223121800 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223121800 +0800" stop="20261223124000 +0800">
+    <title lang="zh">美鳳有約-第5372集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223124000 +0800" stop="20261223132600 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223132600 +0800" stop="20261223134700 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223134700 +0800" stop="20261223143400 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223143400 +0800" stop="20261223145500 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223145500 +0800" stop="20261223154100 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223154100 +0800" stop="20261223160300 +0800">
+    <title lang="zh">美鳳有約-第5372集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223160300 +0800" stop="20261223164800 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223164800 +0800" stop="20261223171000 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223171000 +0800" stop="20261223175600 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223175600 +0800" stop="20261223181800 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223181800 +0800" stop="20261223190400 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223190400 +0800" stop="20261223192600 +0800">
+    <title lang="zh">美鳳有約-第5372集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223192600 +0800" stop="20261223201100 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223201100 +0800" stop="20261223203300 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223203300 +0800" stop="20261223211900 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223211900 +0800" stop="20261223214100 +0800">
+    <title lang="zh">美鳳有約-第5370集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223214100 +0800" stop="20261223222600 +0800">
+    <title lang="zh">哈旅遊-第42集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223222600 +0800" stop="20261223224800 +0800">
+    <title lang="zh">美鳳有約-第5372集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223224800 +0800" stop="20261223233400 +0800">
+    <title lang="zh">GOGOTaiwan-第665集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223233400 +0800" stop="20261223235500 +0800">
+    <title lang="zh">美鳳有約-第5367集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="民視旅遊台" start="20261223235500 +0800" stop="20261224004200 +0800">
+    <title lang="zh">哈旅遊-第13集【普】</title>
+    <desc lang="zh"> </desc>
+  </programme>
   <programme channel="求索纪录" start="20261222000000 +0800" stop="20261222000500 +0800">
     <title lang="zh">5分钟宣传包</title>
   </programme>
@@ -161930,44 +162791,47 @@
   <programme channel="爱尔达日韩台" start="20261228230000 +0800" stop="20261228235959 +0800">
     <title lang="zh">玉簟秋(第4集) (普)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222000000 +0800" stop="20261222003200 +0800">
-    <title lang="zh">晚间剧场:猎鹰1949-37</title>
+  <programme channel="甘肃卫视" start="20261222000100 +0800" stop="20261222002100 +0800">
+    <title lang="zh">生活服务</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222003200 +0800" stop="20261222010700 +0800">
-    <title lang="zh">纪录30分</title>
+  <programme channel="甘肃卫视" start="20261222002100 +0800" stop="20261222005200 +0800">
+    <title lang="zh">猎鹰1949(37)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222010700 +0800" stop="20261222014100 +0800">
-    <title lang="zh">午夜剧场:正者无敌14</title>
+  <programme channel="甘肃卫视" start="20261222005200 +0800" stop="20261222012400 +0800">
+    <title lang="zh">纪录30分:三星堆古老的城市(1)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222014100 +0800" stop="20261222021700 +0800">
-    <title lang="zh">午夜剧场:正者无敌15</title>
+  <programme channel="甘肃卫视" start="20261222012400 +0800" stop="20261222015700 +0800">
+    <title lang="zh">正者无敌(14)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222021700 +0800" stop="20261222024700 +0800">
-    <title lang="zh">午夜剧场:正者无敌16</title>
+  <programme channel="甘肃卫视" start="20261222015700 +0800" stop="20261222023000 +0800">
+    <title lang="zh">正者无敌(15)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222024700 +0800" stop="20261222025700 +0800">
-    <title lang="zh">劳模纪录工程</title>
+  <programme channel="甘肃卫视" start="20261222023000 +0800" stop="20261222030400 +0800">
+    <title lang="zh">正者无敌(16)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222025700 +0800" stop="20261222033200 +0800">
-    <title lang="zh">午夜剧场:正者无敌17</title>
+  <programme channel="甘肃卫视" start="20261222030400 +0800" stop="20261222031400 +0800">
+    <title lang="zh">劳模纪录工程:流云</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222033200 +0800" stop="20261222040700 +0800">
-    <title lang="zh">午夜剧场:正者无敌18</title>
+  <programme channel="甘肃卫视" start="20261222031400 +0800" stop="20261222034700 +0800">
+    <title lang="zh">正者无敌(17)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222040700 +0800" stop="20261222044100 +0800">
-    <title lang="zh">午夜剧场:正者无敌19</title>
+  <programme channel="甘肃卫视" start="20261222034700 +0800" stop="20261222042000 +0800">
+    <title lang="zh">正者无敌(18)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222044100 +0800" stop="20261222050400 +0800">
+  <programme channel="甘肃卫视" start="20261222042000 +0800" stop="20261222044600 +0800">
     <title lang="zh">新闻晚高峰</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222050400 +0800" stop="20261222053900 +0800">
-    <title lang="zh">纪录30分</title>
+  <programme channel="甘肃卫视" start="20261222044600 +0800" stop="20261222051900 +0800">
+    <title lang="zh">纪录30分:定风波(3)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222053900 +0800" stop="20261222060900 +0800">
-    <title lang="zh">晚间剧场:猎鹰1949-38</title>
+  <programme channel="甘肃卫视" start="20261222051900 +0800" stop="20261222055200 +0800">
+    <title lang="zh">猎鹰1949(38)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222060900 +0800" stop="20261222064500 +0800">
-    <title lang="zh">晚间剧场:猎鹰1949-39</title>
+  <programme channel="甘肃卫视" start="20261222055200 +0800" stop="20261222062200 +0800">
+    <title lang="zh">猎鹰1949(39)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222062200 +0800" stop="20261222064500 +0800">
+    <title lang="zh">生活服务</title>
   </programme>
   <programme channel="甘肃卫视" start="20261222064500 +0800" stop="20261222070000 +0800">
     <title lang="zh">今日聚焦</title>
@@ -161978,97 +162842,121 @@
   <programme channel="甘肃卫视" start="20261222070100 +0800" stop="20261222072500 +0800">
     <title lang="zh">甘肃新闻</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222072500 +0800" stop="20261222075500 +0800">
+  <programme channel="甘肃卫视" start="20261222072500 +0800" stop="20261222075100 +0800">
     <title lang="zh">法治伴你行</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222075500 +0800" stop="20261222082500 +0800">
-    <title lang="zh">纪录30分</title>
+  <programme channel="甘肃卫视" start="20261222075100 +0800" stop="20261222075700 +0800">
+    <title lang="zh">国宝时刻(6)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222082500 +0800" stop="20261222090400 +0800">
-    <title lang="zh">雄关剧场</title>
+  <programme channel="甘肃卫视" start="20261222075700 +0800" stop="20261222082700 +0800">
+    <title lang="zh">飞虎神鹰(1)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222090400 +0800" stop="20261222101200 +0800">
-    <title lang="zh">雄关剧场</title>
+  <programme channel="甘肃卫视" start="20261222082700 +0800" stop="20261222090500 +0800">
+    <title lang="zh">生活服务</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222101200 +0800" stop="20261222112400 +0800">
-    <title lang="zh">雄关剧场</title>
+  <programme channel="甘肃卫视" start="20261222090500 +0800" stop="20261222093500 +0800">
+    <title lang="zh">飞虎神鹰(2)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222112400 +0800" stop="20261222115700 +0800">
-    <title lang="zh">丝路大讲堂</title>
+  <programme channel="甘肃卫视" start="20261222093500 +0800" stop="20261222100000 +0800">
+    <title lang="zh">生活服务</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222115700 +0800" stop="20261222123000 +0800">
-    <title lang="zh">纪录30分</title>
+  <programme channel="甘肃卫视" start="20261222100000 +0800" stop="20261222101600 +0800">
+    <title lang="zh">众志成城抗震救灾特别报道</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222123000 +0800" stop="20261222125100 +0800">
-    <title lang="zh">午间20分</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222125100 +0800" stop="20261222130000 +0800">
-    <title lang="zh">劳模纪录工程</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222130000 +0800" stop="20261222130500 +0800">
-    <title lang="zh">天气预报</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222130500 +0800" stop="20261222133000 +0800">
-    <title lang="zh">乡村新事记</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222133000 +0800" stop="20261222135500 +0800">
-    <title lang="zh">法治伴你行</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222135500 +0800" stop="20261222143100 +0800">
-    <title lang="zh">雄关剧场</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222143100 +0800" stop="20261222150500 +0800">
-    <title lang="zh">花雨剧场:大漠枪神42</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222150500 +0800" stop="20261222154100 +0800">
-    <title lang="zh">花雨剧场:大漠枪神43</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222154100 +0800" stop="20261222161600 +0800">
-    <title lang="zh">花雨剧场:大漠枪神44</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222161600 +0800" stop="20261222165500 +0800">
-    <title lang="zh">花雨剧场:大漠枪神45</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222165500 +0800" stop="20261222173500 +0800">
-    <title lang="zh">丝路大讲堂</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222173500 +0800" stop="20261222174200 +0800">
-    <title lang="zh">动画片:乌龙院笑传</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222174200 +0800" stop="20261222181000 +0800">
-    <title lang="zh">动画片:海底小纵队在中国·中国之旅</title>
-  </programme>
-  <programme channel="甘肃卫视" start="20261222181000 +0800" stop="20261222182200 +0800">
+  <programme channel="甘肃卫视" start="20261222101600 +0800" stop="20261222103000 +0800">
     <title lang="zh">今日聚焦</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222182200 +0800" stop="20261222183000 +0800">
-    <title lang="zh">飞越甘肃-探水</title>
+  <programme channel="甘肃卫视" start="20261222103000 +0800" stop="20261222110400 +0800">
+    <title lang="zh">甘肃新闻</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222110400 +0800" stop="20261222113400 +0800">
+    <title lang="zh">飞虎神鹰(3)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222113400 +0800" stop="20261222120000 +0800">
+    <title lang="zh">生活服务</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222120000 +0800" stop="20261222122500 +0800">
+    <title lang="zh">午间20分</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222122500 +0800" stop="20261222123300 +0800">
+    <title lang="zh">劳模纪录工程:流云</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222123300 +0800" stop="20261222124100 +0800">
+    <title lang="zh">红色经典咏流传(49)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222124100 +0800" stop="20261222124500 +0800">
+    <title lang="zh">午间天气预报</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222124500 +0800" stop="20261222125700 +0800">
+    <title lang="zh">国宝时刻(6)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222125700 +0800" stop="20261222132700 +0800">
+    <title lang="zh">飞虎神鹰(4)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222132700 +0800" stop="20261222133800 +0800">
+    <title lang="zh">生活服务</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222133800 +0800" stop="20261222140800 +0800">
+    <title lang="zh">飞虎神鹰(5)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222140800 +0800" stop="20261222143500 +0800">
+    <title lang="zh">生活服务</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222143500 +0800" stop="20261222150500 +0800">
+    <title lang="zh">飞虎神鹰(6)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222150500 +0800" stop="20261222153000 +0800">
+    <title lang="zh">生活服务</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222153000 +0800" stop="20261222155000 +0800">
+    <title lang="zh">午间20分</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222155000 +0800" stop="20261222161800 +0800">
+    <title lang="zh">飞虎神鹰(7)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222161800 +0800" stop="20261222164300 +0800">
+    <title lang="zh">生活服务</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222164300 +0800" stop="20261222171100 +0800">
+    <title lang="zh">飞虎神鹰(8)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222171100 +0800" stop="20261222173500 +0800">
+    <title lang="zh">生活服务</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222173500 +0800" stop="20261222181000 +0800">
+    <title lang="zh">乌龙院笑传(46)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222181000 +0800" stop="20261222183000 +0800">
+    <title lang="zh">今日聚焦</title>
   </programme>
   <programme channel="甘肃卫视" start="20261222183000 +0800" stop="20261222185600 +0800">
     <title lang="zh">甘肃新闻</title>
   </programme>
   <programme channel="甘肃卫视" start="20261222185600 +0800" stop="20261222190000 +0800">
-    <title lang="zh">天气预报</title>
+    <title lang="zh">晚间天气预报</title>
   </programme>
   <programme channel="甘肃卫视" start="20261222190000 +0800" stop="20261222193200 +0800">
     <title lang="zh">转播中央台新闻联播</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222193200 +0800" stop="20261222202000 +0800">
-    <title lang="zh">飞天剧场</title>
+  <programme channel="甘肃卫视" start="20261222193200 +0800" stop="20261222193900 +0800">
+    <title lang="zh">文明中国(1)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222202000 +0800" stop="20261222210900 +0800">
-    <title lang="zh">飞天剧场</title>
+  <programme channel="甘肃卫视" start="20261222193900 +0800" stop="20261222203000 +0800">
+    <title lang="zh">归队(1)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222210900 +0800" stop="20261222211500 +0800">
-    <title lang="zh">红色经典咏流传</title>
+  <programme channel="甘肃卫视" start="20261222203000 +0800" stop="20261222210300 +0800">
+    <title lang="zh">三军大会师(1):铁流</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222211500 +0800" stop="20261222213000 +0800">
-    <title lang="zh">劳模纪录工程</title>
+  <programme channel="甘肃卫视" start="20261222210300 +0800" stop="20261222211600 +0800">
+    <title lang="zh">今日聚焦</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222213000 +0800" stop="20261222213500 +0800">
-    <title lang="zh">国宝时刻第二季</title>
+  <programme channel="甘肃卫视" start="20261222211600 +0800" stop="20261222212300 +0800">
+    <title lang="zh">劳模纪录工程:张鹏举</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222213500 +0800" stop="20261222220000 +0800">
+  <programme channel="甘肃卫视" start="20261222212300 +0800" stop="20261222213100 +0800">
+    <title lang="zh">国宝时刻</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222213100 +0800" stop="20261222220000 +0800">
     <title lang="zh">法治伴你行</title>
   </programme>
   <programme channel="甘肃卫视" start="20261222220000 +0800" stop="20261222222000 +0800">
@@ -162077,14 +162965,23 @@
   <programme channel="甘肃卫视" start="20261222222000 +0800" stop="20261222223000 +0800">
     <title lang="zh">瞰新区</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222223000 +0800" stop="20261222230000 +0800">
+  <programme channel="甘肃卫视" start="20261222223000 +0800" stop="20261222225500 +0800">
     <title lang="zh">甘肃新闻</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222230000 +0800" stop="20261222233000 +0800">
-    <title lang="zh">纪录30分</title>
+  <programme channel="甘肃卫视" start="20261222225500 +0800" stop="20261222232500 +0800">
+    <title lang="zh">纪录30分:定风波(4)</title>
   </programme>
-  <programme channel="甘肃卫视" start="20261222233000 +0800" stop="20261222235900 +0800">
-    <title lang="zh">晚间剧场</title>
+  <programme channel="甘肃卫视" start="20261222232500 +0800" stop="20261222233100 +0800">
+    <title lang="zh">国宝时刻</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222233100 +0800" stop="20261222233700 +0800">
+    <title lang="zh">文明中国(1)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222233700 +0800" stop="20261222120000 +0800">
+    <title lang="zh">猎鹰1949(40)</title>
+  </programme>
+  <programme channel="甘肃卫视" start="20261222233700 +0800" stop="20261222235900 +0800">
+    <title lang="zh">猎鹰1949(40)</title>
   </programme>
   <programme channel="石家庄新闻综合" start="20261222052000 +0800" stop="20261222060000 +0800">
     <title lang="zh">嘻哈客栈</title>
@@ -163191,6 +164088,186 @@
   <programme channel="空中英语教室" start="20261223234100 +0800" stop="20261223235959 +0800">
     <title lang="zh">空中英語教室-1223【普】</title>
     <desc lang="zh"> </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221060000 +0800" stop="20261221073000 +0800">
+    <title lang="zh">無極限之危情速遞普</title>
+    <desc lang="zh">快遞公司的陽光男孩吳極限憑一身極限單車絕技每次都能漂亮的完成快遞任務一次老闆派吳極限遞送一份VIP急件,途中路遇以富家女小安和風行子為首的一群極限運動少年在街頭表演,吳極限借機大秀車技,不料得罪了小安 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221073000 +0800" stop="20261221090500 +0800">
+    <title lang="zh">極速殭屍粵普</title>
+    <desc lang="zh">茅山術士茅龍苦練登神秘笈,欲成為長生不老天魔,得知大弟子佑土的妻子為六陰女,便欲將其生祭,吸其鮮血,佑土為保妻子飄紅性命,與師弟合力對抗師父,結果成功將他鎮封,多年後,茅龍愛徒無界為追尋六陰女下落 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221090500 +0800" stop="20261221103500 +0800">
+    <title lang="zh">龍虎新風雲粵普</title>
+    <desc lang="zh">劉青雲在警校成績卓越,被上司委以重任,滲入頭號械劫通緝犯葉繼歡黨羽,伺機將葉等人繩之於法經過三年的邊緣人生活,劉終於獲得機會與葉繼歡合作作案,可惜警方配合失誤,引致無辜市民死傷,警界為了聲譽,暗中毀滅劉之臥底身份,並將他列為通緝犯 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221103500 +0800" stop="20261221121500 +0800">
+    <title lang="zh">新紮師妹 3粵普</title>
+    <desc lang="zh">活潑開朗少女範樹娃在一次機緣巧合下救了鍾sir,劍雄等人,鍾sir利誘她加入警隊,眾人調回學堂幫助她順利畢業型男國際刑警伊豆來港評核鍾Sir一team人的工作表現,範樹娃對伊豆春心蕩漾,伊豆拉攏範樹娃幫他拍下一team人的偷懶證據 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221121500 +0800" stop="20261221140000 +0800">
+    <title lang="zh">阿郎的故事粵</title>
+    <desc lang="zh">浪子阿郎(周潤發 飾)是一個出色的電單車賽車手富家出身的女友波波(張艾嘉 飾)對他一往情深,無視他的缺點,不顧母親的反對,和他相戀同居,繼而未婚懷孕然而,放蕩不羈的阿郎依然故我,在波波懷孕時,還出軌跟另一個女子親熱,波波發現後憤然離開阿郎,阿郎一怒之下毆打身懷六甲的波波,波波更摔下樓梯險些兒流產nn波波臨盆之際,阿郎依然去參加非法賽車,結果因撞向路障後翻車而被捕,入獄兩年波波的母親串 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221140000 +0800" stop="20261221155000 +0800">
+    <title lang="zh">飛鷹計劃粵</title>
+    <desc lang="zh">故事講述第二次世界大戰時納粹德軍於非洲沙漠隱藏了240噸黃金,飛鷹Jackie與助手Ada,德國少女Elsa及桃子一行人受命尋找他們千辛萬苦到達藏金地點,但這裡不只有黃金,還有一連串未解之謎等著他們 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221155000 +0800" stop="20261221174500 +0800">
+    <title lang="zh">激戰粵普</title>
+    <desc lang="zh">香港過氣西洋拳王程輝年輕時為了錢而幫對手打假拳,跟他的師傅因此決裂,事情被查出後還因此入獄幾年出獄後,拳壇沒落的他做起計程車司機,如今淪落成身負二十幾萬賭債的落魄中年他為了躲債而跑到澳門謀生,靠跟他關係不錯的師兄楊慶新找到健身中心的工作來賺錢還債程輝入住一間由王明君和梁佩丹母女倆擁有的合租房,觀察到明君時常受精神病困擾小丹講述她爸爸四年前棄家跑掉而讓家庭支離破碎,連她弟弟也不幸遇溺死亡 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221174500 +0800" stop="20261221192000 +0800">
+    <title lang="zh">夏日福星粵</title>
+    <desc lang="zh">鷓鴣菜,羅漢果,花旗參,大生地及犀牛皮在東京屢破奇案,香港警察特地請他們到泰國芭提雅渡假,而花旗參因準備行船,故推薦其弟花塔餅代替自己加入五福星行列霸王花同時亦接獲密令,往泰國找線人老馬,拿一份泰,港毒販名單,但殺手已搶先將其滅口,幸馬於臨終前已將名單寄往香港的王依青小姐,於是五福星聯同香港警探雞骨草與獨腳金會師再戰 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221192000 +0800" stop="20261221210000 +0800">
+    <title lang="zh">老虎出更粵</title>
+    <desc lang="zh">風流成性的老差骨Francis(周潤發 飾)與滿腔熱誠的新紮師兄曹米高(李元霸 飾),被指派搭擋一同調查大毒梟羅茂森(徐少強 飾)的案件兩人盤問羅的手下毒蛇炳(高飛 飾)的表妹Donna(利智 飾),Donna在壓力下供出了線索儘管案件很快就被偵破,Francis也得到了他遲來的晉昇機會,但羅茂森一心要報仇雪恨 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221210000 +0800" stop="20261221230000 +0800">
+    <title lang="zh">拆彈專家粵</title>
+    <desc lang="zh">章在山是洪繼鵬犯罪集團內善於製作炸彈的臥底警察,一次包括在山,繼鵬和其胞弟洪繼標在內的六名成員在夜間乘坐兩輛車持槍搶劫香港香島銀行金庫,打死多名銀行保安並搶走大量現金在受到警察追擊逃跑的路上,匪徒利用預先設定在逃跑路上的三輛計程車汽車炸彈對警察造成較大的傷亡由於在山的阻撓,同搭一輛車的繼標和另一名匪徒被警方抓獲,而在另一輛車的繼鵬等三位匪徒成功逃脫,自此繼鵬對出賣他的在山一直懷恨在心 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261221230000 +0800" stop="20261222003500 +0800">
+    <title lang="zh">烈火青春粵</title>
+    <desc lang="zh">湯鎮業出生於一個偏門世家,認識了留學日本歸來的夏文汐他們的朋友張國榮和葉童亦是臭味相投的一對,張是富家子弟,葉則從事模特兒工作有一次,葉因工作關係,認識了一位日本時裝界的女活躍份子,她有意提攜他們,大家不虞有詐,誰料因此而捲入國際性的赤軍行動之中 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222003500 +0800" stop="20261222023500 +0800">
+    <title lang="zh">猜猜我是誰普</title>
+    <desc lang="zh">以社會話題的電話詐騙案為題材,阿海與阿芳經營一個跨越中港泰三地的詐騙集團,集團擁有大量銀行卡及客戶資料,中港兩地遍佈提取現金的網路,只要設在泰國的總部打出電話,幾萬至幾十萬的詐騙金在數十分鐘內即可滾滾而來為了對付這個龐大的詐騙集團,警方設立了一個反詐騙的專案小組,以電腦科技追蹤詐騙金下落女特警小兔混入遠在泰國的詐騙集團,而警員丁小田與小兔裡應外合,專案組與詐騙集團展開層層緊扣的反詐智鬥, </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222023500 +0800" stop="20261222041000 +0800">
+    <title lang="zh">邪Mall粵</title>
+    <desc lang="zh">六十年一遇的「三破日」,面臨清拆的死寂商場全寶商場內隱藏的結界被意外打破,一股古怪的橙煙釋放,吸入者變成殭屍,商場內僅存的街坊設法逃出商場 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222041000 +0800" stop="20261222055000 +0800">
+    <title lang="zh">天才與白痴粵普</title>
+    <desc lang="zh">白痴仔心地善良,活得無憂無慮,但命運要他變成神童,名與利滾滾而來,金錢物慾的背後卻活得空虛命運又再一次向他開玩笑,神童即將變回白痴,得與失只有他自己心知 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222055000 +0800" stop="20261222060000 +0800">
+    <title lang="zh">初到東京日</title>
+    <desc lang="zh">圍棋高手吉流初到東京,偶遇昔日的圍棋世家高手五十嵐婆和她的孫子翔一,曾經是圍棋高手的翔一突然厭惡了祖傳的圍棋,迷上了拳擊,並與黑道產生了糾葛,翔一生命垂危秦昊扮演的中國青年圍棋手吉流初到東京留學 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222060000 +0800" stop="20261222073000 +0800">
+    <title lang="zh">初到東京日</title>
+    <desc lang="zh">圍棋高手吉流初到東京,偶遇昔日的圍棋世家高手五十嵐婆和她的孫子翔一,曾經是圍棋高手的翔一突然厭惡了祖傳的圍棋,迷上了拳擊,並與黑道產生了糾葛,翔一生命垂危秦昊扮演的中國青年圍棋手吉流初到東京留學 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222073000 +0800" stop="20261222090000 +0800">
+    <title lang="zh">雙截棍普</title>
+    <desc lang="zh">本片講述的是由陳天星飾演的電影動作導演東方哲深受世界功夫巨星李小龍的影響,決心要自編自導自演一部雙截棍電影來向李小龍宗師致敬因沉溺於雙截棍劇作的東方哲不能自拔,導致家庭破裂,妻子離定出走,兒子離奇失蹤 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222090000 +0800" stop="20261222103500 +0800">
+    <title lang="zh">妳是否依然愛我普</title>
+    <desc lang="zh">明裡極度熱衷錄影藝術,其相交多年的模特兒女友雅茜對此大為不滿,認為他不事生產,連房租也交不起兩人的關係存在暗湧 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222103500 +0800" stop="20261222120500 +0800">
+    <title lang="zh">和平飯店粵普</title>
+    <desc lang="zh">1921年的上海,平殺了二百個綁匪大盜,並開設了一所名為和平飯店的逃亡者避難所丁滿不滿平的所作所為,藉女歌星邵小曼入住了和平飯店,欲毀滅其飯店小曼知道唯一的出路是令平愛上自己,然後依靠他逃往他方 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222120500 +0800" stop="20261222133500 +0800">
+    <title lang="zh">野良犬粵普</title>
+    <desc lang="zh">謊言的掩飾下,陳滿堆與倔強的宏建立起真摰的友誼,開啟了Miss張一直封閉的心扉,一同走進了屬於他們三人的天空但隨著宏的父親鈕喬澤出現,美麗的謊言被拆穿,殘酷的真相被揭開,一直不為人知的真實身份終於曝光 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222133500 +0800" stop="20261222151500 +0800">
+    <title lang="zh">唐山大兄粵</title>
+    <desc lang="zh">從「唐山」(中國的別稱,不是唐山市)抵達泰國謀生的青年鄭潮安,得到當地朋友許劍的幫助,進入冰塊工廠工作鄭潮安見到工人被欺凌,欲挺身出手相助,卻想起母親臨行前所交代不可惹事的吩咐,才強忍下來某天,許劍為查明工人無故失蹤的真相,趁夜深入工廠內部調查原因,反而遭到殺害nn為此,工人們決定集體罷工表達抗議,卻惹來老闆沙密的極度不悅,遂派遣打手逼迫工人復工,幸得鄭潮安在緊要關頭出手解救,工人也開 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222151500 +0800" stop="20261222170000 +0800">
+    <title lang="zh">監獄風雲粵</title>
+    <desc lang="zh">盧家耀(梁家輝飾)是一名美術設計師,年輕有為,有良好的教育及家庭背景;但是天有不測之風雲,盧父的店舖遭滋事分子滋擾,家耀因幫助父親與滋事分子大打出手,混亂中錯手殺人,被判誤殺罪入獄3年nn對於盧家耀來說,獄中的生活簡直是另一個世界且難以適應,而且他為人耿直,不自覺地得罪了獄中的大哥,受盡苦辱委屈,幸好得到見義勇為的鍾天正(周潤發飾)提點幫助,兩人結為患難知己nn監獄的生活暗無天日,監獄內 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222170000 +0800" stop="20261222185500 +0800">
+    <title lang="zh">野獸之瞳粵</title>
+    <desc lang="zh">賀瞳(古天樂 飾)和賀沖(吳彥祖 飾)是一對關係疏離的孿生兄弟哥哥阿瞳是一個活潑外向的聰明孩子,而沖則完全相反,害羞內向在他二十六歲生日那天,沖收到了哥哥去世的消息,驚詫的他開始調查哥哥的神秘死亡在阿瞳的家裡,沖遇上了瞳生前的女友阿陸(谷祖琳 飾)和最好的朋友阿Man(譚耀文 飾)沖最終發現瞳的死是因為在一場拳擊比賽中拒絕打假拳日子漸長,沖漸漸喜歡上阿陸,而與此同時開始著手為哥哥的 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222185500 +0800" stop="20261222210000 +0800">
+    <title lang="zh">擺渡人粵普</title>
+    <desc lang="zh">每座城市都有屬於自己的傳奇,這座城市的傳奇就是擺渡人據說,擺渡人能消除世間痛苦酒吧老闆陳末和拍擋管春,平時看起來吊兒郎當,但其實是金牌擺渡人,空手接白刃,人肉千斤頂,只要你預約,就無所不能 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222210000 +0800" stop="20261222231000 +0800">
+    <title lang="zh">黑金粵</title>
+    <desc lang="zh">法務部調查局幹員兼機動小組組長方國輝(劉德華飾)為人嫉惡如仇,幹練打擊社會不法活動,第一目標是當時危害社會的賭博電玩,調查結果發現此案背後的幕後藏鏡人是黑幫老大周朝先(梁家輝飾);周朝先的事業不斷被公家掃蕩,於是在記者會上公開宣告要參選立法委員,設法由黑道轉換到台灣政治舞台,想藉由民意代表的保護傘拯救自己,並從此當中得到政治保護,周朝先不惜賄賂政府官員及政黨權貴,甚至以挲圓仔湯的方式進行圍標 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261222231000 +0800" stop="20261223005500 +0800">
+    <title lang="zh">秋天的童話粵</title>
+    <desc lang="zh">美麗而驕縱的年輕姑娘十三妹(Jenny)(鍾楚紅 飾)隻身從香港赴紐約攻讀大學,並探望先她赴美的男友Vincent(陳百強 飾)前來機場接她的,是一個在唐人街打工的遠房親戚船頭尺(周潤發 飾)(「船頭尺」是雙關語,意思是「度水」,在香港俗語中為借錢的意思)滿口髒話,粗俗不堪的船頭尺被人看作「爛鬼」船頭尺初時對十三妹感到厭煩,並稱她為「茶煲」(即英文的trouble,麻煩的意思)nn十 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223005500 +0800" stop="20261223023000 +0800">
+    <title lang="zh">追龍番外篇之十億探長粵普</title>
+    <desc lang="zh">香港六七十年代,警黑勾結,貪汙橫行,社會怨氣極重這時候,生性善良率直的徐樂,由於家境不好,輟學加入警界,穿上警服成為最普通的警員初出茅廬卻因為破獲壹場搶劫案得罪龍探長舅甥,而遭到排擠貶壓,調職到上水警局處理事故糾紛時,幫助並結識了富家千金白珍妮,白珍妮對徐樂一見鐘情一方是一直陪伴自己的女朋友阿貞,一方是能讓自己擺脫困境的富家千金小姐,面臨著權利與愛情的選擇,徐樂如何扭轉乾坤,步步高昇 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223023000 +0800" stop="20261223040500 +0800">
+    <title lang="zh">搏命單刀奪命槍粵普</title>
+    <desc lang="zh">刀王和槍王的武功不相伯仲,於是各自收徒傳授武學,圖比高低十五年前他們手下敗將捲土重來,武功突飛猛進,刀王槍王俱斃命其大刀下徒弟們為師復仇後,竟承繼並師鬥氣本色,比試又再開始 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223040500 +0800" stop="20261223054000 +0800">
+    <title lang="zh">你情我願粵普</title>
+    <desc lang="zh">鄭裕玲飾演一名從美國返回香港的富孀,想尋找舊情人周潤發但在此期間,她卻為了財產和繼承權的問題希望生一個兒子,並為此願出二百萬重酬,導至律師彭健新見財起心,向鄭展開追求另一方面,開設私家偵探社的周正在調查彭與奸商曾江合謀騙取別人工廠的陰謀,乃說服鄭從中幫忙怖下陷阱將工廠騙回導演陸劍明為這部浪漫愛情喜劇新增進偵探鬥智的元素,透過男女之間的你追我逐展現出一種難得的幽默趣味 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223054000 +0800" stop="20261223060000 +0800">
+    <title lang="zh">超時空救兵普</title>
+    <desc lang="zh">宅男二蛋夢想著成為大作家,創作史可進傳,卻遭到出版社老闆譏諷 ,屢戰屢敗,心灰意冷在一個流星雨之夜,二蛋藉助傳家之寶回到了盛世唐朝,誤打誤撞救了自己的偶像史可進的性命 </desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223060000 +0800" stop="20261223071500 +0800">
+    <title lang="zh">超時空救兵普</title>
+    <desc lang="zh">宅男二蛋夢想著成為大作家,創作史可進傳,卻遭到出版社老闆譏諷 ,屢戰屢敗,心灰意冷在一個流星雨之夜,二蛋藉助傳家之寶回到了盛世唐朝,誤打誤撞救了自己的偶像史可進的性命</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223071500 +0800" stop="20261223084000 +0800">
+    <title lang="zh">地域無門普</title>
+    <desc lang="zh">地域無門由立威廉,陳紫函,譚耀文主演,講述去旅行的一對夫妻在泰國被捲入驚悚事件,令他們一次次接受考驗的故事</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223084000 +0800" stop="20261223101000 +0800">
+    <title lang="zh">意外人生普</title>
+    <desc lang="zh">身在澳門漂泊的潘義銘(吳鎮宇 飾)意外收到一份30年未見面的父親的遺囑,父親留給他一筆巨額遺產,要求潘義銘參加葬禮才能繼承他遵守遺囑回到了出生的中國南方小城在這裡,他遇見了多年未見的戀人林悅(任素汐 飾)和表面老實巴交的情敵華琪(李康生 飾),同時也發現自己原來在這個世界上還有一個女兒(烏蘭托雅·朵飾),為了救深陷泥潭和家暴的女兒,他願意為之付出了一切,然而事情卻走向了另一個方向</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223101000 +0800" stop="20261223115000 +0800">
+    <title lang="zh">獨家試愛粵普</title>
+    <desc lang="zh">新婚的第一夜,林嘉華和鄺美寶像一般由初戀便結婚的小夫妻一樣,對婚姻總有一刻猶豫和回想華重遇中學補習老師Josephine,寶發現華一直都與Josephine秘密約會寶接受不到華的不忠而提出離婚多年的感情就此完結還是會有轉機?</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223115000 +0800" stop="20261223133500 +0800">
+    <title lang="zh">精武門粵</title>
+    <desc lang="zh">20世紀民國初年時期,陳真回到上海公共租界的精武館為師父霍元甲奔喪,並打算跟青梅竹馬的師妹結婚雖然醫生說霍元甲是胃病轉感冒致死,但精武館眾弟子均有懷疑,陳真誓要查清真相nn霍元甲的公祭儀式上,胡翻譯領著兩名日本虹口道場的成員前來挑釁,並送上一塊牌匾,上面寫著「東亞病夫」,陳真等忿欲出手,卻被大師兄阻止nn陳真不甘師父受辱,不告眾師兄弟,獨自將牌匾送回虹口道場,一人以迷蹤拳和雙節棍打敗全</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223133500 +0800" stop="20261223152500 +0800">
+    <title lang="zh">縱橫四海粵</title>
+    <desc lang="zh">砵仔糕(周潤發 飾),阿佔(張國榮 飾)和紅豆(鍾楚紅 飾)均是孤兒,在養父(曾江 飾)教導下成為國際大盜長大後成了幫他賺錢的藝術品大盜,而三人同時又認了警察(朱江 飾)為乾爹nn法國巴黎博物館內,名畫赫林之女僕被人盜走與此同時,阿海,阿佔和紅豆三人以敏捷身手盜得另一幅名畫,在與法國大哥交易時得知名畫赫林之女僕在妖氣重重的古堡內,他們在養父安排下成功盜取此畫之後,反被集團原兇養</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223152500 +0800" stop="20261223174000 +0800">
+    <title lang="zh">黃飛鴻粵</title>
+    <desc lang="zh">清朝末年(中法越南戰爭爆發),中國正在進行洋務運動,西風東漸,洋槍威力直迫練武之士黑旗軍教頭黃飛鴻,為廣東十虎之一,武功高強關東高手嚴振東,因為寂寂無名,而致生活潦倒,為了揚名立萬,挑戰黃飛鴻被拒嚴振東砸爛寶芝林招牌,引致盛傳黃飛鴻被嚴振東擊敗一日偶遇十三姨(少筠),梁寬(鐵釘寬)一見鍾情,與黃飛鴻頓變成情敵,遂拜嚴振東為師後來,十三姨誤中積善先生,沙河幫詭計,被拐往美國當娼妓梁</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223174000 +0800" stop="20261223191500 +0800">
+    <title lang="zh">暗戰粵</title>
+    <desc lang="zh">只剩四個星期壽命的癌症患者張華(劉德華 飾)打劫財務公司,搶去鑽石並脅持人質剛被調任文職兼任談判專家的何尚生(劉青雲 飾)趕到現場,想勸張華自首張華揚言要與尚生玩一場72小時的「遊戲」後逃掉,尚生對此深深不忿張華在逃離過程中,遇上警察路障,於是脅持路人梁婉婷(蒙嘉慧 飾),與她假扮情侶以脫險nn72小時的遊戲由一顆張華寄給何尚生的螺絲釘展開:尚生夜闖財務公司,不料中了張華的計原來張</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223191500 +0800" stop="20261223210000 +0800">
+    <title lang="zh">情聖粵</title>
+    <desc lang="zh">程勝(周星馳)本是騙子一名,為人機靈熱心,極受女孩歡迎他與女騙徒葉圓(毛舜筠)相遇,程勝被誤作為盲人,程勝乃予以訛騙後因見葉圓被追債,挺身相助,而為她負了一身債nn老江湖周潤發(午馬)因欠下貴利王(張耀揚)債,被逼去向一富豪詐騙偶然下週潤發認定程勝就是該富豪,程勝乃將計就計反騙周潤發最後大家卻發現各人都欠下貴利王巨債,乃合力對抗貴利王</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223210000 +0800" stop="20261223230000 +0800">
+    <title lang="zh">警察故事續集粵</title>
+    <desc lang="zh">皇家香港警察隊重案組警長陳家駒成功緝拿大毒梟朱滔,搞垮其販毒集團後,卻因屢次違反上級命令,嚴重破壞公物後遭到署長調職當交警期間,朱滔因身患絕症而只剩三個月生命,因此獲得保外就醫而走出法院,揚言要對家駒報復不出所料,家駒二度受朱滔僱用的流氓騷擾,一次動手打阿May一巴掌而讓家駒徹底憤怒,沖入流氓聚餐的餐廳裡將他們痛打一頓但這個過程使餐廳被嚴重破壞,家駒再度受署長指責,逐漸受不了吃力不討好</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261223230000 +0800" stop="20261224005500 +0800">
+    <title lang="zh">20 30 40普</title>
+    <desc lang="zh">三個數字,背後暗藏了三個不同年紀女性的故事 在香港轉飛台北的班機上,三十出頭的空姐想想和她的同事,正聊著感情生活,想想夾在兩個男友之間難以取捨--一個是成熟的醫生,可惜是有婦 之夫;一個是年輕單身的錄音師,可惜不夠成熟 同時,四十出頭的Lily也在那一班飛機上,她和丈夫及十七歲的女兒一起出國觀光回來 這班飛機上,還有二十歲的小潔,這是小潔第一次單獨旅行,她來到台灣,想在台灣實現她當歌手</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261224005500 +0800" stop="20261224023000 +0800">
+    <title lang="zh">唔該借歪粵普</title>
+    <desc lang="zh">黑媽(葉德嫻)為人口臭,說話刻薄,難與兒女和睦相處,唯有吹噓有通靈的法力,寄居女兒Rosa(袁詠儀) 和女婿Dot Com(黃子華)家中,弄得笑話連篇直至黑媽發生意外,擁有真正的法力,她憑此將女兒和女婿身邊的冤魂逐一驅散, 從中拾回親人失落的感情</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261224023000 +0800" stop="20261224040500 +0800">
+    <title lang="zh">鴨王2粵普</title>
+    <desc lang="zh">何巨峰,一代鴨王,做過歌手明星現在很少人叫他做鴨王,多數叫他做峰哥,更收入室徒弟 Dick在一次遊艇派對上,峰巧遇第一次參加的電視台三四線姐仔MonicaMonica 突然家中有急事,要立刻回去,峰幫忙用水上電單車帶 Monica回岸,Monica 感激而且對峰有好印象Monica 回家後得知母親病情嚴重,需要一大筆錢做手術</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261224040500 +0800" stop="20261224055500 +0800">
+    <title lang="zh">烈日當空粵普</title>
+    <desc lang="zh">2007年,世界忙於迎接08奧運大事,香港學生最重視的戰役--中五會考在即,九個少年男女卻茫然站在成人與小孩的關卡,於網路,短訊,物慾橫流的虛擬與殘酷現實中進退失據;躁動又脆弱的心靈惺惺相惜</desc>
+  </programme>
+  <programme channel="美亞電影台" start="20261224055500 +0800" stop="20261224060000 +0800">
+    <title lang="zh">孤島驚魂普</title>
+    <desc lang="zh">一次生存遊戲將彭飛(陳小春飾演),依琳(楊冪飾演)與其他六名同樣年輕俊美的男女聚在一起,在電視台主持人及攝影師的帶領下前往遠離塵世的孤島他們彼此陌生,各懷心事,但目的卻只有一個--為了百萬元的巨額獎 </desc>
   </programme>
   <programme channel="西藏卫视" start="20261222000300 +0800" stop="20261222000600 +0800">
     <title lang="zh">宣传片</title>
