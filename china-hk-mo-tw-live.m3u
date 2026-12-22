@@ -284,7 +284,7 @@ https://hami.gxdx.org/hami/2079.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hami.gxdx.org/hami/1573.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="天映经典" group-title="台湾电视" tvg-id="368371" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png",天映经典
 https://cdn.qd.je/163189/ccm2
-#EXTINF:-1 tvg-name="天映频道" group-title="台湾电视" tvg-id="1298" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png",天映频道
+#EXTINF:-1 tvg-name="天映频道" group-title="台湾电视" tvg-id="天映频道" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png",天映频道
 https://cdn.qd.je/163189/typd2
 #EXTINF:-1 tvg-name="PopC" group-title="台湾电视" tvg-id="368322" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/PopC.png",PopC
 https://lihi.cc/Gp1Qg
@@ -518,7 +518,7 @@ http://50.7.38.210:8072/bositennis_twn/playlist.m3u8?tid=11171012&ct=18052&tsum=
 http://50.7.38.210:8072/dazn1_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="MTV" group-title="台湾电视（SMT）" tvg-id="456597" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/MTV.png",MTV
 http://50.7.38.210:8072/mtvhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=70664b52411a3cc82615d4b8f95f38da
-#EXTINF:-1 tvg-name="天映頻道電影" group-title="台湾电视（SMT）" tvg-id="1298" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png",天映頻道電影
+#EXTINF:-1 tvg-name="天映頻道電影" group-title="台湾电视（SMT）" tvg-id="天映頻道電影" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png",天映頻道電影
 http://50.7.38.210:8072/Celestial/playlist.m3u8
 #EXTINF:-1 tvg-name="鳳凰資訊台" group-title="台湾电视（SMT）" tvg-id="369783" tvg-logo="https://jrys.top/channellogo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png",鳳凰資訊台
 https://lihi.cc/R9JJ4

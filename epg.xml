@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="iptv-epg-merge" generator-info-url="https://github.com/jamsluuuuu/iptv" date="20261222092646 +0800">
+<tv generator-info-name="iptv-epg-merge" generator-info-url="https://github.com/jamsluuuuu/iptv" date="20261222093355 +0800">
   <channel id="545932">
     <display-name lang="zh">CCTV-1 综合</display-name>
   </channel>
@@ -249,7 +249,7 @@
   <channel id="368371">
     <display-name lang="zh">天映经典</display-name>
   </channel>
-  <channel id="1298">
+  <channel id="天映频道">
     <display-name lang="zh">天映频道</display-name>
   </channel>
   <channel id="456557">
@@ -614,6 +614,9 @@
   </channel>
   <channel id="457242">
     <display-name lang="zh">电影原声台CMusic</display-name>
+  </channel>
+  <channel id="天映頻道電影">
+    <display-name lang="zh">天映頻道電影</display-name>
   </channel>
   <channel id="457215">
     <display-name lang="zh">公視HD</display-name>
@@ -5247,358 +5250,6 @@
   <programme channel="10816" start="20261228035500 +0800" stop="20261229000000 +0800">
     <title lang="zh">ディノスTHEストア</title>
     <desc lang="zh">通販のディノスが自信を持ってお届けする「今がカイドキ!」な商品をご紹介!ユージがゲストの皆さんの本音のリアクションも交えて、商品の魅力を解説します!</desc>
-  </programme>
-  <programme channel="1298" start="20261222012000 +0800" stop="20261222032500 +0800">
-    <title lang="zh">假发</title>
-    <desc lang="zh">Meng Zhong is a successful lawyer. During an investigation into a court case, he meets a girl who triggers his memories of a rainy night, revealing a long-hidden secret from 20 years ago...</desc>
-  </programme>
-  <programme channel="1298" start="20261222032500 +0800" stop="20261222052500 +0800">
-    <title lang="zh">749局</title>
-    <desc lang="zh">An ex-singer returns to his hometown &amp;amp; takes part in a water drilling contest to save his drought-stricken town, only to discover a fierce and deadly beast lurking underground!</desc>
-  </programme>
-  <programme channel="1298" start="20261222052500 +0800" stop="20261222071500 +0800">
-    <title lang="zh">Hail The Judge</title>
-    <desc lang="zh">Stephen Chow stars in this parody on the popular Judge Pao stories, depicting how he helps a rape victim fight the system against corrupt lawyers &amp;amp; officials.</desc>
-  </programme>
-  <programme channel="1298" start="20261222071500 +0800" stop="20261222091000 +0800">
-    <title lang="zh">The Hedgehog</title>
-    <desc lang="zh">Wang's odd behavior and quirky ideas make him a social outcast. When he meets his teenage nephew who is ashamed of his stutter, the two develop a special friendship through mutual understanding.</desc>
-  </programme>
-  <programme channel="1298" start="20261222091000 +0800" stop="20261222110500 +0800">
-    <title lang="zh">Wolf Pack</title>
-    <desc lang="zh">Specializing in overseas security jobs, The Wolf Pack discovers that terrorists are planning to destroy the country's energy source. Lead by Lao Diao, the pack must move out to stop them!</desc>
-  </programme>
-  <programme channel="1298" start="20261222110500 +0800" stop="20261222124500 +0800">
-    <title lang="zh">My First Of May</title>
-    <desc lang="zh">Former squash champion Teng and his wife are devastated by their daughter's muscular dystrophy. Years later, the faint movement of her pinky finger gives them a small but powerful sign of hope.</desc>
-  </programme>
-  <programme channel="1298" start="20261222124500 +0800" stop="20261222143500 +0800">
-    <title lang="zh">Another Me</title>
-    <desc lang="zh">One day, Constable Li Mao accidentally discovers that he looks exactly like the prince. Wanting a better life for himself, Li agrees to switch places with the prince, who wants freedom.</desc>
-  </programme>
-  <programme channel="1298" start="20261222143500 +0800" stop="20261222165000 +0800">
-    <title lang="zh">Raging Fire</title>
-    <desc lang="zh">Starring Donnie Yen, Nicholas Tse, an inspector discovers that the team of masked thugs who killed his co-workers are led by a former fellow cop who was forced into a life of crime by him.</desc>
-  </programme>
-  <programme channel="1298" start="20261222165000 +0800" stop="20261222185500 +0800">
-    <title lang="zh">Break Up Club</title>
-    <desc lang="zh">Jaycee Chan plays a 20-something slacker who discovers a magical website that may help reunite him and his girlfriend but at what cost?</desc>
-  </programme>
-  <programme channel="1298" start="20261222185500 +0800" stop="20261222210000 +0800">
-    <title lang="zh">Hero</title>
-    <desc lang="zh">Set in 2020 during the outbreak of COVID-19, the movie features interconnected stories of three women's lives as they navigate the uncertain future amongst their respective friends and families.</desc>
-  </programme>
-  <programme channel="1298" start="20261222210000 +0800" stop="20261222230000 +0800">
-    <title lang="zh">断网</title>
-    <desc lang="zh">After a security engineer unwittingly becomes involved in a money laundering operation, he must fight against his boss in the cyber world to prove his innocence.</desc>
-  </programme>
-  <programme channel="1298" start="20261222230000 +0800" stop="20261223004000 +0800">
-    <title lang="zh">77次心碎</title>
-    <desc lang="zh">After breaking up with Adam, Eva focuses on her career, but Adam is determined to win her back and makes 77 attempts to do so. The situation worsens when a Thai movie idol courts Eva</desc>
-  </programme>
-  <programme channel="1298" start="20261223004000 +0800" stop="20261223022500 +0800">
-    <title lang="zh">Come Back Home</title>
-    <desc lang="zh">De &amp;amp; family goes on a drive to Changbai Mountain, where their magical holiday turns tragic when their 8-year-old son goes missing. Will they be able to find him before the cold winter takes him?</desc>
-  </programme>
-  <programme channel="1298" start="20261223022500 +0800" stop="20261223043000 +0800">
-    <title lang="zh">Cliff Walkers</title>
-    <desc lang="zh">Zhang Yi Mou's first spy thriller follows four Communist Party special agents who embark on a secret mission in the Japanese puppet state of Manchukuo - only to be sold out by a traitor.</desc>
-  </programme>
-  <programme channel="1298" start="20261223043000 +0800" stop="20261223063500 +0800">
-    <title lang="zh">赌神2</title>
-    <desc lang="zh">A Taiwanese crime boss wants to become the new God of Gamblers, so he kills Gao Jin's pregnant wife. Gao Jin is indignant and vows to fight the crime boss to avenge his wife's death.</desc>
-  </programme>
-  <programme channel="1298" start="20261223063500 +0800" stop="20261223083500 +0800">
-    <title lang="zh">Ultimate Revenge</title>
-    <desc lang="zh">A series of jewellery heists rocks the city. As Officer Cheng Zhi Bun hunts the culprits, he discovers the gang leaders are the long-wanted Yuen brothers, unearthing a buried secret.</desc>
-  </programme>
-  <programme channel="1298" start="20261223083500 +0800" stop="20261223102000 +0800">
-    <title lang="zh">酱园弄</title>
-    <desc lang="zh">In 1945 Shanghai, a gruesome murder shocks "Jiang Yuan Nong" when the frail Zhan Zhou Shi kills and dismembers her husband. As dark truths emerge, the fate of everyone involved begins to twist.</desc>
-  </programme>
-  <programme channel="1298" start="20261223102000 +0800" stop="20261223121500 +0800">
-    <title lang="zh">Out of Order</title>
-    <desc lang="zh">A successful lawyer's secret affair turns into a nightmare when a corpse unexpectedly turns up in the hotel room, triggering a desperate cover-up that spirals into uncontrollable chaos.</desc>
-  </programme>
-  <programme channel="1298" start="20261223121500 +0800" stop="20261223135500 +0800">
-    <title lang="zh">Chilli Laugh Story</title>
-    <desc lang="zh">Coba turns his mother's chili sauce into a trendy commodity during the pandemic, with the help of the whole family. The business booms online, bringing them unexpected success and unity.</desc>
-  </programme>
-  <programme channel="1298" start="20261223135500 +0800" stop="20261223153000 +0800">
-    <title lang="zh">Inexternal</title>
-    <desc lang="zh">Ming falls into coma and is transported to a fantasy realm where old Master Turtle teaches him ancient boxing skill to defeat an evil boss. Meanwhile, Ming's mother finds a way to save her son.</desc>
-  </programme>
-  <programme channel="1298" start="20261223153000 +0800" stop="20261223171500 +0800">
-    <title lang="zh">72 Tenants of Prosperity</title>
-    <desc lang="zh">Two sworn brothers become enemies after the girl they love marries one of them. The rivalry is only resolved when the property owner of their shops wants to terminate their tenancies 40 years later.</desc>
-  </programme>
-  <programme channel="1298" start="20261223171500 +0800" stop="20261223190500 +0800">
-    <title lang="zh">Death Notice</title>
-    <desc lang="zh">The Police sets up a special task force to track down a serial killer who leaves death notices stating when, how and who he will murder. In the process, they expose an even bigger conspiracy behind.</desc>
-  </programme>
-  <programme channel="1298" start="20261223190500 +0800" stop="20261223210000 +0800">
-    <title lang="zh">8 Bucks Tycoon</title>
-    <desc lang="zh">When a struggling painter receives a magical wallet that endlessly produces RM8 notes, his life transforms from hardship to luxury. However, is this miracle truly a blessing or a hidden curse?</desc>
-  </programme>
-  <programme channel="1298" start="20261223210000 +0800" stop="20261223225000 +0800">
-    <title lang="zh">韩城攻略</title>
-    <desc lang="zh">A Japanese security agent teams up with a master thief to recover counterfeit USD plates until a U.S. Embassy official betrays them and escapes to Korea with the prize.</desc>
-  </programme>
-  <programme channel="1298" start="20261223225000 +0800" stop="20261224005500 +0800">
-    <title lang="zh">Unexpected Family</title>
-    <desc lang="zh">A lonely landlord with dementia mistakes his tenants and neighbours for family. Five strangers create a makeshift household, discovering warmth and healing through both conflict and support.</desc>
-  </programme>
-  <programme channel="1298" start="20261224005500 +0800" stop="20261224031000 +0800">
-    <title lang="zh">A Legend</title>
-    <desc lang="zh">An archaeologist uncovers artifacts from a glacier expedition that resembles a jade pendant in his dream, so he leads his team to a fantastical adventure into the glacier to unveil the truth.</desc>
-  </programme>
-  <programme channel="1298" start="20261224031000 +0800" stop="20261224055500 +0800">
-    <title lang="zh">Resurrection</title>
-    <desc lang="zh">In a world without dreams, a monster wanders through a vanishing dreamworld. A woman who can see its hidden visions ventures deep into its dreams to seek the buried truth.</desc>
-  </programme>
-  <programme channel="1298" start="20261224055500 +0800" stop="20261224080500 +0800">
-    <title lang="zh">死尸死时四十四</title>
-    <desc lang="zh">When an unidentified corpse is found at a residential unit, the residents fear that its presence will turn their home into an ill-fated house, leading to a chaotic endeavor to remove the body.</desc>
-  </programme>
-  <programme channel="1298" start="20261224080500 +0800" stop="20261224100000 +0800">
-    <title lang="zh">Wolf Hiding</title>
-    <desc lang="zh">A cold-blooded killer vows to take revenge for her sister who was killed by a crime gang. Dealing with the police and the triad at the same time, a final battle between good and evil has just begun!</desc>
-  </programme>
-  <programme channel="1298" start="20261224100000 +0800" stop="20261224115000 +0800">
-    <title lang="zh">Penguin Girl</title>
-    <desc lang="zh">Moon adores 'Adelie penguins' and believes love should be as pure and devoted as theirs. When she meets Adley, dressed in a penguin costume, she wonders if he might be her destined partner.</desc>
-  </programme>
-  <programme channel="1298" start="20261224115000 +0800" stop="20261224134000 +0800">
-    <title lang="zh">The Leakers</title>
-    <desc lang="zh">A deadly artificial virus erupts in Malaysia as a pharmaceutical company profits from a monopoly on the cure. Hong Kong and Malaysian police join a journalist and hackers to expose the conspiracy.</desc>
-  </programme>
-  <programme channel="1298" start="20261224134000 +0800" stop="20261224154500 +0800">
-    <title lang="zh">The Prosecutor</title>
-    <desc lang="zh">A young man is wrongly convicted of drug trafficking. A former cop turned prosecutor believes in his innocence and launches an investigation, risking his life and career to find the true perpetrator.</desc>
-  </programme>
-  <programme channel="1298" start="20261224154500 +0800" stop="20261224173500 +0800">
-    <title lang="zh">暗恋·橘生淮南</title>
-    <desc lang="zh">Zhi has been secretly in love with high school classmate Nan from the moment they met. They finally become close friends when they entered the same university, but will Zhi ever confess his feelings?</desc>
-  </programme>
-  <programme channel="1298" start="20261224173500 +0800" stop="20261224192000 +0800">
-    <title lang="zh">Wish Comes True</title>
-    <desc lang="zh">Fei meets young talent Wai who suffers from a rare disease, and helps Wai find his lost love. Even when they know the drug treating Wai is ineffective, they choose to embrace hope and love together.</desc>
-  </programme>
-  <programme channel="1298" start="20261224192000 +0800" stop="20261224210000 +0800">
-    <title lang="zh">Battle Of The Wolf</title>
-    <desc lang="zh">A former special forces sergeant must protect his wife and fellow passengers aboard a hijacked plane, using his courage and tactical expertise to take down the terrorists and ensure everyone's safety.</desc>
-  </programme>
-  <programme channel="1298" start="20261224210000 +0800" stop="20261224225500 +0800">
-    <title lang="zh">Hit N Fun</title>
-    <desc lang="zh">Ad executive Lin uncovers her boyfriend's affair with a champion boxer and challenges her to a match. Under the former boxing legend's training, her quest for revenge evolves into self-discovery.</desc>
-  </programme>
-  <programme channel="1298" start="20261224225500 +0800" stop="20261225010000 +0800">
-    <title lang="zh">Flying Swords of Dragon Gate</title>
-    <desc lang="zh">Set three years after Dragon Inn, this sequel depicts a new inn that has risen from the ashes - one staffed by treasure seekers in disguise.</desc>
-  </programme>
-  <programme channel="1298" start="20261225010000 +0800" stop="20261225023500 +0800">
-    <title lang="zh">Hong Kong Lan Kwai Fong</title>
-    <desc lang="zh">Lee, a production head of an advertising firm, runs into her ex-boyfriend before a commercial shoot &amp;amp; drowns her sorrows drinking at Lan Kwai Fong. She picks herself up with Chan's help.</desc>
-  </programme>
-  <programme channel="1298" start="20261225023500 +0800" stop="20261225043500 +0800">
-    <title lang="zh">Look for a Star</title>
-    <desc lang="zh">When a thrice-divorced entrepreneur falls for a poker dealer, who is also a cabaret dancer, they seem hopelessly mismatched - but will fate help them out?</desc>
-  </programme>
-  <programme channel="1298" start="20261225043500 +0800" stop="20261225062500 +0800">
-    <title lang="zh">Fox Hunt</title>
-    <desc lang="zh">Fraudster Dai resurfaces in Paris after seven years on the run. The Chinese Fox Hunt Team is on a cross-border mission to recover stolen assets and uncovers shocking secrets during the manhunt.</desc>
-  </programme>
-  <programme channel="1298" start="20261225062500 +0800" stop="20261225083000 +0800">
-    <title lang="zh">Love Lies</title>
-    <desc lang="zh">Gynaecologist Veronica falls for an online dating app scam with young Joe, who poses as a French engineer. What begins as a romance built on lies ultimately transforms two seemingly mismatched souls.</desc>
-  </programme>
-  <programme channel="1298" start="20261225083000 +0800" stop="20261225110000 +0800">
-    <title lang="zh">Article 20</title>
-    <desc lang="zh">Prosecutor Han Ming battles a case of intentional injury, risking all for justice. In a gripping finale, he transforms it into a fight for fairness, defending what is right.</desc>
-  </programme>
-  <programme channel="1298" start="20261225110000 +0800" stop="20261225130500 +0800">
-    <title lang="zh">The Narrow Road</title>
-    <desc lang="zh">The owner of a small cleaning company, Chak, experiences a tough time during the pandemic. When he employs single mother Candy as his assistant, she became his saving grace.</desc>
-  </programme>
-  <programme channel="1298" start="20261225130500 +0800" stop="20261225151000 +0800">
-    <title lang="zh">Customs Frontline</title>
-    <desc lang="zh">The Hong Kong Customs officers uncover illegal weapons on a cargo ship linked to an international conflict. Elite agents go undercover and reveal a multinational operation with ties closer to home.</desc>
-  </programme>
-  <programme channel="1298" start="20261225151000 +0800" stop="20261225170500 +0800">
-    <title lang="zh">家有囍事</title>
-    <desc lang="zh">In this Hong Kong comedy, three Chang brothers learn love needs care, not haste or selfishness. This extended cut adds a shootout scene missing from the 2016 Lunar New Year release</desc>
-  </programme>
-  <programme channel="1298" start="20261225170500 +0800" stop="20261225191500 +0800">
-    <title lang="zh">Unexpected Family</title>
-    <desc lang="zh">A lonely landlord with dementia mistakes his tenants and neighbours for family. Five strangers create a makeshift household, discovering warmth and healing through both conflict and support.</desc>
-  </programme>
-  <programme channel="1298" start="20261225191500 +0800" stop="20261225210000 +0800">
-    <title lang="zh">不是你不爱你</title>
-    <desc lang="zh">Ordinary girl Bao meets troubled rich guy Edward. They conspire to ruin his father's remarriage and love blossoms. However, their romance takes an unexpected turn...</desc>
-  </programme>
-  <programme channel="1298" start="20261225210000 +0800" stop="20261225224500 +0800">
-    <title lang="zh">Hybrid Storm</title>
-    <desc lang="zh">ICAC investigator Cheng arrests a former boxing champion in a smuggling case, but the mastermind remains hidden. When money appears in his father's account, Cheng is accused of bribery and suspended.</desc>
-  </programme>
-  <programme channel="1298" start="20261225224500 +0800" stop="20261226004000 +0800">
-    <title lang="zh">超神经械劫案</title>
-    <desc lang="zh">During a diamond heist, Jelly steals the loot and flees, with his other cohorts hot on his heel. They stumble onto a remote village with strange villagers and mysterious eerie occurrences.</desc>
-  </programme>
-  <programme channel="1298" start="20261226004000 +0800" stop="20261226025500 +0800">
-    <title lang="zh">Operation Hadal</title>
-    <desc lang="zh">Deep-sea special forces and the submarine 'Long Jing' join forces to stop an international super-submarine conspiracy, battling through enemy ambushes and treacherous depths in a thrilling showdown.</desc>
-  </programme>
-  <programme channel="1298" start="20261226025500 +0800" stop="20261226044000 +0800">
-    <title lang="zh">Just 1 Day</title>
-    <desc lang="zh">Adapted from a novel of the same name by Erica Li, an urban sketcher suffering from ALS asks his crush to fulfill his one last wish by becoming his girlfriend for just one day.</desc>
-  </programme>
-  <programme channel="1298" start="20261226044000 +0800" stop="20261226063000 +0800">
-    <title lang="zh">Trouble Girl</title>
-    <desc lang="zh">Down with ADHD, Xiao Xiao faces school bullies and family issues. Her teacher Paul is her solace, but when she witnesses a secret between her mother and Paul, it adds complexity to her emotions.</desc>
-  </programme>
-  <programme channel="1298" start="20261226063000 +0800" stop="20261226081500 +0800">
-    <title lang="zh">Life Must Go On</title>
-    <desc lang="zh">When the midnight gymnasium programme for wayward teenage girls is at risk of closing down due to funding, social worker Yanki puts together a dodgeball team to compete in a match to save it.</desc>
-  </programme>
-  <programme channel="1298" start="20261226081500 +0800" stop="20261226095500 +0800">
-    <title lang="zh">百年好合</title>
-    <desc lang="zh">Womanizer Tiger Hung arrives in Mount Emei to get the cure of his illness. May is the only woman who is capable to do so, but Tiger has to break her heart first before she gains the healing power.</desc>
-  </programme>
-  <programme channel="1298" start="20261226095500 +0800" stop="20261226121000 +0800">
-    <title lang="zh">The White Storm 3: Heaven or Hell</title>
-    <desc lang="zh">Two undercover cops successfully develop a brotherly bond with a Thai drug lord. When the police busts the syndicate, the drug lord discovers that there is betrayal within his circle of trust...</desc>
-  </programme>
-  <programme channel="1298" start="20261226121000 +0800" stop="20261226135000 +0800">
-    <title lang="zh">Little Red Sweet</title>
-    <desc lang="zh">A family running a Chinese dessert shop faces upheaval when the mother suffers a devastating stroke. This heartfelt journey reveals the strength of family bonds, sacrifices, and resilience.</desc>
-  </programme>
-  <programme channel="1298" start="20261226135000 +0800" stop="20261226154000 +0800">
-    <title lang="zh">Panda Plan</title>
-    <desc lang="zh">Legendary kung fu star Jackie Chan adopts a panda names Hu Hu. When a crime syndicate places a bounty on the panda, Jackie, his agent, and Hu Hu's caretaker embark on a quest to outsmart the villains.</desc>
-  </programme>
-  <programme channel="1298" start="20261226154000 +0800" stop="20261226172000 +0800">
-    <title lang="zh">Lonely Eighteen</title>
-    <desc lang="zh">Two best friends enter the Hong Kong Entertainment industry together in the 1980s but their fates differ. After a decade, their life choices lead them to two different paths in life.</desc>
-  </programme>
-  <programme channel="1298" start="20261226172000 +0800" stop="20261226191000 +0800">
-    <title lang="zh">Rob N Roll</title>
-    <desc lang="zh">A ruthless bandit plots a major heist which is joined by two dispirited men inadvertently. Their ad-hoc and dramatic robbery lands them in a fierce police pursuit, putting their lives on the line!</desc>
-  </programme>
-  <programme channel="1298" start="20261226191000 +0800" stop="20261226210000 +0800">
-    <title lang="zh">Penguin Girl</title>
-    <desc lang="zh">Moon adores 'Adelie penguins' and believes love should be as pure and devoted as theirs. When she meets Adley, dressed in a penguin costume, she wonders if he might be her destined partner.</desc>
-  </programme>
-  <programme channel="1298" start="20261226210000 +0800" stop="20261226224000 +0800">
-    <title lang="zh">金童</title>
-    <desc lang="zh">Fallen boxing star "Golden Boy" Chang Li, after a decade in prison, must reconnect with the son he has never met. He rediscovers his purpose and returns to the ring to become the father his son deserves.</desc>
-  </programme>
-  <programme channel="1298" start="20261226224000 +0800" stop="20261227002000 +0800">
-    <title lang="zh">All Suspects</title>
-    <desc lang="zh">A policeman on leave checks into a B&amp;amp;B with a detective novelist, a drifter and a pianist. When the owner and receptionist turn up dead, every guest becomes both suspect and sleuth...</desc>
-  </programme>
-  <programme channel="1298" start="20261227002000 +0800" stop="20261227015000 +0800">
-    <title lang="zh">Endless Battle</title>
-    <desc lang="zh">Two brothers, a drug lord and a police officer, are involved in a drug cartel's turf battle. After the younger brother's hidden identity as a drug lord is unveiled, an endless battle begins.</desc>
-  </programme>
-  <programme channel="1298" start="20261227015000 +0800" stop="20261227033000 +0800">
-    <title lang="zh">Time Still Turns the Pages</title>
-    <desc lang="zh">High school teacher Cheng finds a suicide note, triggering his childhood memories. He strives to prevent the suicide tragedy, while dealing with his wife's divorce request and his father's illness.</desc>
-  </programme>
-  <programme channel="1298" start="20261227033000 +0800" stop="20261227051500 +0800">
-    <title lang="zh">Red Line</title>
-    <desc lang="zh">A former professional racer falls into despair after causing his brother's death. He meets Dr. Hui &amp;amp; becomes an ambulance driver. Meanwhile, his friends uncover the truth behind his brother's accident.</desc>
-  </programme>
-  <programme channel="1298" start="20261227051500 +0800" stop="20261227070500 +0800">
-    <title lang="zh">We are Family</title>
-    <desc lang="zh">"Rent-a-Family" offers relatives for rent and in the process, the trio rendering such services discover the complexities of family relationships, forging deeper connections along the way.</desc>
-  </programme>
-  <programme channel="1298" start="20261227070500 +0800" stop="20261227093000 +0800">
-    <title lang="zh">唐探1900</title>
-    <desc lang="zh">In 1900s San Francisco, the murder of a white woman in Chinatown ignites public outrage. Two Chinese detectives race against time to uncover the true killer amid mounting tension and danger.</desc>
-  </programme>
-  <programme channel="1298" start="20261227093000 +0800" stop="20261227114500 +0800">
-    <title lang="zh">Ride On</title>
-    <desc lang="zh">Master Luo, a retired stuntman, trains his beloved horse Red Hare to be a stunt horse. But due to his debts, he might lose his horse, so he seeks help from his estranged daughter &amp;amp; her boyfriend.</desc>
-  </programme>
-  <programme channel="1298" start="20261227114500 +0800" stop="20261227134500 +0800">
-    <title lang="zh">Montages of a Modern Motherhood</title>
-    <desc lang="zh">Shu Zhen's life takes a downturn after giving birth. Exhausted by childcare, ignored by her husband and burdened by in-laws and work, she endures lonely nights. Will dawn bring her hope or despair?</desc>
-  </programme>
-  <programme channel="1298" start="20261227134500 +0800" stop="20261227152000 +0800">
-    <title lang="zh">Sixty Million Dollar Man</title>
-    <desc lang="zh">After being discovered flirting with his boss' daughter, Sing gets blown up, but later gets relived as his professor transforms him to be a cyborg of household products.</desc>
-  </programme>
-  <programme channel="1298" start="20261227152000 +0800" stop="20261227172000 +0800">
-    <title lang="zh">Ultimate Revenge</title>
-    <desc lang="zh">A series of jewellery heists rocks the city. As Officer Cheng Zhi Bun hunts the culprits, he discovers the gang leaders are the long-wanted Yuen brothers, unearthing a buried secret.</desc>
-  </programme>
-  <programme channel="1298" start="20261227172000 +0800" stop="20261227192000 +0800">
-    <title lang="zh">True Love For Once In My Life</title>
-    <desc lang="zh">Sabrina's deep love for Andrew is shattered by his affair which ends their marriage. Years later, she returns to care for him as he is diagnosed with cancer, believing that true love comes only once.</desc>
-  </programme>
-  <programme channel="1298" start="20261227192000 +0800" stop="20261227210000 +0800">
-    <title lang="zh">Reunion Dinner</title>
-    <desc lang="zh">When an engaged couple is requested to invite their parents for a CNY client event, the fiance - who is estranged from his mother, fakes a family. However, things spiral out of control.</desc>
-  </programme>
-  <programme channel="1298" start="20261227210000 +0800" stop="20261227225000 +0800">
-    <title lang="zh">Fight For Tomorrow</title>
-    <desc lang="zh">Former triad boss Shek seeks a new life after prison, until his son's street fight reveals the rival's father is the ally who put him away. Their sons must settle the score in the boxing final.</desc>
-  </programme>
-  <programme channel="1298" start="20261227225000 +0800" stop="20261228004000 +0800">
-    <title lang="zh">说笑之人</title>
-    <desc lang="zh">Mancer cares for his intellectually challenged father Wah. When Mancer finds solace in stand-up comedy, he turns his life's hardships into comedic gold, from school ridicule to pandemic woes.</desc>
-  </programme>
-  <programme channel="1298" start="20261228004000 +0800" stop="20261228025000 +0800">
-    <title lang="zh">镖人：风起大漠</title>
-    <desc lang="zh">Fugitive bounty hunter Dao Ma escorts the most wanted fugitive across the desert to Chang'an, only to be drawn into a plot that threatens war between the imperial court and the martial world.</desc>
-  </programme>
-  <programme channel="1298" start="20261228025000 +0800" stop="20261228044000 +0800">
-    <title lang="zh">Dead Talents Society</title>
-    <desc lang="zh">Newbie ghost Rookie must prove herself in the afterlife by delivering spectacular scares. A washed-up ghost diva and her agent help her battle to earn her haunting licence, or else she will vanish.</desc>
-  </programme>
-  <programme channel="1298" start="20261228044000 +0800" stop="20261228061000 +0800">
-    <title lang="zh">Valley Of The Shadow Of Death</title>
-    <desc lang="zh">Years after his daughter's tragic death from assault, the offender resurfaces in church to ask for forgiveness. Torn between his faith and humanity, Pastor Leung faces a profound test.</desc>
-  </programme>
-  <programme channel="1298" start="20261228061000 +0800" stop="20261228080500 +0800">
-    <title lang="zh">Someday or One Day</title>
-    <desc lang="zh">Adapted from a TV series, the movie follows Huang as she mourns for her boyfriend's death and receives a mysterious cassette player to travel back in time. Will she be able to change his destiny?</desc>
-  </programme>
-  <programme channel="1298" start="20261228080500 +0800" stop="20261228102000 +0800">
-    <title lang="zh">Tiger Wolf Rabbit</title>
-    <desc lang="zh">Three devastated parents unite after their children are abducted. Driven by grief and rage, they hunt down a brutal trafficking syndicate to bring their children home alive.</desc>
-  </programme>
-  <programme channel="1298" start="20261228102000 +0800" stop="20261228121500 +0800">
-    <title lang="zh">An Abandoned Team</title>
-    <desc lang="zh">Uncle Jia is bad tempered and lives alone. He decides to end his life as he feels hopeless but is saved by a stray dog and an animal welfare volunteer, allowing him to rediscover his purpose in life.</desc>
-  </programme>
-  <programme channel="1298" start="20261228121500 +0800" stop="20261228140500 +0800">
-    <title lang="zh">Fight For Tomorrow</title>
-    <desc lang="zh">Former triad boss Shek seeks a new life after prison, until his son's street fight reveals the rival's father is the ally who put him away. Their sons must settle the score in the boxing final.</desc>
-  </programme>
-  <programme channel="1298" start="20261228140500 +0800" stop="20261228155000 +0800">
-    <title lang="zh">Vital Signs</title>
-    <desc lang="zh">Paramedic Wang partners with Ma after being assigned to a new station. Though he clashes with Ma's unconventional methods, Wang soon rediscovers the true mission of a paramedic - saving every life.</desc>
-  </programme>
-  <programme channel="1298" start="20261228155000 +0800" stop="20261228172500 +0800">
-    <title lang="zh">Forbidden City Cop</title>
-    <desc lang="zh">A huge hit in the HK, this typical Stephen Chow movie combines history, science fiction, martial arts &amp;amp; comedy elements makes it a fun watch.</desc>
-  </programme>
-  <programme channel="1298" start="20261228172500 +0800" stop="20261228191500 +0800">
-    <title lang="zh">The Panda Plan: Magical Tribe</title>
-    <desc lang="zh">Superstar Jackie Chan and panda Hu Hu are ambushed by robbers during their journey. In the chaos, they plunge off a cliff and discover a mysterious, isolated tribe hidden from the outside world.</desc>
-  </programme>
-  <programme channel="1298" start="20261228191500 +0800" stop="20261228210000 +0800">
-    <title lang="zh">Good Game</title>
-    <desc lang="zh">A desperate internet cafe owner recruits his daughter, a washed-up action star and a failed pro gamer to form a ragtag esports team—all for a HK$500k tournament and one last, no-regrets shot.</desc>
-  </programme>
-  <programme channel="1298" start="20261228210000 +0800" stop="20261228232500 +0800">
-    <title lang="zh">Leap</title>
-    <desc lang="zh">At the 2008 Beijing Olympics, former volleyball legend Lang Ping coached Team USA to a controversial win over China. She later returned to rebuild China's team and won gold at Rio 2016.</desc>
-  </programme>
-  <programme channel="1298" start="20261228232500 +0800" stop="20261229000000 +0800">
-    <title lang="zh">The Moon Thieves</title>
-    <desc lang="zh">A crooked watch dealer gathers a team of thieves to steal three luxury watches in Tokyo. Their plan alters upon finding the legendary 'Moonwatch', leading to a perilous heist amidst a yakuza pursuit.</desc>
   </programme>
   <programme channel="1951" start="20261222010000 +0800" stop="20261222020000 +0800">
     <title lang="zh">Don't Worry! IT'S OK Ep68</title>
@@ -155530,6 +155181,206 @@
   </programme>
   <programme channel="四川卫视" start="20261222234900 +0800" stop="20261222235900 +0800">
     <title lang="zh">偏爱之恋2</title>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222012000 +0800" stop="20261222032500 +0800">
+    <title lang="zh">戴假髮的人</title>
+    <desc lang="zh">孟中是一位成功的律師。在調查一宗案件時，他遇見一名神秘女孩，從而喚醒二十年前一個雨夜的記憶，也逐步揭開一段塵封多年的驚人秘密......</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222032500 +0800" stop="20261222052500 +0800">
+    <title lang="zh">Leio</title>
+    <desc lang="zh">一名過氣歌手回鄉奔喪並順道參加一場鑽井大賽，除了拯救家鄉乾旱的土地，更希望贏得百萬現金大獎。但他和其他參賽者都不知道，在這片乾涸的土地下，竟潛藏著兇猛無比的致命巨獸，準備將人類生吞活剝！</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222052500 +0800" stop="20261222071500 +0800">
+    <title lang="zh">九品芝麻官</title>
+    <desc lang="zh">包龍星起初為清朝九品候補知縣《九品芝麻官》，號稱青天的包拯後裔，卻無包拯維護公義的精神，接受地方土豪的賄賂而誣害忠良，以至人人喊打。後來痛改前非，為一名含冤被判處死刑的女子申冤，歷盡千辛萬苦上燕京告禦狀，最後被封為八府巡按，在公堂辯論打敗惡勢力，告大白於天下。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222071500 +0800" stop="20261222091000 +0800">
+    <title lang="zh">刺蝟</title>
+    <desc lang="zh">王戰團行為古怪，偶爾顯得瘋癲。他的侄兒因口吃而深感自卑，兩人卻因此成為彼此唯一的依靠。這對不被理解的異類攜手挑戰傳統家庭的期望與社會偏見，在尋找各自人生道路的過程中，彼此支援和激勵。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222091000 +0800" stop="20261222110500 +0800">
+    <title lang="zh">狼群</title>
+    <desc lang="zh">老刁率領的「狼群小隊」是一隊長期在外國行事的僱傭兵，某次執行任務的過程中，意外發現一股恐怖勢力企圖炸毀國家能源命脈！老刁臨危受命，率領隊員出擊。危機迫在眉睫，「狼群小隊」能否化險為夷？</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222110500 +0800" stop="20261222124500 +0800">
+    <title lang="zh">無名指</title>
+    <desc lang="zh">前壁球冠軍鄧叔彥與妻子正面臨人生的嚴峻考驗，就是女兒罹患罕見脊椎疾病，母親也同時確診癌症。多年後，當這個家庭在堅持與放棄之間掙扎時，一個微小卻充滿力量的希望悄然出現 — 女兒尾指輕輕顫動，讓他們重新找回了彼此的連結。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222124500 +0800" stop="20261222143500 +0800">
+    <title lang="zh">李茂扮太子</title>
+    <desc lang="zh">小捕快李茂與富家女成婚後，卻得不到妻子父母的認同。一天，李茂意外地發現自己的相貌竟與太子相同！由於李茂想在宮中獲得晉升，而太子又想出宮獲得自由，二人決定交換身份，但卻被捲入尚書的陰謀裡…</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222143500 +0800" stop="20261222165000 +0800">
+    <title lang="zh">怒火</title>
+    <desc lang="zh">警方圍捕毒梟時，竟突然殺出一群蒙面神秘悍匪，他們不但劫走毒品，更屠殺在場眾警！重案組督察張祟邦親睹屍橫遍野，悲憤交雜。連夜調查下，發現殺警辣手的主謀竟是昔日戰友邱剛敖。而當日將他推入罪惡深淵的人，卻正是邦！二人的恩怨，也是時候來個了斷……</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222165000 +0800" stop="20261222185500 +0800">
+    <title lang="zh">分手說愛你</title>
+    <desc lang="zh">Joe 是一個十分懶散的人，但為了與女友 Flora復合，認真地透過神秘網站 BreakUpClub.Asia 來拆散其他情侶，同時私下拍了他們從相戀、分手再復合的故事，交給黃真真導演作為她的電影題材。另一方面，本來打算助 Joe 與 Flora 復合的好友，也與女友鬧得情海翻波。可惜 Flora 因工作的關係與型男畫家搭上，二人再一次面臨分手...</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222185500 +0800" stop="20261222210000 +0800">
+    <title lang="zh">世間有她</title>
+    <desc lang="zh">2020年新冠疫情來襲，三位女性在前景不明朗的困境中，各自與朋友和家人找尋出路。從家裡的難題到感情關係的掙扎，還有工作上的鬥爭，這三位女性都堅強地在困境中找尋出路。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222210000 +0800" stop="20261222230000 +0800">
+    <title lang="zh">斷網</title>
+    <desc lang="zh">駭客發動大規模的網路襲擊，幸得網路保安主任卓家俊利用自己研發的防火牆化解危機。怎料病毒攻擊原是由家俊上司所操控，家俊亦同時誤墮其洗黑錢圈套，為證清白，二人展開激烈的網路攻防。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261222230000 +0800" stop="20261222010000 +0800">
+    <title lang="zh">感動她77次</title>
+    <desc lang="zh">回覆單身的Eva寄情工作，但Adam仍對她念念不忘，希望藉著感動她77次以彌補過失。可是Eva遇上泰國男神展開追求，讓本已復雜的關係節外生枝。此時Eva的媽媽突然病危，Eva為成全母親的心願，考慮走進婚姻。Ａdam能否趁機挽回真愛？</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223004000 +0800" stop="20261223022500 +0800">
+    <title lang="zh">搜救</title>
+    <desc lang="zh">寒冬季節，阿德一家自駕遊到長白山旅行，途中卻因走失其八歲兒子而樂極生悲。阿德向當地派出所求助，可惜孩子仍未找到。即使黃金救援時間已過去，阿德和救援隊伍仍堅持繼續搜救任務。最後又能否順利拯救兒子？</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223022500 +0800" stop="20261223043000 +0800">
+    <title lang="zh">懸崖之上</title>
+    <desc lang="zh">本片是名導演張藝謀的第一部間諜懸疑片，講述1932年四名共產黨特工小組，在日本偽滿洲國內執行秘密任務的故事。由於叛徒的出賣，特工小組被敵人佈下羅網，四人分組行動，可惜都被四面八方的威脅所包圍。立於“懸崖之上”的行動小組能完成任務嗎？</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223043000 +0800" stop="20261223063500 +0800">
+    <title lang="zh">賭神２</title>
+    <desc lang="zh">賭神高進退出賭壇，與妻子過著隱居生活。但野心勃勃的台灣幫主蓄意要成為新賭神，不惜殺害其懷孕的妻子，迫高進重出江湖，然後消滅他。高進懷著悲憤的心情，決定與幫主決戰，替妻兒報仇。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223063500 +0800" stop="20261223083500 +0800">
+    <title lang="zh">火拼</title>
+    <desc lang="zh">油尖旺一帶突發連環珠寶劫案，人心惶惶。衝鋒隊組長鄭志斌臨危受命，率隊追捕，幾番交手後驚覺匪首竟是潛逃多年、惡名昭彰的阮氏兄弟。隨著調查深入，新仇舊恨交織，隊員張家和因殺兄之仇難以釋懷，情緒逐漸失控。一場慘烈火拼一觸即發，揭開塵封多年的驚天秘密。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223083500 +0800" stop="20261223102000 +0800">
+    <title lang="zh">醬園弄·懸案</title>
+    <desc lang="zh">1945年，上海「醬園弄」發生駭人血案。瘦弱女子詹週氏因不堪長期遭受家暴與淩辱，絕望中手刃親夫十六段，並留在現場束手就擒。案情看似明朗，卻疑點重重。隨著真相層層揭開，這樁懸案竟牽出一場改寫眾人命運的驚天反轉，詹週氏的人生也迎來意想不到的結局。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223102000 +0800" stop="20261223121500 +0800">
+    <title lang="zh">窗前明月，咣！</title>
+    <desc lang="zh">頂級律師的秘密幽會，卻因酒店房間裡離奇出現的一具屍體，瞬間淪為無法回頭的噩夢。為了掩蓋真相，他的每一步都讓一切變得更加混亂。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223121500 +0800" stop="20261223135500 +0800">
+    <title lang="zh">闔家辣</title>
+    <desc lang="zh">新冠病毒疫情爆發，令Coba在家工作，成天與家人發生爭執。Coba決定將母親的手工辣椒醬變成潮物，企圖轉移家人視線避免爭吵。Coba的父母和姑媽一起製作手工辣椒醬，並在社交平台上放售，其後辣椒醬大賣，成績更令大家喜出望外。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223135500 +0800" stop="20261223153000 +0800">
+    <title lang="zh">裡應外合</title>
+    <desc lang="zh">獸醫職員澤明因一場醫療糾紛陷入死局，在生死一線間，他墜入了夢境與神話交織的超現實維度。神秘老人的指引並未終結危機，反而將他推向一場殘酷的魔幻生存考驗。往事的迴響與異界的謎團交織纏繞，澤明在虛實交錯的血色鬥爭中尋求覺醒。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223153000 +0800" stop="20261223171500 +0800">
+    <title lang="zh">72家租客</title>
+    <desc lang="zh">哈公與石堅本為一對結拜兄弟，二人同時愛上小桃紅。最後，因為小桃紅下嫁於哈公，石堅因此懷恨在心，從此在生意上與哈公互不相讓，各出其謀鬥個你死我活。直至四十年後，二人的種種恩怨，最終因為大業主強收物業的問題，而漸漸得到化解。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223171500 +0800" stop="20261223190500 +0800">
+    <title lang="zh">暗殺風暴</title>
+    <desc lang="zh">在某城市，連環殺人案的兇手發放「死亡通知單」預告所有人，將在何時以何罪向何人執行死刑。即使收到通知單的人報案，得到警方的貼身保護，兇手照樣能突破重圍，手刃受刑人。警方為此成立了特別專案小組，卻同時揭發背後還隱藏著更大的陰謀。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223190500 +0800" stop="20261223210000 +0800">
+    <title lang="zh">8塊錢富豪</title>
+    <desc lang="zh">一名落魄的畫家意外獲得一個能無限產生8塊錢鈔票的神奇錢包，讓他從生活窘迫一躍成為暴富。這個奇跡究竟是福還是禍？</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223210000 +0800" stop="20261223225000 +0800">
+    <title lang="zh">韓城攻略</title>
+    <desc lang="zh">特工林貴仁隸屬日本國防外務科特別偵緝組，他與一名飛賊聯手，試圖竊取兩塊美金偽鈔電版。然而，當電版被美國大使館人員盜走並帶到韓國後，整個事件變得更加複雜棘手。</desc>
+  </programme>
+  <programme channel="天映頻道電影" start="20261223225000 +0800" stop="20261223005000 +0800">
+    <title lang="zh">過家家</title>
+    <desc lang="zh">患有失智症的孤獨老房東任繼青，將租客與鄰居錯認成家人。五個毫無血緣關係的人在同一屋簷下組成「臨時家庭」，在相處中的碰撞與扶持下收穫溫情與治癒，共同為這位糊塗又偏執的老頭搭建起一段笑淚交織、充滿溫暖的過家家生活。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222012000 +0800" stop="20261222032500 +0800">
+    <title lang="zh">戴假髮的人</title>
+    <desc lang="zh">孟中是一位成功的律師。在調查一宗案件時，他遇見一名神秘女孩，從而喚醒二十年前一個雨夜的記憶，也逐步揭開一段塵封多年的驚人秘密......</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222032500 +0800" stop="20261222052500 +0800">
+    <title lang="zh">Leio</title>
+    <desc lang="zh">一名過氣歌手回鄉奔喪並順道參加一場鑽井大賽，除了拯救家鄉乾旱的土地，更希望贏得百萬現金大獎。但他和其他參賽者都不知道，在這片乾涸的土地下，竟潛藏著兇猛無比的致命巨獸，準備將人類生吞活剝！</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222052500 +0800" stop="20261222071500 +0800">
+    <title lang="zh">九品芝麻官</title>
+    <desc lang="zh">包龍星起初為清朝九品候補知縣《九品芝麻官》，號稱青天的包拯後裔，卻無包拯維護公義的精神，接受地方土豪的賄賂而誣害忠良，以至人人喊打。後來痛改前非，為一名含冤被判處死刑的女子申冤，歷盡千辛萬苦上燕京告禦狀，最後被封為八府巡按，在公堂辯論打敗惡勢力，告大白於天下。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222071500 +0800" stop="20261222091000 +0800">
+    <title lang="zh">刺蝟</title>
+    <desc lang="zh">王戰團行為古怪，偶爾顯得瘋癲。他的侄兒因口吃而深感自卑，兩人卻因此成為彼此唯一的依靠。這對不被理解的異類攜手挑戰傳統家庭的期望與社會偏見，在尋找各自人生道路的過程中，彼此支援和激勵。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222091000 +0800" stop="20261222110500 +0800">
+    <title lang="zh">狼群</title>
+    <desc lang="zh">老刁率領的「狼群小隊」是一隊長期在外國行事的僱傭兵，某次執行任務的過程中，意外發現一股恐怖勢力企圖炸毀國家能源命脈！老刁臨危受命，率領隊員出擊。危機迫在眉睫，「狼群小隊」能否化險為夷？</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222110500 +0800" stop="20261222124500 +0800">
+    <title lang="zh">無名指</title>
+    <desc lang="zh">前壁球冠軍鄧叔彥與妻子正面臨人生的嚴峻考驗，就是女兒罹患罕見脊椎疾病，母親也同時確診癌症。多年後，當這個家庭在堅持與放棄之間掙扎時，一個微小卻充滿力量的希望悄然出現 — 女兒尾指輕輕顫動，讓他們重新找回了彼此的連結。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222124500 +0800" stop="20261222143500 +0800">
+    <title lang="zh">李茂扮太子</title>
+    <desc lang="zh">小捕快李茂與富家女成婚後，卻得不到妻子父母的認同。一天，李茂意外地發現自己的相貌竟與太子相同！由於李茂想在宮中獲得晉升，而太子又想出宮獲得自由，二人決定交換身份，但卻被捲入尚書的陰謀裡…</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222143500 +0800" stop="20261222165000 +0800">
+    <title lang="zh">怒火</title>
+    <desc lang="zh">警方圍捕毒梟時，竟突然殺出一群蒙面神秘悍匪，他們不但劫走毒品，更屠殺在場眾警！重案組督察張祟邦親睹屍橫遍野，悲憤交雜。連夜調查下，發現殺警辣手的主謀竟是昔日戰友邱剛敖。而當日將他推入罪惡深淵的人，卻正是邦！二人的恩怨，也是時候來個了斷……</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222165000 +0800" stop="20261222185500 +0800">
+    <title lang="zh">分手說愛你</title>
+    <desc lang="zh">Joe 是一個十分懶散的人，但為了與女友 Flora復合，認真地透過神秘網站 BreakUpClub.Asia 來拆散其他情侶，同時私下拍了他們從相戀、分手再復合的故事，交給黃真真導演作為她的電影題材。另一方面，本來打算助 Joe 與 Flora 復合的好友，也與女友鬧得情海翻波。可惜 Flora 因工作的關係與型男畫家搭上，二人再一次面臨分手...</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222185500 +0800" stop="20261222210000 +0800">
+    <title lang="zh">世間有她</title>
+    <desc lang="zh">2020年新冠疫情來襲，三位女性在前景不明朗的困境中，各自與朋友和家人找尋出路。從家裡的難題到感情關係的掙扎，還有工作上的鬥爭，這三位女性都堅強地在困境中找尋出路。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222210000 +0800" stop="20261222230000 +0800">
+    <title lang="zh">斷網</title>
+    <desc lang="zh">駭客發動大規模的網路襲擊，幸得網路保安主任卓家俊利用自己研發的防火牆化解危機。怎料病毒攻擊原是由家俊上司所操控，家俊亦同時誤墮其洗黑錢圈套，為證清白，二人展開激烈的網路攻防。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261222230000 +0800" stop="20261222010000 +0800">
+    <title lang="zh">感動她77次</title>
+    <desc lang="zh">回覆單身的Eva寄情工作，但Adam仍對她念念不忘，希望藉著感動她77次以彌補過失。可是Eva遇上泰國男神展開追求，讓本已復雜的關係節外生枝。此時Eva的媽媽突然病危，Eva為成全母親的心願，考慮走進婚姻。Ａdam能否趁機挽回真愛？</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223004000 +0800" stop="20261223022500 +0800">
+    <title lang="zh">搜救</title>
+    <desc lang="zh">寒冬季節，阿德一家自駕遊到長白山旅行，途中卻因走失其八歲兒子而樂極生悲。阿德向當地派出所求助，可惜孩子仍未找到。即使黃金救援時間已過去，阿德和救援隊伍仍堅持繼續搜救任務。最後又能否順利拯救兒子？</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223022500 +0800" stop="20261223043000 +0800">
+    <title lang="zh">懸崖之上</title>
+    <desc lang="zh">本片是名導演張藝謀的第一部間諜懸疑片，講述1932年四名共產黨特工小組，在日本偽滿洲國內執行秘密任務的故事。由於叛徒的出賣，特工小組被敵人佈下羅網，四人分組行動，可惜都被四面八方的威脅所包圍。立於“懸崖之上”的行動小組能完成任務嗎？</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223043000 +0800" stop="20261223063500 +0800">
+    <title lang="zh">賭神２</title>
+    <desc lang="zh">賭神高進退出賭壇，與妻子過著隱居生活。但野心勃勃的台灣幫主蓄意要成為新賭神，不惜殺害其懷孕的妻子，迫高進重出江湖，然後消滅他。高進懷著悲憤的心情，決定與幫主決戰，替妻兒報仇。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223063500 +0800" stop="20261223083500 +0800">
+    <title lang="zh">火拼</title>
+    <desc lang="zh">油尖旺一帶突發連環珠寶劫案，人心惶惶。衝鋒隊組長鄭志斌臨危受命，率隊追捕，幾番交手後驚覺匪首竟是潛逃多年、惡名昭彰的阮氏兄弟。隨著調查深入，新仇舊恨交織，隊員張家和因殺兄之仇難以釋懷，情緒逐漸失控。一場慘烈火拼一觸即發，揭開塵封多年的驚天秘密。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223083500 +0800" stop="20261223102000 +0800">
+    <title lang="zh">醬園弄·懸案</title>
+    <desc lang="zh">1945年，上海「醬園弄」發生駭人血案。瘦弱女子詹週氏因不堪長期遭受家暴與淩辱，絕望中手刃親夫十六段，並留在現場束手就擒。案情看似明朗，卻疑點重重。隨著真相層層揭開，這樁懸案竟牽出一場改寫眾人命運的驚天反轉，詹週氏的人生也迎來意想不到的結局。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223102000 +0800" stop="20261223121500 +0800">
+    <title lang="zh">窗前明月，咣！</title>
+    <desc lang="zh">頂級律師的秘密幽會，卻因酒店房間裡離奇出現的一具屍體，瞬間淪為無法回頭的噩夢。為了掩蓋真相，他的每一步都讓一切變得更加混亂。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223121500 +0800" stop="20261223135500 +0800">
+    <title lang="zh">闔家辣</title>
+    <desc lang="zh">新冠病毒疫情爆發，令Coba在家工作，成天與家人發生爭執。Coba決定將母親的手工辣椒醬變成潮物，企圖轉移家人視線避免爭吵。Coba的父母和姑媽一起製作手工辣椒醬，並在社交平台上放售，其後辣椒醬大賣，成績更令大家喜出望外。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223135500 +0800" stop="20261223153000 +0800">
+    <title lang="zh">裡應外合</title>
+    <desc lang="zh">獸醫職員澤明因一場醫療糾紛陷入死局，在生死一線間，他墜入了夢境與神話交織的超現實維度。神秘老人的指引並未終結危機，反而將他推向一場殘酷的魔幻生存考驗。往事的迴響與異界的謎團交織纏繞，澤明在虛實交錯的血色鬥爭中尋求覺醒。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223153000 +0800" stop="20261223171500 +0800">
+    <title lang="zh">72家租客</title>
+    <desc lang="zh">哈公與石堅本為一對結拜兄弟，二人同時愛上小桃紅。最後，因為小桃紅下嫁於哈公，石堅因此懷恨在心，從此在生意上與哈公互不相讓，各出其謀鬥個你死我活。直至四十年後，二人的種種恩怨，最終因為大業主強收物業的問題，而漸漸得到化解。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223171500 +0800" stop="20261223190500 +0800">
+    <title lang="zh">暗殺風暴</title>
+    <desc lang="zh">在某城市，連環殺人案的兇手發放「死亡通知單」預告所有人，將在何時以何罪向何人執行死刑。即使收到通知單的人報案，得到警方的貼身保護，兇手照樣能突破重圍，手刃受刑人。警方為此成立了特別專案小組，卻同時揭發背後還隱藏著更大的陰謀。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223190500 +0800" stop="20261223210000 +0800">
+    <title lang="zh">8塊錢富豪</title>
+    <desc lang="zh">一名落魄的畫家意外獲得一個能無限產生8塊錢鈔票的神奇錢包，讓他從生活窘迫一躍成為暴富。這個奇跡究竟是福還是禍？</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223210000 +0800" stop="20261223225000 +0800">
+    <title lang="zh">韓城攻略</title>
+    <desc lang="zh">特工林貴仁隸屬日本國防外務科特別偵緝組，他與一名飛賊聯手，試圖竊取兩塊美金偽鈔電版。然而，當電版被美國大使館人員盜走並帶到韓國後，整個事件變得更加複雜棘手。</desc>
+  </programme>
+  <programme channel="天映频道" start="20261223225000 +0800" stop="20261223005000 +0800">
+    <title lang="zh">過家家</title>
+    <desc lang="zh">患有失智症的孤獨老房東任繼青，將租客與鄰居錯認成家人。五個毫無血緣關係的人在同一屋簷下組成「臨時家庭」，在相處中的碰撞與扶持下收穫溫情與治癒，共同為這位糊塗又偏執的老頭搭建起一段笑淚交織、充滿溫暖的過家家生活。</desc>
   </programme>
   <programme channel="天津卫视" start="20261222002600 +0800" stop="20261222032000 +0800">
     <title lang="zh">六姊妹(8)</title>
