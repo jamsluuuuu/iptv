@@ -188,6 +188,8 @@ https://mursor.ottiptv.cc/mcp/shanxiws.m3u8?userid=625559087&sign=6e2f6d4ee50438
 https://mursor.ottiptv.cc/mcp/shanxi.m3u8?userid=625559087&sign=b3e1e2a37904b5110afe95905ea8f57c3b4243f5bf066c72e6ddc1bdf27ba67dfaccd677812d4d65f8d4276dbee349f744d66c04edeae1ad85ba3ed6788bfc5f1560b2a7683fc3234429e4fa98&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-name="贵州卫视" group-title="省级卫视" tvg-id="贵州卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",贵州卫视
 https://mursor.ottiptv.cc/mcp/guizhou.m3u8?userid=625559087&sign=1a85de6e3896311da8c9835dde66e6821bf3b0ce6b47220d9770eb4108065eb0c8d92f9b6d9cda72b30eb6337842c9036bcc67c76cb9423fe93692bcf847a7bd45a92d3149e8c4d42081802fba9a&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1 tvg-name="贵州卫视4K" group-title="省级卫视" tvg-id="贵州卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",贵州卫视4K
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="省级卫视" tvg-id="云南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
 https://mursor.ottiptv.cc/mcp/yunnan.m3u8?userid=625559087&sign=e9e167a7327d79036a26f797beebb10827df9f5a6cc9e7eb27e10c2e780782777371309f7e2a881fce0ad40e638d0aa608a8b91b7e7d1c7f213ab9483caa245dc7037666489e12c3369fe8b4ff&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-name="广西卫视" group-title="省级卫视" tvg-id="广西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",广西卫视
