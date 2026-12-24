@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 06:13:32",
+  "generated_at": "2026-12-24 08:03:38",
   "total": 418,
   "counts": {
     "ok": 165,
@@ -8,7 +8,7 @@
     "unverified": 250
   },
   "last_check": "2026-12-24 06:13:26",
-  "last_search": "2026-12-23 07:57:18",
+  "last_search": "2026-12-24 07:57:21",
   "channels": [
     {
       "name": "CCTV-1 综合",
@@ -3775,16 +3775,6 @@
   ],
   "replacements": [
     {
-      "name": "江西卫视",
-      "old_url": "https://outlivecloud-cdn.ysp.cctv.cn/AB3CB97A32C533666941E91554D0D3A61361E75CCE8603A813FA2D61B2C17F8B1E0D92C1ABAAB745BEBDF794C31A8541469CBB2C71B1BF9B1B7049577D4D4D9CB47046FA82CFC4F58797943CB07B91CD984B686E5A1809CE1FFDED286F2FBC28EF37FB7EC9E63414E4A52259254E255B1C675E5A6A650314B7C93EB803C74A062ADEAC8E50562903D5EC2D2A2AD6A32E63C6BE12DCC4C8E3FF2CCB2F37CD6FE3/2024061703.m3u8?from=player&svrtime=1795073539&pid=600002503&cdn=5401",
-      "new_url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "at": "2026-11-19 07:57:12",
-      "reason": "search-new: 更快 7471ms -> 620ms",
-      "source": "zilong7728",
-      "resolution": "1920x1080",
-      "open_ms": 620
-    },
-    {
       "name": "河北卫视",
       "old_url": "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
       "new_url": "http://120.76.248.139/live/bfgd/4200000108.m3u8",
@@ -3973,6 +3963,16 @@
       "source": "zilong7728",
       "resolution": "1920x1080",
       "open_ms": 657
+    },
+    {
+      "name": "香港-凤凰资讯台",
+      "old_url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx",
+      "new_url": "http://r.jdshipin.com/0Rp07",
+      "at": "2026-12-24 07:57:21",
+      "reason": "search-new: 更快 2801ms -> 1379ms",
+      "source": "zilong7728",
+      "resolution": "1920x1080",
+      "open_ms": 1379
     }
   ],
   "deletion_requests": [

@@ -1,4 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/jamsluuuuu/iptv/main/epg.xml"
+# 2026-12-24 08:01 搜源替换（更快/更清）：香港-凤凰资讯台 更快 2801ms -> 1379ms，新源 http://r.jdshipin.com/0Rp07（zilong7728，两时点核验通过）
 #EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视频道" tvg-id="545932" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_1_%E7%BB%BC%E5%90%88.png",CCTV-1 综合
 https://mursor.ottiptv.cc/mcp/cctv1.m3u8?userid=625559087&sign=7d9b16f05252be3f530aa8db9c1267d2de54167e5dfb71614817ec390d1907119481b05d901fed564df8d685048eefe9c778bd1df9214e74c0d726c53bf84006c678491e6960f5c022483aaa&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-name="CCTV-2 财经" group-title="央视频道" tvg-id="545933" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_2_%E8%B4%A2%E7%BB%8F.png",CCTV-2 财经
@@ -706,7 +707,7 @@ https://hami.gxdx.org/hami/1841.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 #EXTINF:-1 tvg-name="镜电视新闻台" group-title="新闻频道" tvg-id="456587" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@239@2006_20230119100452.png",镜电视新闻台
 https://hami.gxdx.org/hami/2006.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="香港-凤凰资讯台" group-title="新闻频道" tvg-id="410355" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png",香港-凤凰资讯台
-http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
+http://r.jdshipin.com/0Rp07
 #EXTINF:-1 tvg-name="香港-TVB娱乐新闻台" group-title="新闻频道" tvg-id="368323" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB%E5%8F%B0.png",香港-TVB娱乐新闻台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 #EXTINF:-1 tvg-name="香港-HOY资讯台" group-title="新闻频道" tvg-id="香港-HOY资讯台" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%A6%99%E6%B8%AF-HOY%E8%B5%84%E8%AE%AF%E5%8F%B0.png",香港-HOY资讯台
