@@ -299,7 +299,7 @@ http://50.7.38.210:8072/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=1172057027
 #EXTINF:-1 tvg-name="東森幼幼HD" group-title="台湾电视（SMT）" tvg-id="456525" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%9D%B1%E6%A3%AE%E5%B9%BC%E5%B9%BCHD.png",東森幼幼HD
 http://50.7.38.210:8072/yoyo_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="中天亞洲台" group-title="台湾电视（SMT）" tvg-id="410372" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/424_144.png",中天亞洲台
-http://live.yiwo.uk:50002/index.m3u8?pid=4gtv-4gtv109&sd=1080&proxy=false&token=yiwo
+http://176868.cloud/963bb668645fa5c715b2b6579036dd2e/1f57f5ce5cc25280b5ae2291bf2b1d20/df9de79339b28103f8aa99a2276626ff/index.m3u8
 #EXTINF:-1 tvg-name="中天娛樂HD" group-title="台湾电视（SMT）" tvg-id="456539" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%AD%E5%A4%A9%E5%A8%B1%E4%B9%90.png",中天娛樂HD
 http://50.7.38.210:8072/ctient/playlist.m3u8
 #EXTINF:-1 tvg-name="中天綜合HD" group-title="台湾电视（SMT）" tvg-id="456536" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88.png",中天綜合HD
