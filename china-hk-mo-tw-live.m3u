@@ -331,7 +331,7 @@ http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=
 #EXTINF:-1 tvg-name="HBO原創" group-title="台湾电视（SMT）" tvg-id="456657" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/HBO%E5%8E%9F%E5%89%B5.png",HBO原創
 http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8?tid=m48ee99a5dacb15948906&ct=17874&tsum=3d127801d49fa098b4118400117b4fbb
 #EXTINF:-1 tvg-name="HBO家庭" group-title="台湾电视（SMT）" tvg-id="456658" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/HBO%E5%AE%B6%E5%BA%AD.png",HBO家庭
-http://50.7.38.210:8072/fyi_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aed7d579226f08c1dc74a19e76c725b0
+https://lihi2.cc/6kePs
 #EXTINF:-1 tvg-name="HBO強檔" group-title="台湾电视（SMT）" tvg-id="456656" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/HBO%E5%BC%B7%E6%AA%94.png",HBO強檔
 http://50.7.38.210:8072/hbohits_twn/playlist.m3u8?tid=ma34564be88dc14041284&ct=17874&tsum=4c27530a08ffe34dd956619fd0f36a22
 #EXTINF:-1 tvg-name="天映頻道電影" group-title="台湾电视（SMT）" tvg-id="天映頻道電影" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png",天映頻道電影
@@ -370,8 +370,8 @@ http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mf18038aaba6311485855&ct=1
 http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
 #EXTINF:-1 tvg-name="愛奇藝" group-title="台湾电视（SMT）" tvg-id="愛奇藝" tvg-logo="https://jrys.top/channellogo/IQIYI.png",愛奇藝
 https://lihi.cc/Mqt7J
-#EXTINF:-1 tvg-name="美亞電影HK" group-title="台湾电视（SMT）" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0.png",美亞電影HK
-https://lihi.cc/qeA7e
+#EXTINF:-1 tvg-name="衛視電影台" group-title="台湾电视（SMT）" tvg-id="衛視電影台" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%A1%9B%E8%A6%96%E9%9B%BB%E5%BD%B1%E5%8F%B0.png",衛視電影台
+https://tvbox.catvod.com/aliiptv/live/xkws.m3u8?h=2d4613f5e144de32ce09eda757b3755d&e=1798909397
 #EXTINF:-1 tvg-name="龍祥時代HD" group-title="台湾电视（SMT）" tvg-id="龙祥时代" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%BE%8D%E7%A5%A5%E6%99%82%E4%BB%A3HD.png",龍祥時代HD
 http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2
 #EXTINF:-1 tvg-name="EYETV戲劇" group-title="台湾电视（SMT）" tvg-id="EYETV戲劇" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000047.png",EYETV戲劇
