@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29 06:17:43",
-  "total": 417,
+  "generated_at": "2026-12-29 08:06:57",
+  "total": 416,
   "counts": {
     "ok": 135,
     "replaced": 0,
-    "dead": 2,
+    "dead": 1,
     "unverified": 280
   },
   "last_check": "2026-12-29 06:17:36",
-  "last_search": "2026-12-28 07:57:24",
+  "last_search": "2026-12-29 07:57:18",
   "channels": [
     {
       "name": "CCTV-1 综合",
@@ -1683,15 +1683,6 @@
       "open_ms": 1094,
       "note": "",
       "bad_days": 0
-    },
-    {
-      "name": "EYETV戲劇",
-      "group": "台湾电视（SMT）",
-      "status": "dead",
-      "resolution": null,
-      "open_ms": 1151,
-      "note": "http-404",
-      "bad_days": 2
     },
     {
       "name": "EYETV旅遊",
