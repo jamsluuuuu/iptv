@@ -171,6 +171,8 @@ http://1.94.31.214/php/hebei.php?id=jjsh
 http://1.94.31.214/php/hebei.php?id=hbys
 #EXTINF:-1 tvg-name="河北文旅体育" group-title="省级卫视" tvg-id="河北文旅体育" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B2%B3%E5%8C%97%E6%96%87%E6%97%85%E4%BD%93%E8%82%B2.png",河北文旅体育
 http://1.94.31.214/php/hebei.php?id=hbds
+#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="省级卫视" tvg-id="石家庄新闻综合" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E7%9F%B3%E5%AE%B6%E5%BA%84%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png",石家庄新闻综合
+https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
 #EXTINF:-1 group-title="数字电视",CHC家庭影院高清
 rtp://239.0.0.23:5140
 #EXTINF:-1 group-title="数字电视",CHC动作电影高清
