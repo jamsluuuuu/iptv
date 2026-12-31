@@ -55,34 +55,34 @@ rtp://239.0.0.196:5140
 rtp://239.0.0.214:5140
 #EXTINF:-1 group-title="央视频道",CCTV-16 4K 50P
 rtp://239.0.0.218:5140
-#EXTINF:-1 group-title="省级卫视",四川卫视4K 50P
-rtp://239.0.0.203:5140
 #EXTINF:-1 group-title="省级卫视",湖南卫视4K 50P
 rtp://239.0.0.204:5140
-#EXTINF:-1 group-title="省级卫视",江苏卫视4K 50P
-rtp://239.0.0.205:5140
 #EXTINF:-1 group-title="省级卫视",浙江卫视4K 50P
 rtp://239.0.0.206:5140
+#EXTINF:-1 group-title="省级卫视",江苏卫视4K 50P
+rtp://239.0.0.205:5140
 #EXTINF:-1 group-title="省级卫视",东方卫视4K 50P
 rtp://239.0.0.207:5140
-#EXTINF:-1 group-title="省级卫视",山东卫视4K 50P
-rtp://239.0.0.208:5140
-#EXTINF:-1 group-title="省级卫视",深圳卫视4K 50P
-rtp://239.0.0.215:5140
-#EXTINF:-1 group-title="省级卫视",广东卫视4K 50P
-rtp://239.0.0.216:5140
-#EXTINF:-1 group-title="省级卫视",贵州卫视4K 50P
-rtp://239.0.0.219:5140
-#EXTINF:-1 group-title="省级卫视",辽宁卫视4K 50P
-rtp://239.0.0.220:5140
-#EXTINF:-1 group-title="省级卫视",重庆卫视4K 50P
-rtp://239.0.0.221:5140
-#EXTINF:-1 group-title="省级卫视",江西卫视4K 50P
-rtp://239.0.0.222:5140
-#EXTINF:-1 group-title="省级卫视",天津卫视4K 50P
-rtp://239.0.0.223:5140
 #EXTINF:-1 group-title="省级卫视",北京卫视4K 50P
 rtp://239.0.0.229:5140
+#EXTINF:-1 group-title="省级卫视",广东卫视4K 50P
+rtp://239.0.0.216:5140
+#EXTINF:-1 group-title="省级卫视",山东卫视4K 50P
+rtp://239.0.0.208:5140
+#EXTINF:-1 group-title="省级卫视",重庆卫视4K 50P
+rtp://239.0.0.221:5140
+#EXTINF:-1 group-title="省级卫视",四川卫视4K 50P
+rtp://239.0.0.203:5140
+#EXTINF:-1 group-title="省级卫视",天津卫视4K 50P
+rtp://239.0.0.223:5140
+#EXTINF:-1 group-title="省级卫视",辽宁卫视4K 50P
+rtp://239.0.0.220:5140
+#EXTINF:-1 group-title="省级卫视",贵州卫视4K 50P
+rtp://239.0.0.219:5140
+#EXTINF:-1 group-title="省级卫视",江西卫视4K 50P
+rtp://239.0.0.222:5140
+#EXTINF:-1 group-title="省级卫视",深圳卫视4K 50P
+rtp://239.0.0.215:5140
 #EXTINF:-1 group-title="省级卫视",湖南卫视高清
 rtp://239.0.0.68:5140
 #EXTINF:-1 group-title="省级卫视",浙江卫视高清
