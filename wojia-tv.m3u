@@ -163,6 +163,14 @@ rtp://239.0.0.105:5140
 rtp://239.0.0.109:5140
 #EXTINF:-1 group-title="省级卫视",三沙卫视
 rtp://239.0.0.195:5140
+#EXTINF:-1 tvg-name="河北三农" group-title="省级卫视" tvg-id="河北三农" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B2%B3%E5%8C%97%E4%B8%89%E5%86%9C.png",河北三农
+http://1.94.31.214/php/hebei.php?id=sekj
+#EXTINF:-1 tvg-name="河北经济生活" group-title="省级卫视" tvg-id="河北经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",河北经济生活
+http://1.94.31.214/php/hebei.php?id=jjsh
+#EXTINF:-1 tvg-name="河北少儿科教" group-title="省级卫视" tvg-id="河北少儿科教" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B2%B3%E5%8C%97%E5%B0%91%E5%84%BF%E7%A7%91%E6%95%99.png",河北少儿科教
+http://1.94.31.214/php/hebei.php?id=hbys
+#EXTINF:-1 tvg-name="河北文旅体育" group-title="省级卫视" tvg-id="河北文旅体育" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B2%B3%E5%8C%97%E6%96%87%E6%97%85%E4%BD%93%E8%82%B2.png",河北文旅体育
+http://1.94.31.214/php/hebei.php?id=hbds
 #EXTINF:-1 group-title="数字电视",CHC家庭影院高清
 rtp://239.0.0.23:5140
 #EXTINF:-1 group-title="数字电视",CHC动作电影高清
@@ -199,6 +207,10 @@ rtp://239.0.0.77:5140
 rtp://239.0.0.95:5140
 #EXTINF:-1 group-title="数字电视",多彩文体4K
 rtp://239.0.0.201:5140
+#EXTINF:-1 tvg-name="重温经典" group-title="数字电视" tvg-id="重温经典" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png",重温经典
+http://8.138.7.223/tv/cwjd.php
+#EXTINF:-1 tvg-name="求索纪录" group-title="数字电视" tvg-id="求索纪录" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png",求索纪录
+http://192.187.124.34:81/live/qsjl.m3u8
 #EXTINF:-1 group-title="四川本地",SCTV-2高清
 rtp://239.0.0.2:5140
 #EXTINF:-1 group-title="四川本地",SCTV-3高清
