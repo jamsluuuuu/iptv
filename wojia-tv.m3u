@@ -1,29 +1,29 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/jamsluuuuu/iptv/main/epg.xml"
-#EXTINF:-1 group-title="央视频道",CCTV-1高清
+#EXTINF:-1 tvg-id="545932" tvg-name="CCTV-1高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_1_%E7%BB%BC%E5%90%88.png" group-title="央视频道",CCTV-1高清
 rtp://239.0.0.10:5140
-#EXTINF:-1 group-title="央视频道",CCTV-2高清
+#EXTINF:-1 tvg-id="545933" tvg-name="CCTV-2高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_2_%E8%B4%A2%E7%BB%8F.png" group-title="央视频道",CCTV-2高清
 rtp://239.0.0.11:5140
-#EXTINF:-1 group-title="央视频道",CCTV-3高清
+#EXTINF:-1 tvg-id="545934" tvg-name="CCTV-3高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_3_%E7%BB%BC%E8%89%BA.png" group-title="央视频道",CCTV-3高清
 rtp://239.0.0.12:5140
-#EXTINF:-1 group-title="央视频道",CCTV-4高清
+#EXTINF:-1 tvg-id="545935" tvg-name="CCTV-4高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_4_%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视频道",CCTV-4高清
 rtp://239.0.0.13:5140
-#EXTINF:-1 group-title="央视频道",CCTV-5高清
+#EXTINF:-1 tvg-id="545936" tvg-name="CCTV-5高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_5_%E4%BD%93%E8%82%B2.png" group-title="央视频道",CCTV-5高清
 rtp://239.0.0.14:5140
-#EXTINF:-1 group-title="央视频道",CCTV-6高清
+#EXTINF:-1 tvg-id="545938" tvg-name="CCTV-6高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_6_%E7%94%B5%E5%BD%B1.png" group-title="央视频道",CCTV-6高清
 rtp://239.0.0.15:5140
-#EXTINF:-1 group-title="央视频道",CCTV-7高清
+#EXTINF:-1 tvg-id="545939" tvg-name="CCTV-7高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_7_%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png" group-title="央视频道",CCTV-7高清
 rtp://239.0.0.16:5140
-#EXTINF:-1 group-title="央视频道",CCTV-8高清
+#EXTINF:-1 tvg-id="545940" tvg-name="CCTV-8高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_8_%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="央视频道",CCTV-8高清
 rtp://239.0.0.17:5140
-#EXTINF:-1 group-title="央视频道",CCTV-9高清
+#EXTINF:-1 tvg-id="545941" tvg-name="CCTV-9高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_9_%E7%BA%AA%E5%BD%95.png" group-title="央视频道",CCTV-9高清
 rtp://239.0.0.18:5140
-#EXTINF:-1 group-title="央视频道",CCTV-10高清
+#EXTINF:-1 tvg-id="572131" tvg-name="CCTV-10高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_10_%E7%A7%91%E6%95%99.png" group-title="央视频道",CCTV-10高清
 rtp://239.0.0.19:5140
-#EXTINF:-1 group-title="央视频道",CCTV-12高清
+#EXTINF:-1 tvg-id="545944" tvg-name="CCTV-12高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_12_%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视频道",CCTV-12高清
 rtp://239.0.0.20:5140
-#EXTINF:-1 group-title="央视频道",CCTV-14高清
+#EXTINF:-1 tvg-id="545946" tvg-name="CCTV-14高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_14_%E5%B0%91%E5%84%BF.png" group-title="央视频道",CCTV-14高清
 rtp://239.0.0.21:5140
-#EXTINF:-1 group-title="央视频道",CCTV-5+高清
+#EXTINF:-1 tvg-id="545937" tvg-name="CCTV-5+高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_5_%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B.png" group-title="央视频道",CCTV-5+高清
 rtp://239.0.0.22:5140
 #EXTINF:-1 group-title="央视频道",CGTN纪录
 rtp://239.0.0.44:5140
@@ -37,123 +37,123 @@ rtp://239.0.0.47:5140
 rtp://239.0.0.48:5140
 #EXTINF:-1 group-title="央视频道",CGTN英语
 rtp://239.0.0.49:5140
-#EXTINF:-1 group-title="央视频道",CETV-1高清
+#EXTINF:-1 tvg-id="545953" tvg-name="CETV-1高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CETV1.png" group-title="央视频道",CETV-1高清
 rtp://239.0.0.51:5140
 #EXTINF:-1 group-title="央视频道",CETV-4高清
 rtp://239.0.0.98:5140
-#EXTINF:-1 group-title="央视频道",CCTV-17高清
+#EXTINF:-1 tvg-id="545949" tvg-name="CCTV-17高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_17_%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png" group-title="央视频道",CCTV-17高清
 rtp://239.0.0.152:5140
-#EXTINF:-1 group-title="央视频道",CCTV-11高清
+#EXTINF:-1 tvg-id="545943" tvg-name="CCTV-11高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_11_%E6%88%8F%E6%9B%B2.png" group-title="央视频道",CCTV-11高清
 rtp://239.0.0.187:5140
-#EXTINF:-1 group-title="央视频道",CCTV-15高清
+#EXTINF:-1 tvg-id="545947" tvg-name="CCTV-15高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_15_%E9%9F%B3%E4%B9%90.png" group-title="央视频道",CCTV-15高清
 rtp://239.0.0.188:5140
-#EXTINF:-1 group-title="央视频道",CCTV-13高清
+#EXTINF:-1 tvg-id="545945" tvg-name="CCTV-13高清" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_13_%E6%96%B0%E9%97%BB.png" group-title="央视频道",CCTV-13高清
 rtp://239.0.0.190:5140
 #EXTINF:-1 group-title="央视频道",CETV-2
 rtp://239.0.0.196:5140
-#EXTINF:-1 group-title="央视频道",CCTV-4K 50P
+#EXTINF:-1 tvg-id="539634" tvg-name="539634" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_4K_%E8%B6%85.png" group-title="央视频道",CCTV-4K 50P
 rtp://239.0.0.214:5140
-#EXTINF:-1 group-title="央视频道",CCTV-16 4K 50P
+#EXTINF:-1 tvg-id="583727" tvg-name="583727" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_16_%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png" group-title="央视频道",CCTV-16 4K 50P
 rtp://239.0.0.218:5140
-#EXTINF:-1 group-title="省级卫视",湖南卫视4K 50P
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",湖南卫视4K 50P
 rtp://239.0.0.204:5140
-#EXTINF:-1 group-title="省级卫视",浙江卫视4K 50P
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",浙江卫视4K 50P
 rtp://239.0.0.206:5140
-#EXTINF:-1 group-title="省级卫视",江苏卫视4K 50P
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",江苏卫视4K 50P
 rtp://239.0.0.205:5140
-#EXTINF:-1 group-title="省级卫视",东方卫视4K 50P
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",东方卫视4K 50P
 rtp://239.0.0.207:5140
-#EXTINF:-1 group-title="省级卫视",北京卫视4K 50P
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",北京卫视4K 50P
 rtp://239.0.0.229:5140
-#EXTINF:-1 group-title="省级卫视",广东卫视4K 50P
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",广东卫视4K 50P
 rtp://239.0.0.216:5140
-#EXTINF:-1 group-title="省级卫视",山东卫视4K 50P
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",山东卫视4K 50P
 rtp://239.0.0.208:5140
-#EXTINF:-1 group-title="省级卫视",重庆卫视4K 50P
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",重庆卫视4K 50P
 rtp://239.0.0.221:5140
-#EXTINF:-1 group-title="省级卫视",四川卫视4K 50P
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",四川卫视4K 50P
 rtp://239.0.0.203:5140
-#EXTINF:-1 group-title="省级卫视",天津卫视4K 50P
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",天津卫视4K 50P
 rtp://239.0.0.223:5140
-#EXTINF:-1 group-title="省级卫视",辽宁卫视4K 50P
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",辽宁卫视4K 50P
 rtp://239.0.0.220:5140
-#EXTINF:-1 group-title="省级卫视",贵州卫视4K 50P
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",贵州卫视4K 50P
 rtp://239.0.0.219:5140
-#EXTINF:-1 group-title="省级卫视",江西卫视4K 50P
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",江西卫视4K 50P
 rtp://239.0.0.222:5140
-#EXTINF:-1 group-title="省级卫视",深圳卫视4K 50P
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",深圳卫视4K 50P
 rtp://239.0.0.215:5140
-#EXTINF:-1 group-title="省级卫视",湖南卫视高清
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",湖南卫视高清
 rtp://239.0.0.68:5140
-#EXTINF:-1 group-title="省级卫视",浙江卫视高清
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",浙江卫视高清
 rtp://239.0.0.61:5140
-#EXTINF:-1 group-title="省级卫视",江苏卫视高清
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",江苏卫视高清
 rtp://239.0.0.60:5140
-#EXTINF:-1 group-title="省级卫视",东方卫视高清
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",东方卫视高清
 rtp://239.0.0.58:5140
-#EXTINF:-1 group-title="省级卫视",北京卫视高清
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",北京卫视高清
 rtp://239.0.0.52:5140
-#EXTINF:-1 group-title="省级卫视",广东卫视高清
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",广东卫视高清
 rtp://239.0.0.70:5140
-#EXTINF:-1 group-title="省级卫视",山东卫视高清
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",山东卫视高清
 rtp://239.0.0.66:5140
-#EXTINF:-1 group-title="省级卫视",安徽卫视高清
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",安徽卫视高清
 rtp://239.0.0.65:5140
-#EXTINF:-1 group-title="省级卫视",湖北卫视高清
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",湖北卫视高清
 rtp://239.0.0.67:5140
-#EXTINF:-1 group-title="省级卫视",重庆卫视高清
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",重庆卫视高清
 rtp://239.0.0.72:5140
-#EXTINF:-1 group-title="省级卫视",四川卫视高清
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",四川卫视高清
 rtp://239.0.0.1:5140
-#EXTINF:-1 group-title="省级卫视",天津卫视高清
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",天津卫视高清
 rtp://239.0.0.54:5140
-#EXTINF:-1 group-title="省级卫视",辽宁卫视高清
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",辽宁卫视高清
 rtp://239.0.0.56:5140
-#EXTINF:-1 group-title="省级卫视",黑龙江卫视高清
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",黑龙江卫视高清
 rtp://239.0.0.57:5140
-#EXTINF:-1 group-title="省级卫视",陕西卫视高清
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",陕西卫视高清
 rtp://239.0.0.53:5140
-#EXTINF:-1 group-title="省级卫视",山西卫视
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",山西卫视
 rtp://239.0.0.78:5140
-#EXTINF:-1 group-title="省级卫视",贵州卫视高清
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",贵州卫视高清
 rtp://239.0.0.64:5140
-#EXTINF:-1 group-title="省级卫视",云南卫视高清
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",云南卫视高清
 rtp://239.0.0.74:5140
-#EXTINF:-1 group-title="省级卫视",广西卫视高清
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",广西卫视高清
 rtp://239.0.0.185:5140
-#EXTINF:-1 group-title="省级卫视",海南卫视高清
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",海南卫视高清
 rtp://239.0.0.73:5140
-#EXTINF:-1 group-title="省级卫视",江西卫视高清
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",江西卫视高清
 rtp://239.0.0.63:5140
-#EXTINF:-1 group-title="省级卫视",东南卫视高清
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",东南卫视高清
 rtp://239.0.0.62:5140
-#EXTINF:-1 group-title="省级卫视",甘肃卫视高清
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",甘肃卫视高清
 rtp://239.0.0.192:5140
-#EXTINF:-1 group-title="省级卫视",宁夏卫视高清
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",宁夏卫视高清
 rtp://239.0.0.35:5140
-#EXTINF:-1 group-title="省级卫视",青海卫视
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",青海卫视
 rtp://239.0.0.108:5140
-#EXTINF:-1 group-title="省级卫视",内蒙古卫视高清
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",内蒙古卫视高清
 rtp://239.0.0.59:5140
-#EXTINF:-1 group-title="省级卫视",深圳卫视高清
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",深圳卫视高清
 rtp://239.0.0.71:5140
-#EXTINF:-1 group-title="省级卫视",延边卫视
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",延边卫视
 rtp://239.0.0.76:5140
-#EXTINF:-1 group-title="省级卫视",吉林卫视高清
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",吉林卫视高清
 rtp://239.0.0.191:5140
-#EXTINF:-1 group-title="省级卫视",河北卫视高清
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",河北卫视高清
 rtp://239.0.0.55:5140
-#EXTINF:-1 group-title="省级卫视",河南卫视高清
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",河南卫视高清
 rtp://239.0.0.182:5140
 #EXTINF:-1 group-title="省级卫视",康巴卫视高清
 rtp://239.0.0.175:5140
 #EXTINF:-1 group-title="省级卫视",厦门卫视
 rtp://239.0.0.194:5140
-#EXTINF:-1 group-title="省级卫视",山东教育
+#EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",山东教育
 rtp://239.0.0.197:5140
-#EXTINF:-1 group-title="省级卫视",西藏卫视高清
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",西藏卫视高清
 rtp://239.0.0.39:5140
-#EXTINF:-1 group-title="省级卫视",兵团卫视高清
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="省级卫视",兵团卫视高清
 rtp://239.0.0.41:5140
 #EXTINF:-1 group-title="省级卫视",新疆卫视高清
 rtp://239.0.0.38:5140
@@ -173,11 +173,11 @@ http://1.94.31.214/php/hebei.php?id=hbys
 http://1.94.31.214/php/hebei.php?id=hbds
 #EXTINF:-1 tvg-name="石家庄新闻综合" group-title="省级卫视" tvg-id="石家庄新闻综合" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E7%9F%B3%E5%AE%B6%E5%BA%84%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png",石家庄新闻综合
 https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
-#EXTINF:-1 group-title="数字电视",CHC家庭影院高清
+#EXTINF:-1 tvg-id="CHC家庭" tvg-name="CHC家庭影院高清" tvg-logo="https://jrys.top/channellogo/CHC%E5%AE%B6%E5%BA%AD%E7%94%B5%E5%BD%B1.png" group-title="数字电视",CHC家庭影院高清
 rtp://239.0.0.23:5140
-#EXTINF:-1 group-title="数字电视",CHC动作电影高清
+#EXTINF:-1 tvg-id="CHC动作" tvg-name="CHC动作电影高清" tvg-logo="https://jrys.top/channellogo/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="数字电视",CHC动作电影高清
 rtp://239.0.0.24:5140
-#EXTINF:-1 group-title="数字电视",CHC影迷电影高清
+#EXTINF:-1 tvg-id="CHC影迷" tvg-name="CHC影迷电影高清" tvg-logo="https://jrys.top/channellogo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="数字电视",CHC影迷电影高清
 rtp://239.0.0.25:5140
 #EXTINF:-1 group-title="数字电视",精彩影视高清
 rtp://239.0.0.26:5140
@@ -819,19 +819,14 @@ https://hami.gxdx.org/hami/2070.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-name="日本-TBS电视台" group-title="海外综合" tvg-id="10693" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC-TBS%E7%94%B5%E8%A7%86%E5%8F%B0.png",日本-TBS电视台
 #EXTVLCOPT:http-referrer=https://mov3.co/
-https://tbs5.mov3.co/hls/tbs.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-name="日本-日本电视台" group-title="海外综合" tvg-id="10752" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC-%E6%97%A5%E6%9C%AC%E7%94%B5%E8%A7%86%E5%8F%B0.png",日本-日本电视台
 #EXTVLCOPT:http-referrer=https://mov3.co/
-https://ntv5.mov3.co/hls/ntv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-name="日本-朝日电视台" group-title="海外综合" tvg-id="10805" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC-%E6%9C%9D%E6%97%A5%E7%94%B5%E8%A7%86%E5%8F%B0.png",日本-朝日电视台
 #EXTVLCOPT:http-referrer=https://mov3.co/
-https://tvasahi.mov3.co/hls/tvasahi.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-name="日本-东京电视台" group-title="海外综合" tvg-id="10736" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC-%E4%B8%9C%E4%BA%AC%E7%94%B5%E8%A7%86%E5%8F%B0.png",日本-东京电视台
 #EXTVLCOPT:http-referrer=https://mov3.co/
-https://tvtokyo.mov3.co/hls/tvtokyo.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-name="日本-富士电视台" group-title="海外综合" tvg-id="10816" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC-%E5%AF%8C%E5%A3%AB%E7%94%B5%E8%A7%86%E5%8F%B0.png",日本-富士电视台
 #EXTVLCOPT:http-referrer=https://mov3.co/
-https://fujitv4.mov3.co/hls/fujitv.m3u8|Referer=https://mov3.co/
 #EXTINF:-1 tvg-name="韩国-Arirang TV" group-title="海外综合" tvg-id="368370" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%9F%A9%E5%9B%BD_Arirang_TV.png",韩国-Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 #EXTINF:-1 tvg-name="韩国EBS少儿" group-title="海外综合" tvg-id="韩国EBS少儿" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%9F%A9%E5%9B%BDEBS%E5%B0%91%E5%84%BF.png",韩国EBS少儿
