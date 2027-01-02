@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/jamsluuuuu/iptv/main/epg.xml"
-# 2027-01-02 08:02 搜源替换（更快/更清）：Travel Channel 更快 1195ms -> 748ms，新源 http://120.76.248.139/live/bfgd/4200000147.m3u8（iptv-org-cn，两时点核验通过）
+# 2027-01-02 16:00 搜源误换纠错：Travel Channel 新源实为环球旅游频道（台标 Global Travel Channel 环球旅游），已换回 Hami 旧源并加入搜源黑名单
 # 2026-12-24 08:01 搜源替换（更快/更清）：香港-凤凰资讯台 更快 2801ms -> 1379ms，新源 http://r.jdshipin.com/0Rp07（zilong7728，两时点核验通过）
 #EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视频道" tvg-id="545932" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_1_%E7%BB%BC%E5%90%88.png",CCTV-1 综合
 https://mursor.ottiptv.cc/mcp/cctv1.m3u8?userid=625559087&sign=7d9b16f05252be3f530aa8db9c1267d2de54167e5dfb71614817ec390d1907119481b05d901fed564df8d685048eefe9c778bd1df9214e74c0d726c53bf84006c678491e6960f5c022483aaa&auth_token=b53cabde7cf057c80eee65d5c77f0978
@@ -648,7 +648,7 @@ https://hami.gxdx.org/hami/2056.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 #EXTINF:-1 tvg-name="Lifetime" group-title="海外纪录" tvg-id="456666" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@156@1970_20211222120324.jpg",Lifetime
 https://hami.gxdx.org/hami/1970.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="Travel Channel" group-title="海外纪录" tvg-id="457285" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@210@1756_20210901102231.jpg",Travel Channel
-http://120.76.248.139/live/bfgd/4200000147.m3u8
+https://hami.gxdx.org/hami/1756.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="亚洲旅游台" group-title="海外纪录" tvg-id="456810" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@149@1969_20211223113449.png",亚洲旅游台
 https://hami.gxdx.org/hami/2070.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="日本-NHK World-Japan" group-title="海外综合" tvg-id="368337" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC_NHK_World_Japan.png",日本-NHK World-Japan
